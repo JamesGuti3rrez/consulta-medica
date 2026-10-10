@@ -32,6 +32,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const saveDiagnosis = $('save-diagnosis');
   const closeDiagnosis = $('close-diagnosis');
   const diagnosisFeedback = $('diagnosis-feedback');
+  const skipButtons = [...document.querySelectorAll('[data-role="skip-speech"]')];
   const tabButtons = [...document.querySelectorAll('[data-tab]')];
   const tabPanels = [...document.querySelectorAll('[data-tab-panel]')];
   const consultaTab = tabButtons.find(button => button.dataset.tab === 'consulta');
@@ -133,23 +134,40 @@ document.addEventListener('DOMContentLoaded', async () => {
     .replace(/(\d+),(\d+)/g, '$1 coma $2')
     .replace(/ × /g, ' por ');
 
+  // Velocidad de la voz: 1,3 veces la normal.
+  const SPEECH_RATE = 1.3;
   // Tiempo de lectura estimado: se usa sin voz y como límite si el navegador nunca avisa del final.
-  const readingTime = text => Math.min(9000, 1500 + text.length * 45);
+  const readingTime = text => Math.min(6000, 1000 + text.length * 30);
+  // «Saltar» termina la frase en curso y la conversación sigue con la siguiente.
+  let skipCurrent = null;
+  const setSkipVisible = visible => skipButtons.forEach(button => {
+    button.hidden = !visible;
+    button.classList.toggle('hidden', !visible);
+    button.classList.toggle('inline-flex', visible);
+  });
+  skipButtons.forEach(button => button.addEventListener('click', () => {
+    window.speechSynthesis?.cancel();
+    skipCurrent?.();
+  }));
 
   const speak = text => new Promise(resolve => {
-    if (!('speechSynthesis' in window)) {
-      wait(readingTime(text)).then(resolve);
-      return;
-    }
     let done = false;
     const finish = () => {
       if (done) return;
       done = true;
+      skipCurrent = null;
+      setSkipVisible(false);
       resolve();
     };
+    skipCurrent = finish;
+    setSkipVisible(true);
+    if (!('speechSynthesis' in window)) {
+      wait(readingTime(text)).then(finish);
+      return;
+    }
     const utterance = new SpeechSynthesisUtterance(spokenText(text));
     utterance.lang = 'es-ES';
-    utterance.rate = 0.95;
+    utterance.rate = SPEECH_RATE;
     utterance.onend = finish;
     utterance.onerror = finish;
     window.speechSynthesis.cancel();
@@ -353,22 +371,29 @@ document.addEventListener('DOMContentLoaded', async () => {
   };
 
   // Respuesta a una intervención del estudiante: el agente que corresponda contesta con su burbuja.
+  // Puntos de «pensando» en la burbuja de quien va a hablar.
+  const showThinking = speaker => {
+    const isPatient = speaker === 'patient';
+    const bubble = isPatient ? patientBubble : doctorBubble;
+    const text = isPatient ? patientText : doctorText;
+    if (!bubble || !text) return;
+    show(doctorBubble, !isPatient);
+    show(patientBubble, isPatient);
+    const dots = document.createElement('span');
+    dots.className = 'typing-dots';
+    dots.setAttribute('aria-label', 'Pensando');
+    dots.append(...[0, 1, 2].map(() => document.createElement('i')));
+    text.replaceChildren(dots);
+    setPill(isPatient ? patientStatus : doctorStatus, 'Pensando');
+  };
+
   const respondToStudent = async (question, current) => {
     if (!aiSessionId) {
       await say('doctor', 'El interrogatorio con el paciente todavía no está disponible en esta versión.');
       if (current === session) setReady();
       return;
     }
-    if (patientBubble && patientText) {
-      show(doctorBubble, false);
-      show(patientBubble);
-      const dots = document.createElement('span');
-      dots.className = 'typing-dots';
-      dots.setAttribute('aria-label', 'Pensando');
-      dots.append(...[0, 1, 2].map(() => document.createElement('i')));
-      patientText.replaceChildren(dots);
-      setPill(patientStatus, 'Pensando');
-    }
+    showThinking('doctor');
     let reply;
     try {
       const response = await fetch(`/api/ai/sessions/${encodeURIComponent(aiSessionId)}/message`, {
@@ -383,6 +408,12 @@ document.addEventListener('DOMContentLoaded', async () => {
       reply = { agent: 'medico_asistente', response: 'No pude procesar tu pregunta. Inténtalo de nuevo.' };
     }
     if (current !== session) return;
+    // El médico tratante le hace al paciente la pregunta reformulada; luego el paciente responde.
+    if (reply.doctor_question) {
+      await say('doctor', reply.doctor_question);
+      if (current !== session) return;
+      showThinking('patient');
+    }
     await wait(500);
     if (current !== session) return;
     const speaker = { paciente: 'patient', medico_asistente: 'doctor' }[reply.agent] || reply.agent;

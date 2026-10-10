@@ -75,6 +75,48 @@ Como en el simulador original (`f0881ca`): al terminar la presentación desapare
 - Los scripts de prueba abren el navegador con `--mute-audio`: el navegador automático también usa la
   voz del sistema y cada prueba sonaba en el equipo.
 
+## Saltar diálogos y voz más rápida (intento 5)
+
+- La voz usa la síntesis de texto a voz del navegador (Web Speech API, `speechSynthesis`, `es-ES`).
+  Su velocidad pasa de 0,95 a 1,5 y luego a 1,3, un poco más pausada (`SPEECH_RATE` en `simulacion.js`).
+- Botón «Saltar» en la burbuja del doctor y en la del paciente, visible mientras hablan: termina la
+  frase en curso y la conversación sigue con la siguiente.
+- [saltar_boton_visible.png](saltar_boton_visible.png) y [saltar_terminal.png](saltar_terminal.png)
+  ([probar_saltar.cjs](probar_saltar.cjs)): saltando cada frase, la presentación completa tarda menos
+  de 3 segundos y todas las frases quedan en el chat.
+
+## El médico tratante reformula la pregunta (intento 6, rama de integración)
+
+Flujo pedido: el estudiante le habla al médico («pregúntale si tiene alergias»), el médico tratante
+(LLM) le hace la pregunta al paciente («¿Tiene alergias?») y el paciente responde.
+
+- `backend/server/ai/agents/reformulador.py` y `prompts/reformulador.md`: solo recibe la frase del
+  estudiante, nunca el caso; pregunta únicamente lo que se pidió. Sin LLM, una regla quita la orden
+  («pregúntale si…») y devuelve la pregunta.
+- El orquestador lo usa antes del paciente. El acceso por rol sigue decidiendo con la frase original
+  del estudiante: la reformulación no puede desbloquear datos y la evaluación mide lo que él preguntó.
+- La API devuelve `doctor_question`; el simulador muestra la burbuja del médico con esa pregunta y
+  después la del paciente.
+- Reglas comunes de los agentes y limpieza final de cada respuesta: texto plano, sin códigos internos
+  (el LLM había escrito «(Referencia: MED‑008.sintoma.evolucion)», que mostraba el código del caso)
+  y, si el dato no está en el caso, «no lo sé» (antes había respondido «No, no tengo ninguna alergia»
+  en EME-001, que no documenta alergias).
+- Las pruebas de la API usan siempre el proveedor local aunque el `.env` tenga claves de Groq: no
+  gastan cuota y su resultado no varía.
+- [reformulacion_3_respuestas.png](reformulacion_3_respuestas.png) (con sus capturas 1, 2 y 4) y
+  [reformulacion_terminal.png](reformulacion_terminal.png), con Groq: «Pregúntale qué medicamentos
+  toma» → «¿Qué medicamentos toma?» → «Tomo haloperidol, fenitoína y propranolol»; «Pregúntale si
+  tiene alergias» → «¿Tiene alergias?» → «No lo sé».
+
+## Respuesta cuando el dato no está en el caso (intento 7, rama de integración)
+
+- El paciente ya no dice «No lo sé»: lo que el caso no describe se toma como ausente y responde con
+  naturalidad en negativo («No», «No, nada de eso»). Sigue prohibido añadir síntomas, enfermedades,
+  valores o resultados que no estén en el caso. Laboratorio y radiología dicen que no hay resultado.
+- Con Groq, en EME-001: alergias → «No.»; «¿Fuma o bebe alcohol?» → «No, nada de eso.»; «¿Le duele el
+  pecho?» → «No.»; medicación → «Toma haloperidol, fenitoína y propranolol.»
+- La voz baja de 1,5 a 1,3.
+
 ## Evidencia
 
 - Intento 2 (sin código del caso): [portada_3_simulador_listo.png](portada_3_simulador_listo.png) (al
