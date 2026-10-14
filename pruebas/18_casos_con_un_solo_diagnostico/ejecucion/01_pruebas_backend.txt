@@ -1,0 +1,14 @@
+DIRECTORIO: C:\Users\Usuario\Documents\consulta-medica\backend
+COMANDO: .venv\Scripts\python.exe -m pytest -q
+FECHA: 2026-10-14 10:41:27 UTC
+CODIGO_SALIDA: 0
+
+STDOUT:
+........................................................................ [ 42%]
+........................................................................ [ 85%]
+.........................                                                [100%]
+169 passed in 22.70s
+
+
+STDERR:
+

@@ -286,6 +286,26 @@
     "nice_sah": {
       "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
       "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations"
+    },
+    "medlineplus_atelectasis": {
+      "title": "MedlinePlus Medical Encyclopedia: Atelectasis",
+      "url": "https://medlineplus.gov/ency/article/000065.htm"
+    },
+    "medlineplus_eeg": {
+      "title": "MedlinePlus Medical Encyclopedia: EEG",
+      "url": "https://medlineplus.gov/ency/article/003931.htm"
+    },
+    "medlineplus_thyroid_storm": {
+      "title": "MedlinePlus Medical Encyclopedia: Thyroid storm",
+      "url": "https://medlineplus.gov/ency/article/000400.htm"
+    },
+    "medlineplus_postpartum_depression": {
+      "title": "MedlinePlus Medical Encyclopedia: Postpartum depression",
+      "url": "https://medlineplus.gov/ency/article/007215.htm"
+    },
+    "cdc_ehrlichiosis": {
+      "title": "CDC: Clinical signs and symptoms of ehrlichiosis",
+      "url": "https://www.cdc.gov/ehrlichiosis/hcp/clinical-signs/index.html"
     }
   },
   "clinical_review": {
@@ -561,16 +581,16 @@
     "GOB-003": {
       "clinical_differentials": [
         {
-          "name": "Hemorragia posparto por atonía uterina",
-          "must_not_miss": true
-        },
-        {
-          "name": "Hipopituitarismo posparto (síndrome de Sheehan)",
-          "must_not_miss": true
-        },
-        {
           "name": "Retención de restos placentarios",
           "must_not_miss": true
+        },
+        {
+          "name": "Tristeza puerperal",
+          "must_not_miss": false
+        },
+        {
+          "name": "Tumor hipofisario",
+          "must_not_miss": false
         },
         {
           "name": "Hipofisitis posparto",
@@ -666,8 +686,8 @@
     "CIR-006": {
       "clinical_differentials": [
         {
-          "name": "Neumonía posoperatoria",
-          "must_not_miss": true
+          "name": "Síndrome de respuesta inflamatoria sistémica no infeccioso",
+          "must_not_miss": false
         },
         {
           "name": "Embolia pulmonar posoperatoria",
@@ -829,6 +849,34 @@
           "requires": [
             "exploracion_fisica"
           ]
+        },
+        {
+          "key": "funcion_tiroidea",
+          "category": "laboratorio",
+          "label": "Función tiroidea",
+          "text": "TSH y tiroxina libre dentro del rango normal.",
+          "owner": "laboratorio",
+          "requires": [
+            "funcion_tiroidea"
+          ],
+          "complemento": {
+            "fuente": "medlineplus_thyroid_storm",
+            "motivo": "Toma propranolol por hipertiroidismo: la tormenta tiroidea solo se descarta con la función tiroidea."
+          }
+        },
+        {
+          "key": "electroencefalograma",
+          "category": "estudio",
+          "label": "Electroencefalograma",
+          "text": "Sin actividad epileptiforme; enlentecimiento difuso propio de una encefalopatía.",
+          "owner": "laboratorio",
+          "requires": [
+            "electroencefalograma"
+          ],
+          "complemento": {
+            "fuente": "medlineplus_eeg",
+            "motivo": "Tiene epilepsia y está obnubilado: el estado epiléptico no convulsivo se descarta con el EEG."
+          }
         }
       ],
       "key_questions": [
@@ -858,6 +906,15 @@
           "weight": 4,
           "critical": true,
           "error_if_missing": "razonamiento_clinico"
+        },
+        {
+          "topic": "Función tiroidea normal pese al antecedente de hipertiroidismo",
+          "evidence": [
+            "funcion_tiroidea"
+          ],
+          "weight": 3,
+          "critical": false,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "notes": [
@@ -870,6 +927,12 @@
         ],
         "Hipertermia maligna perioperatoria": [
           "antecedentes"
+        ],
+        "Tormenta tiroidea": [
+          "funcion_tiroidea"
+        ],
+        "Estado epiléptico": [
+          "electroencefalograma"
         ]
       }
     },
@@ -909,6 +972,20 @@
           "requires": [
             "exploracion_fisica"
           ]
+        },
+        {
+          "key": "tomografia_craneo",
+          "category": "imagen",
+          "label": "Tomografía de cráneo sin contraste",
+          "text": "Sangre en el espacio subaracnoideo de las cisternas basales y los surcos, sin hematoma intraparenquimatoso.",
+          "owner": "radiologia",
+          "requires": [
+            "tomografia"
+          ],
+          "complemento": {
+            "fuente": "nice_sah",
+            "motivo": "La tomografía distingue la hemorragia subaracnoidea de la intracerebral."
+          }
         }
       ],
       "key_questions": [
@@ -929,6 +1006,15 @@
           "weight": 3,
           "critical": false,
           "error_if_missing": "anamnesis_incompleta"
+        },
+        {
+          "topic": "Tomografía de cráneo: sangre subaracnoidea sin hematoma intraparenquimatoso",
+          "evidence": [
+            "tomografia_craneo"
+          ],
+          "weight": 5,
+          "critical": true,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "notes": [
@@ -947,6 +1033,9 @@
         "Crisis epiléptica": [
           "queja_principal",
           "exploracion_fisica"
+        ],
+        "Hemorragia intracerebral": [
+          "tomografia_craneo"
         ]
       }
     },
@@ -990,6 +1079,48 @@
           "requires": [
             "exploracion_fisica"
           ]
+        },
+        {
+          "key": "prolactina",
+          "category": "laboratorio",
+          "label": "Prolactina sérica",
+          "text": "Prolactina baja para el puerperio.",
+          "owner": "laboratorio",
+          "requires": [
+            "prolactina"
+          ],
+          "complemento": {
+            "fuente": "sheehan_statpearls",
+            "motivo": "La prolactina baja apunta a un daño hipofisario y no a restos placentarios ni a un tumor que la eleve."
+          }
+        },
+        {
+          "key": "estado_de_animo",
+          "category": "sintoma",
+          "label": "Estado de ánimo",
+          "text": "Se siente con ánimo para cuidar al bebé y quiere amamantar; niega tristeza, llanto o ansiedad.",
+          "owner": "paciente",
+          "requires": [
+            "sintomas_asociados"
+          ],
+          "complemento": {
+            "fuente": "medlineplus_postpartum_depression",
+            "motivo": "Sin síntomas afectivos, la tristeza puerperal no explica el cuadro."
+          }
+        },
+        {
+          "key": "antecedentes_menstruales",
+          "category": "antecedente",
+          "label": "Antecedentes menstruales",
+          "text": "Antes del embarazo tenía reglas regulares; nunca tuvo cefalea persistente ni problemas de la vista.",
+          "owner": "paciente",
+          "requires": [
+            "antecedentes_gineco_obstetricos"
+          ],
+          "complemento": {
+            "fuente": "sheehan_statpearls",
+            "motivo": "Una función hipofisaria normal antes del parto va en contra de un tumor previo."
+          }
         }
       ],
       "key_questions": [
@@ -1019,6 +1150,15 @@
           "weight": 4,
           "critical": true,
           "error_if_missing": "razonamiento_clinico"
+        },
+        {
+          "topic": "Prolactina baja para el puerperio",
+          "evidence": [
+            "prolactina"
+          ],
+          "weight": 4,
+          "critical": true,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "notes": [
@@ -1029,6 +1169,16 @@
         "Hipofisitis posparto": [
           "evolucion_parto",
           "signos_vitales"
+        ],
+        "Retención de restos placentarios": [
+          "prolactina"
+        ],
+        "Tristeza puerperal": [
+          "estado_de_animo"
+        ],
+        "Tumor hipofisario": [
+          "antecedentes_menstruales",
+          "prolactina"
         ]
       }
     },
@@ -1194,6 +1344,20 @@
             "coagulacion"
           ],
           "interpretation": "A"
+        },
+        {
+          "key": "factores_coagulacion",
+          "category": "laboratorio",
+          "label": "Dosaje de factores de coagulación",
+          "text": "Actividad del factor VIII disminuida; actividad del factor IX normal.",
+          "owner": "laboratorio",
+          "requires": [
+            "factores_coagulacion"
+          ],
+          "complemento": {
+            "fuente": "cdc_hemophilia",
+            "motivo": "El TTPa prolongado no distingue hemofilia A de B; solo el dosaje de factores lo hace."
+          }
         }
       ],
       "key_questions": [
@@ -1223,6 +1387,15 @@
           "weight": 3,
           "critical": false,
           "error_if_missing": "razonamiento_clinico"
+        },
+        {
+          "topic": "Dosaje de factores: factor VIII disminuido y factor IX normal",
+          "evidence": [
+            "factores_coagulacion"
+          ],
+          "weight": 4,
+          "critical": true,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "notes": [],
@@ -1237,6 +1410,9 @@
         "Coagulopatía perioperatoria adquirida": [
           "coagulacion_posoperatoria",
           "antecedentes_familiares"
+        ],
+        "Hemofilia B": [
+          "factores_coagulacion"
         ]
       }
     },
@@ -1286,6 +1462,34 @@
           "requires": [
             "exploracion_fisica"
           ]
+        },
+        {
+          "key": "radiografia_torax",
+          "category": "imagen",
+          "label": "Radiografía de tórax",
+          "text": "Consolidación en la base pulmonar derecha con broncograma aéreo, compatible con neumonía; sin colapso lobar ni desplazamiento de cisuras.",
+          "owner": "radiologia",
+          "requires": [
+            "radiografia_torax"
+          ],
+          "complemento": {
+            "fuente": "medlineplus_atelectasis",
+            "motivo": "Muestra el foco infeccioso (neumonía) y distingue la consolidación de una atelectasia."
+          }
+        },
+        {
+          "key": "hemograma",
+          "category": "laboratorio",
+          "label": "Hemograma",
+          "text": "Leucocitosis con neutrofilia.",
+          "owner": "laboratorio",
+          "requires": [
+            "hemograma"
+          ],
+          "complemento": {
+            "fuente": "cdc_sepsis",
+            "motivo": "Apoya un origen infeccioso frente a una respuesta inflamatoria no infecciosa."
+          }
         }
       ],
       "key_questions": [
@@ -1315,6 +1519,15 @@
           "weight": 3,
           "critical": false,
           "error_if_missing": "anamnesis_incompleta"
+        },
+        {
+          "topic": "Radiografía de tórax: consolidación en la base derecha (foco de la sepsis)",
+          "evidence": [
+            "radiografia_torax"
+          ],
+          "weight": 4,
+          "critical": true,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "notes": [
@@ -1329,6 +1542,13 @@
         "Delirio posoperatorio por causa metabólica o farmacológica": [
           "signos_vitales",
           "exploracion_fisica"
+        ],
+        "Síndrome de respuesta inflamatoria sistémica no infeccioso": [
+          "radiografia_torax",
+          "hemograma"
+        ],
+        "Atelectasia u otra causa de hipoxemia": [
+          "radiografia_torax"
         ]
       }
     },
@@ -1503,6 +1723,20 @@
           "requires": [
             "exploracion_fisica"
           ]
+        },
+        {
+          "key": "hemograma_bioquimica",
+          "category": "laboratorio",
+          "label": "Hemograma y perfil hepático",
+          "text": "Leucocitos y plaquetas normales; transaminasas normales.",
+          "owner": "laboratorio",
+          "requires": [
+            "hemograma"
+          ],
+          "complemento": {
+            "fuente": "cdc_ehrlichiosis",
+            "motivo": "Ehrlichiosis y anaplasmosis suelen bajar leucocitos y plaquetas y elevar las transaminasas."
+          }
         }
       ],
       "key_questions": [
@@ -1541,6 +1775,15 @@
           "weight": 3,
           "critical": false,
           "error_if_missing": "anamnesis_incompleta"
+        },
+        {
+          "topic": "Hemograma y perfil hepático normales",
+          "evidence": [
+            "hemograma_bioquimica"
+          ],
+          "weight": 3,
+          "critical": false,
+          "error_if_missing": "razonamiento_clinico"
         }
       ],
       "contraindications": [
@@ -1564,6 +1807,10 @@
         "Reacción local a picadura": [
           "exploracion_fisica",
           "signos_vitales"
+        ],
+        "Otras infecciones transmitidas por garrapatas": [
+          "hemograma_bioquimica",
+          "exploracion_fisica"
         ]
       }
     },

@@ -57,6 +57,26 @@
     "nice_sah": {
       "title": "NICE NG228: Subarachnoid haemorrhage caused by a ruptured aneurysm",
       "url": "https://www.nice.org.uk/guidance/ng228/chapter/Recommendations"
+    },
+    "medlineplus_atelectasis": {
+      "title": "MedlinePlus Medical Encyclopedia: Atelectasis",
+      "url": "https://medlineplus.gov/ency/article/000065.htm"
+    },
+    "medlineplus_eeg": {
+      "title": "MedlinePlus Medical Encyclopedia: EEG",
+      "url": "https://medlineplus.gov/ency/article/003931.htm"
+    },
+    "medlineplus_thyroid_storm": {
+      "title": "MedlinePlus Medical Encyclopedia: Thyroid storm",
+      "url": "https://medlineplus.gov/ency/article/000400.htm"
+    },
+    "medlineplus_postpartum_depression": {
+      "title": "MedlinePlus Medical Encyclopedia: Postpartum depression",
+      "url": "https://medlineplus.gov/ency/article/007215.htm"
+    },
+    "cdc_ehrlichiosis": {
+      "title": "CDC: Clinical signs and symptoms of ehrlichiosis",
+      "url": "https://www.cdc.gov/ehrlichiosis/hcp/clinical-signs/index.html"
     }
   },
   "cases": [
