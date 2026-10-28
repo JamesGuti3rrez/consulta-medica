@@ -1,8 +1,9 @@
-COMANDO: git diff 0cebb31 9aa930f -- backend/server frontend/public/js
-FECHA: 2026-10-27 03:28:53 UTC
+COMANDO: git diff 0cebb31 0666f9e -- backend/server frontend/public/js
+FECHA: 2026-10-28 05:09:33 UTC
 COMMITS DE CODIGO DE PRODUCCION:
-  9aa930f TA-017: el simulador envia la credencial de la consulta en cada peticion
-  b07ee1c TA-017: autorizacion de propietario en todas las operaciones de sesion
+  d0308cd TA-011: los comentarios del servidor y de las pruebas citan TA-011
+  ac7c0e1 TA-011: el simulador envia la credencial de la consulta en cada peticion
+  cd54a74 TA-011: autorizacion de propietario en todas las operaciones de sesion
 
  backend/server/api/ai.py                | 141 +++++++++++++++++++++++++++-----
  backend/server/orchestration/service.py |   9 +-
@@ -10,7 +11,7 @@ COMMITS DE CODIGO DE PRODUCCION:
  3 files changed, 148 insertions(+), 27 deletions(-)
 
 diff --git a/backend/server/api/ai.py b/backend/server/api/ai.py
-index 687f549..9649502 100644
+index 687f549..d84cb70 100644
 --- a/backend/server/api/ai.py
 +++ b/backend/server/api/ai.py
 @@ -2,9 +2,13 @@
@@ -91,7 +92,7 @@ index 687f549..9649502 100644
 +    authorization: str | None = Header(default=None),
 +    x_session_token: str | None = Header(default=None),
 +) -> str | None:
-+    """Política de TA-017 para toda operación sobre una sesión; devuelve el id del alumno, si lo hay.
++    """Política de TA-011 para toda operación sobre una sesión; devuelve el id del alumno, si lo hay.
 +
 +    - Sin credencial, o con una malformada o que Supabase rechaza: 401, antes de buscar la sesión.
 +    - Sesión de un alumno: solo su propio token (Authorization: Bearer) la abre.
@@ -242,7 +243,7 @@ index 687f549..9649502 100644
 +        print("[autorizacion] Supabase Auth no respondió al iniciar: la consulta empieza como de invitado")
          return None
 diff --git a/backend/server/orchestration/service.py b/backend/server/orchestration/service.py
-index 8362ca1..75ccd78 100644
+index 8362ca1..3a9b5cf 100644
 --- a/backend/server/orchestration/service.py
 +++ b/backend/server/orchestration/service.py
 @@ -35,7 +35,7 @@ class MultiAgentSessionService:
@@ -258,7 +259,7 @@ index 8362ca1..75ccd78 100644
              "evaluation": None,
              # Alumno con sesión iniciada que empezó la consulta: solo él puede guardarla. No es público.
              "owner_id": owner_id,
-+            # Consulta de invitado: hash SHA-256 de su credencial de capacidad (TA-017). Tampoco es público.
++            # Consulta de invitado: hash SHA-256 de su credencial de capacidad (TA-011). Tampoco es público.
 +            "access_token_hash": access_token_hash,
              "history": [],
              "started_at": _now(),

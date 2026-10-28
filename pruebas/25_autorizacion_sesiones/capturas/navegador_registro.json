@@ -1,7 +1,7 @@
 {
   "base_url": "http://localhost:3000",
   "caso": "MED-007",
-  "fecha": "2026-10-27T03:26:59.789Z",
+  "fecha": "2026-10-28T05:17:25.490Z",
   "peticiones": [
     {
       "metodo": "POST",
@@ -9,20 +9,20 @@
       "codigo": 200,
       "cabecera_x_session_token": "(ninguna)",
       "cabecera_authorization": "(ninguna)",
-      "session_token_recibido": "goDEZT…J4EA"
+      "session_token_recibido": "n6vjSp…zJkE"
     },
     {
       "metodo": "POST",
-      "ruta": "/api/ai/sessions/e3c1faf4-7d33-4620-b186-875fff3a5f01/message",
+      "ruta": "/api/ai/sessions/52876324-e1a5-49c3-9cf0-64447a713354/message",
       "codigo": 200,
-      "cabecera_x_session_token": "goDEZT…J4EA",
+      "cabecera_x_session_token": "n6vjSp…zJkE",
       "cabecera_authorization": "(ninguna)"
     },
     {
       "metodo": "POST",
-      "ruta": "/api/ai/sessions/e3c1faf4-7d33-4620-b186-875fff3a5f01/finish",
+      "ruta": "/api/ai/sessions/52876324-e1a5-49c3-9cf0-64447a713354/finish",
       "codigo": 200,
-      "cabecera_x_session_token": "goDEZT…J4EA",
+      "cabecera_x_session_token": "n6vjSp…zJkE",
       "cabecera_authorization": "(ninguna)"
     }
   ],

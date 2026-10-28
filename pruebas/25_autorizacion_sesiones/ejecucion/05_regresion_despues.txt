@@ -1,6 +1,6 @@
 DIRECTORIO: C:\Users\Usuario\Documents\consulta-medica\backend
-COMANDO: .venv\Scripts\python.exe -m pytest -q -p no:cacheprovider
-FECHA: 2026-10-27 03:35:22 UTC
+COMANDO: set SESSION_STORE=memoria&& set CASE_STORE=local&& set RAG_BACKEND=local&& set SYNTHETIC_CASE_DATA=false&& set LANGSMITH_TRACING=false&& .venv\Scripts\python.exe -m pytest -q -p no:cacheprovider
+FECHA: 2026-10-28 06:35:26 UTC
 CODIGO_SALIDA: 0
 
 STDOUT:
@@ -11,7 +11,7 @@ STDOUT:
 ........................................................................ [ 78%]
 ........................................................................ [ 93%]
 .............................                                            [100%]
-461 passed, 3 deselected in 214.13s (0:03:34)
+461 passed, 3 deselected in 19.92s
 
 
 STDERR:

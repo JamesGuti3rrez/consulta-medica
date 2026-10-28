@@ -1,11 +1,11 @@
-FECHA: 2026-10-27 03:44:14 UTC
-PREVIEW: https://consulta-medica-coubjba2a-james-gutierrezs-projects-49804000.vercel.app (rama ta-017-autorizacion-sesiones, commit 6224b1d, estado de GitHub: success)
+FECHA: 2026-10-28 05:20:30 UTC
+PREVIEW: https://consulta-medica-py4m5uyss-james-gutierrezs-projects-49804000.vercel.app (rama ta-011-autorizacion-sesiones, commit 104e52a, estado de GitHub: success)
 
-== curl -sI https://consulta-medica-coubjba2a-james-gutierrezs-projects-49804000.vercel.app/api/ai/sessions/00000000-0000-4000-8000-000000000000
+== curl -sI https://consulta-medica-py4m5uyss-james-gutierrezs-projects-49804000.vercel.app/api/ai/sessions/00000000-0000-4000-8000-000000000000
 HTTP/1.1 302 Found
-Location: https://vercel.com/sso-api?(parametros omitidos)
 Server: Vercel
-X-Vercel-Id: gru1::k4z7b-1793072655075-06651c2eaab4
+X-Vercel-Id: gru1::c4tmk-1793164829237-cc9cfc295e69
+Location: https://vercel.com/sso-api?(parametros omitidos)
 
 == cuerpo
 Protected by Vercel Authentication
