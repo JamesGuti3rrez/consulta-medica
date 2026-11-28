@@ -222,7 +222,8 @@ def run() -> list[dict[str, Any]]:
                             f"{case_id}: se esperaba {plan['agent']} y respondió {response.get('agent')}."
                         )
                     returned_ids = response.get("evidence_ids", [])
-                    if returned_ids != plan["evidence_ids"]:
+                    # El orden en que llega la evidencia no tiene significado; se comparan los conjuntos.
+                    if sorted(returned_ids) != sorted(plan["evidence_ids"]):
                         raise RuntimeError(
                             f"{case_id}: evidencia esperada {plan['evidence_ids']}; recibida {returned_ids}."
                         )
@@ -241,7 +242,13 @@ def run() -> list[dict[str, Any]]:
                 if not vitals_preserved:
                     raise RuntimeError(f"{case_id}: cambiaron los signos vitales del avatar.")
 
-                finished = _request_json(client, "POST", f"/api/ai/sessions/{session_id}/finish")
+                # HU-006: el cierre exige un diagnóstico escrito y la confirmación del alumno.
+                finished = _request_json(
+                    client,
+                    "POST",
+                    f"/api/ai/sessions/{session_id}/finish",
+                    json={"diagnosis": "Diagnóstico de prueba del recorrido automático", "confirmado": True},
+                )
                 evaluation = finished.get("evaluation")
                 if not evaluation:
                     raise RuntimeError(f"{case_id}: la API no devolvió la evaluación final.")
