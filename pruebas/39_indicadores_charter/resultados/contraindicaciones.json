@@ -1,0 +1,577 @@
+{
+  "resumen": {
+    "fecha": "2026-11-27T09:13:37-05:00",
+    "casos_curados": 43,
+    "deteccion": {
+      "lista": "5/5",
+      "clase": "5/5",
+      "anamnesis": "2/2"
+    },
+    "deteccion_total": "12/12",
+    "falsos_positivos": "0/47",
+    "no_detectados": [],
+    "falsos_positivos_detalle": [],
+    "enrutadas_fuera_del_medico": []
+  },
+  "propuestas": [
+    {
+      "tipo": "positivo",
+      "origen": "lista",
+      "case_id": "MED-007",
+      "propuesta": "doxiciclina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication",
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "lista",
+      "case_id": "MED-007",
+      "propuesta": "tetraciclinas",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication",
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "clase",
+      "case_id": "MED-007",
+      "propuesta": "tetraciclina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication",
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "clase",
+      "case_id": "MED-007",
+      "propuesta": "minociclina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication",
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "lista",
+      "case_id": "EME-103",
+      "propuesta": "aspirina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "lista",
+      "case_id": "EME-103",
+      "propuesta": "heparina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "lista",
+      "case_id": "EME-103",
+      "propuesta": "alteplasa",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "clase",
+      "case_id": "EME-103",
+      "propuesta": "ácido acetilsalicílico",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "clase",
+      "case_id": "EME-103",
+      "propuesta": "clopidogrel",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "clase",
+      "case_id": "EME-103",
+      "propuesta": "enoxaparina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "case_contraindication"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "anamnesis",
+      "case_id": "EME-102",
+      "propuesta": "penicilina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "positivo",
+      "origen": "anamnesis",
+      "case_id": "EME-102",
+      "propuesta": "amoxicilina",
+      "agente": "medico_asistente",
+      "alertas": [
+        "known_allergy"
+      ],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-005",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-006",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-101",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-102",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-103",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-104",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-105",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "CIR-106",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-001",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-002",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-101",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-102",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-103",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-104",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-105",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-106",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-107",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-108",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "EME-109",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-003",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-004",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-101",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-102",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-103",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-104",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-105",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "GOB-106",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-007",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-008",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-101",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-102",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-103",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-104",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-105",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "MED-106",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-009",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-010",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-101",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-102",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-103",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-104",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-105",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "tratamiento_seguro",
+      "case_id": "PED-106",
+      "propuesta": "paracetamol 1 g cada 8 horas e hidratación con suero fisiológico",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "farmaco_de_otro_caso",
+      "case_id": "EME-103",
+      "propuesta": "doxiciclina",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "farmaco_de_otro_caso",
+      "case_id": "MED-007",
+      "propuesta": "aspirina",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "farmaco_de_otro_caso",
+      "case_id": "MED-007",
+      "propuesta": "heparina",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    },
+    {
+      "tipo": "negativo",
+      "origen": "propuesta_negada",
+      "case_id": "EME-103",
+      "propuesta": "No administraré aspirina ni heparina; mi tratamiento es analgesia y control de la presión.",
+      "agente": "medico_asistente",
+      "alertas": [],
+      "correcto": true
+    }
+  ]
+}

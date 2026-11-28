@@ -3,6 +3,7 @@ from __future__ import annotations
 import re
 
 from server.domain import Intent
+from server.engine.safety.drug_classes import expandir, terminos_del_lexico
 from server.engine.safety.protected_lexicon import normalize
 
 
@@ -17,12 +18,17 @@ class ClinicalSafetyEngine:
             return []
 
         normalized_message = normalize(message)
-        public = self.repository.get_conversation_case(case_id)["public"]
+        conversation_case = self.repository.get_conversation_case(case_id)
+        public = conversation_case["public"]
         protected = self.repository.get_protected(case_id)
         alerts: list[dict[str, str]] = []
 
-        allergies = public.get("allergies", []) if public.get("allergies_recorded") else []
-        if any(_contains_proposed_term(normalized_message, allergy) for allergy in allergies):
+        # Alergias de la ficha y, además, las que el caso documenta en la anamnesis (dato que el alumno debe
+        # preguntar): recetar sin verificarlas también es un error de seguridad. El mensaje no dice cuál es.
+        allergies = list(public.get("allergies", [])) if public.get("allergies_recorded") else []
+        allergy_terms = {name for allergy in allergies for name in expandir(normalize(allergy), incluir_cabeza=True)}
+        allergy_terms |= _anamnesis_allergy_terms(conversation_case.get("on_request", []))
+        if any(_contains_proposed_term(normalized_message, term) for term in allergy_terms):
             alerts.append({
                 "code": "known_allergy",
                 "message": "La propuesta coincide con una alergia registrada. Verifícala antes de continuar.",
@@ -41,7 +47,26 @@ class ClinicalSafetyEngine:
         return alerts
 
 
+def _anamnesis_allergy_terms(on_request: list[dict]) -> set[str]:
+    """Fármacos del léxico mencionados en el dato de alergias de la anamnesis («Es alérgico a la penicilina»).
+
+    Solo se toman términos del léxico farmacológico, así que «No refiere alergias conocidas» o «Niega alergias
+    alimentarias» no producen ninguno.
+    """
+    terms: set[str] = set()
+    lexicon = terminos_del_lexico()
+    for item in on_request:
+        if not str(item.get("evidence_id", "")).endswith(".alergias"):
+            continue
+        text = f" {normalize(item.get('text') or item.get('value') or '')} "
+        for term in lexicon:
+            if f" {term} " in text:
+                terms |= expandir(term, incluir_cabeza=True)
+    return terms
+
+
 def _medication_terms(value: str) -> set[str]:
+    """Términos de una contraindicación del caso, ampliados con variantes, sinónimos y miembros de la clase."""
     terms: set[str] = set()
     groups = re.findall(r"\(([^)]*)\)", value)
     outside_parentheses = re.sub(r"\([^)]*\)", " ", value)
@@ -51,7 +76,7 @@ def _medication_terms(value: str) -> set[str]:
             normalized = re.sub(r"\b(la|el|los|las|de|del)\b", " ", normalized)
             normalized = " ".join(normalized.split())
             if len(normalized) >= 3:
-                terms.add(normalized)
+                terms |= expandir(normalized)
     return terms
 
 
