@@ -1,0 +1,153 @@
+{
+  "fecha": "2026-11-25T16:27:46-05:00",
+  "base_url": "https://consulta-medica-three.vercel.app",
+  "etiqueta": "vercel2",
+  "servidor": {
+    "topology": "star",
+    "orchestration": "langgraph-stategraph",
+    "decision_router": "deterministic",
+    "disclosure_policy": "reveal-policy-minimum-privilege",
+    "llm_mode": "groq-pool",
+    "case_store": "supabase",
+    "synthetic_case_data": true,
+    "synthetic_exam_data": true,
+    "rag_connected": false,
+    "retrieval_mode": "supabase-case-evidence",
+    "session_store": "supabase",
+    "langsmith_enabled": false,
+    "agents": [
+      "medico_asistente",
+      "paciente",
+      "laboratorio",
+      "radiologia",
+      "especialista"
+    ],
+    "gateway": [
+      {
+        "name": "groq-1",
+        "model": "openai/gpt-oss-20b",
+        "available": true
+      },
+      {
+        "name": "groq-2",
+        "model": "openai/gpt-oss-20b",
+        "available": true
+      },
+      {
+        "name": "groq-3",
+        "model": "openai/gpt-oss-20b",
+        "available": true
+      }
+    ]
+  },
+  "entorno_cliente": {
+    "fecha": "2026-11-25T16:27:46-05:00",
+    "python": "3.13.7",
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "procesador": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "nucleos_logicos": 12
+  },
+  "repeticiones": 2,
+  "casos": [
+    "CIR-006",
+    "CIR-101",
+    "EME-001",
+    "EME-002",
+    "GOB-003",
+    "GOB-004",
+    "MED-007",
+    "MED-101",
+    "PED-009",
+    "PED-101"
+  ],
+  "turnos_enviados": 200,
+  "turnos_ok": 191,
+  "errores_por_status": {
+    "503": 9
+  },
+  "errores_por_causa": {
+    "llm_no_disponible": 9
+  },
+  "detalles_error": [
+    "El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos."
+  ],
+  "inicio_sesion_ms": {
+    "n": 20,
+    "media": 422.46000000000004,
+    "de": 80.31916858449956,
+    "min": 355.5,
+    "p50": 403.2,
+    "p90": 456.52000000000004,
+    "p95": 491.0750000000002,
+    "p99": 685.2549999999997,
+    "max": 733.8
+  },
+  "turno_ms": {
+    "n": 191,
+    "media": 1412.6324607329843,
+    "de": 1602.3828300357522,
+    "min": 580.7,
+    "p50": 1199.6,
+    "p90": 1899.4,
+    "p95": 2100.3999999999996,
+    "p99": 4828.509999999997,
+    "max": 21760.0
+  },
+  "turno_sin_primero_ms": {
+    "n": 190,
+    "media": 1409.5663157894735,
+    "de": 1606.0544646131448,
+    "min": 580.7,
+    "p50": 1199.0,
+    "p90": 1858.8999999999999,
+    "p95": 2103.8800000000006,
+    "p99": 4834.711000000008,
+    "max": 21760.0
+  },
+  "turno_por_agente_ms": {
+    "laboratorio": {
+      "n": 14,
+      "media": 782.9428571428572,
+      "de": 122.84217964079399,
+      "min": 623.9,
+      "p50": 751.8,
+      "p90": 873.18,
+      "p95": 989.78,
+      "p99": 1119.1559999999997,
+      "max": 1151.5
+    },
+    "medico_asistente": {
+      "n": 98,
+      "media": 1142.0336734693878,
+      "de": 435.2225244189738,
+      "min": 580.7,
+      "p50": 1136.7,
+      "p90": 1497.12,
+      "p95": 1688.3650000000002,
+      "p99": 2029.7330000000024,
+      "max": 4126.0
+    },
+    "paciente": {
+      "n": 73,
+      "media": 1952.609589041096,
+      "de": 2450.832090964458,
+      "min": 886.1,
+      "p50": 1596.5,
+      "p90": 2193.5199999999995,
+      "p95": 2668.5600000000004,
+      "p99": 9971.15200000002,
+      "max": 21760.0
+    },
+    "radiologia": {
+      "n": 6,
+      "media": 731.9666666666667,
+      "de": 53.972906783558216,
+      "min": 681.2,
+      "p50": 723.8499999999999,
+      "p90": 782.8499999999999,
+      "p95": 808.875,
+      "p99": 829.6949999999999,
+      "max": 834.9
+    }
+  }
+}
