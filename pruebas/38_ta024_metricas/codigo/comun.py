@@ -21,6 +21,37 @@ def ahora() -> str:
     return datetime.now(LIMA).isoformat(timespec="seconds")
 
 
+# Mensajes con que la API responde 503 (backend/server/api/ai.py) y la causa que indica cada uno.
+CAUSAS_503 = {
+    "El simulador no puede responder en este momento": "llm_no_disponible",
+    "No se pudo acceder a las sesiones": "sesiones_supabase",
+    "El servicio de recuperación de evidencia no está disponible": "rag_supabase",
+}
+
+
+def detalle_error(respuesta=None, excepcion=None) -> tuple[str, str]:
+    """Devuelve (detalle, causa) de una respuesta fallida o de una excepción del cliente.
+
+    El detalle es el campo «detail» de la API (o el inicio del cuerpo si no es JSON), recortado a 200
+    caracteres. La causa clasifica los 503 conocidos; el resto queda como «http_<código>», «timeout» o
+    «red_<excepción>».
+    """
+    if excepcion is not None:
+        nombre = type(excepcion).__name__
+        return f"{nombre}: {excepcion}"[:200], "timeout" if "Timeout" in nombre else f"red_{nombre}"
+    if respuesta is None or respuesta.status_code == 200:
+        return "", ""
+    try:
+        cuerpo = respuesta.json()
+        detalle = cuerpo.get("detail") if isinstance(cuerpo, dict) else cuerpo
+        detalle = detalle if isinstance(detalle, str) else json.dumps(detalle, ensure_ascii=False)
+    except ValueError:
+        detalle = respuesta.text.strip()
+    detalle = " ".join((detalle or "").split())[:200]
+    causa = next((c for texto, c in CAUSAS_503.items() if texto in detalle), f"http_{respuesta.status_code}")
+    return detalle, causa
+
+
 def percentil(valores, p):
     """Percentil con interpolación lineal (método 'linear' de numpy, el habitual en informes)."""
     datos = sorted(valores)
