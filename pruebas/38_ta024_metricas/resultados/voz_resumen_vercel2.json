@@ -1,0 +1,71 @@
+{
+  "fecha": "2026-11-25T16:31:47-05:00",
+  "base_url": "https://consulta-medica-three.vercel.app",
+  "entorno_cliente": {
+    "fecha": "2026-11-25T16:31:47-05:00",
+    "python": "3.13.7",
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "procesador": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "nucleos_logicos": 12
+  },
+  "peticiones": 48,
+  "ok": 48,
+  "arranque_en_frio": {
+    "etiqueta": "vercel2",
+    "orden": 1,
+    "repeticion": 1,
+    "personaje": "patient",
+    "caracteres": 39,
+    "status": 200,
+    "primer_trozo_ms": 595.3,
+    "total_ms": 686.2,
+    "bytes": 19008,
+    "arranque_en_frio": true
+  },
+  "primer_trozo_ms": {
+    "n": 47,
+    "media": 366.62553191489366,
+    "de": 27.378478282776804,
+    "min": 313.4,
+    "p50": 363.1,
+    "p90": 407.74,
+    "p95": 416.46,
+    "p99": 425.31,
+    "max": 430.6
+  },
+  "total_ms": {
+    "n": 47,
+    "media": 503.48085106382973,
+    "de": 64.14179482005633,
+    "min": 390.9,
+    "p50": 487.7,
+    "p90": 585.3,
+    "p95": 611.45,
+    "p99": 671.544,
+    "max": 698.5
+  },
+  "por_personaje_primer_trozo_ms": {
+    "patient": {
+      "n": 23,
+      "media": 375.5695652173913,
+      "de": 28.13229194008856,
+      "min": 330.5,
+      "p50": 371.4,
+      "p90": 416.94,
+      "p95": 418.98,
+      "p99": 428.07000000000005,
+      "max": 430.6
+    },
+    "doctor": {
+      "n": 24,
+      "media": 358.0541666666666,
+      "de": 24.19685533227437,
+      "min": 313.4,
+      "p50": 357.1,
+      "p90": 391.24,
+      "p95": 399.5,
+      "p99": 408.801,
+      "max": 411.4
+    }
+  }
+}

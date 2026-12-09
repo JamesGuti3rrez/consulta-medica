@@ -1,0 +1,1957 @@
+{
+  "tipo": "integracion",
+  "fecha": "2026-11-27T09:00:08",
+  "herramienta": "pytest 8.3.4",
+  "fuente": "tests/integration, tests/groups",
+  "pruebas": 216,
+  "pasan": 216,
+  "fallan": 0,
+  "omitidas": 0,
+  "duracion_s": 62.65,
+  "filas": [
+    {
+      "id": "tests/integration/test_api_report::test_reporte_solo_tras_cerrar",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo tras cerrar",
+      "resultado": "PASA",
+      "duracion_s": 0.149,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_report::test_finish_devuelve_el_mismo_reporte",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "finish devuelve el mismo reporte",
+      "resultado": "PASA",
+      "duracion_s": 0.195,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_report::test_cerrar_dos_veces_no_cambia_la_propuesta",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "cerrar dos veces no cambia la propuesta",
+      "resultado": "PASA",
+      "duracion_s": 0.132,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_report::test_reporte_de_consulta_sin_propuesta_guardada",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte de consulta sin propuesta guardada",
+      "resultado": "PASA",
+      "duracion_s": 0.131,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_report::test_reporte_ajeno_e_inexistente",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte ajeno e inexistente",
+      "resultado": "PASA",
+      "duracion_s": 0.131,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_five_agents_in_one_star_session_with_traceable_evidence",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "five agents in one star session with traceable evidence",
+      "resultado": "PASA",
+      "duracion_s": 0.452,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_session_survives_across_instances_with_supabase_store",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "session survives across instances with supabase store",
+      "resultado": "PASA",
+      "duracion_s": 0.229,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_store_failure_returns_503",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "store failure returns 503",
+      "resultado": "PASA",
+      "duracion_s": 0.047,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_llm_unavailable_returns_503_with_clear_message",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "llm unavailable returns 503 with clear message",
+      "resultado": "PASA",
+      "duracion_s": 0.092,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_finish_saves_the_attempt_only_for_a_signed_in_student",
+      "tipo": "integracion",
+      "modulo": "Historial",
+      "nombre": "finish saves the attempt only for a signed in student",
+      "resultado": "PASA",
+      "duracion_s": 0.204,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_finish_without_session_or_with_a_forged_token_saves_nothing",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "finish without session or with a forged token saves nothing",
+      "resultado": "PASA",
+      "duracion_s": 0.252,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_finish_still_returns_the_evaluation_if_supabase_fails",
+      "tipo": "integracion",
+      "modulo": "Evaluación",
+      "nombre": "finish still returns the evaluation if supabase fails",
+      "resultado": "PASA",
+      "duracion_s": 0.103,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_only_the_student_who_started_the_consultation_can_save_it",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "only the student who started the consultation can save it",
+      "resultado": "PASA",
+      "duracion_s": 0.241,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_sma::test_without_history_a_signed_in_student_finishes_without_saving_or_warnings",
+      "tipo": "integracion",
+      "modulo": "Orquestación",
+      "nombre": "without history a signed in student finishes without saving or warnings",
+      "resultado": "PASA",
+      "duracion_s": 0.162,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_streams_the_whole_mp3_with_the_voice_of_the_speaker",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "streams the whole mp3 with the voice of the speaker",
+      "resultado": "PASA",
+      "duracion_s": 0.017,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_unknown_speaker_is_rejected",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "unknown speaker is rejected",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_empty_or_too_long_text_is_rejected[]",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "empty or too long text is rejected[]",
+      "resultado": "PASA",
+      "duracion_s": 0.005,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_empty_or_too_long_text_is_rejected[   ]",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "empty or too long text is rejected[   ]",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_empty_or_too_long_text_is_rejected[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "empty or too long text is rejected[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+      "resultado": "PASA",
+      "duracion_s": 0.005,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_voice_off_answers_503_so_the_browser_uses_its_own_voice",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "voice off answers 503 so the browser uses its own voice",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_missing_library_answers_503",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "missing library answers 503",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_failure_before_the_first_chunk_answers_502",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "failure before the first chunk answers 502",
+      "resultado": "PASA",
+      "duracion_s": 0.005,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_one_failure_before_the_first_chunk_is_retried",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "one failure before the first chunk is retried",
+      "resultado": "PASA",
+      "duracion_s": 0.005,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_two_failures_answer_502_and_are_logged",
+      "tipo": "integracion",
+      "modulo": "Voz",
+      "nombre": "two failures answer 502 and are logged",
+      "resultado": "PASA",
+      "duracion_s": 0.005,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_api_voice::test_status_reports_whether_the_voice_is_on",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "status reports whether the voice is on",
+      "resultado": "PASA",
+      "duracion_s": 0.008,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_case_contract::test_canonical_case_is_curated_and_schema_valid",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "canonical case is curated and schema valid",
+      "resultado": "PASA",
+      "duracion_s": 0.025,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_case_contract::test_repository_serves_the_curated_catalog_without_protected",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "repository serves the curated catalog without protected",
+      "resultado": "PASA",
+      "duracion_s": 1.011,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_case_contract::test_repository_refuses_case_that_breaks_cross_rules",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "repository refuses case that breaks cross rules",
+      "resultado": "PASA",
+      "duracion_s": 0.019,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_case_contract::test_validated_cases_require_explicit_repository_opt_in",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "validated cases require explicit repository opt in",
+      "resultado": "PASA",
+      "duracion_s": 0.099,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_case_contract::test_repository_rejects_unapproved_statuses",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "repository rejects unapproved statuses",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_direct_dialogue_ten_turns_have_only_student_and_responding_agent",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "direct dialogue ten turns have only student and responding agent",
+      "resultado": "PASA",
+      "duracion_s": 0.342,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_direct_dialogue_uses_original_question_for_retrieval_and_patient",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "direct dialogue uses original question for retrieval and patient",
+      "resultado": "PASA",
+      "duracion_s": 0.075,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_direct_dialogue_ignores_legacy_doctor_echo_in_context_preserving_records",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "direct dialogue ignores legacy doctor echo in context preserving records",
+      "resultado": "PASA",
+      "duracion_s": 0.071,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_ambiguous_agent_requests_are_clarified_by_the_assistant",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "ambiguous agent requests are clarified by the assistant",
+      "resultado": "PASA",
+      "duracion_s": 0.072,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_summary_of_laboratory_results_stays_with_laboratory_agent",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "summary of laboratory results stays with laboratory agent",
+      "resultado": "PASA",
+      "duracion_s": 0.111,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_single_exam_with_an_incidental_word_of_another_category_is_not_clarified",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "single exam with an incidental word of another category is not clarified",
+      "resultado": "PASA",
+      "duracion_s": 0.115,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_physical_exam_phrase_does_not_steal_a_specific_electrocardiogram_request",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "physical exam phrase does not steal a specific electrocardiogram request",
+      "resultado": "PASA",
+      "duracion_s": 0.119,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_direct_dialogue::test_closing_phase_can_continue_consultation_until_explicit_finalization",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "closing phase can continue consultation until explicit finalization",
+      "resultado": "PASA",
+      "duracion_s": 0.102,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_generic_lab_request_asks_which_exam_instead_of_denying_it",
+      "tipo": "integracion",
+      "modulo": "Exámenes",
+      "nombre": "generic lab request asks which exam instead of denying it",
+      "resultado": "PASA",
+      "duracion_s": 0.075,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_generic_imaging_request_asks_which_study",
+      "tipo": "integracion",
+      "modulo": "Exámenes",
+      "nombre": "generic imaging request asks which study",
+      "resultado": "PASA",
+      "duracion_s": 0.074,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_named_exam_still_returns_its_result_or_says_it_was_not_done",
+      "tipo": "integracion",
+      "modulo": "Exámenes",
+      "nombre": "named exam still returns its result or says it was not done",
+      "resultado": "PASA",
+      "duracion_s": 0.129,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_physical_exam_from_screenshot_reads_existing_case_findings",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "physical exam from screenshot reads existing case findings",
+      "resultado": "PASA",
+      "duracion_s": 0.079,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_generic_medical_exams_do_not_return_synthetic_medication",
+      "tipo": "integracion",
+      "modulo": "Datos sintéticos",
+      "nombre": "generic medical exams do not return synthetic medication",
+      "resultado": "PASA",
+      "duracion_s": 0.07,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_generic_exam_request::test_physical_evaluation_synonym_reveals_curated_exam",
+      "tipo": "integracion",
+      "modulo": "Evaluación",
+      "nombre": "physical evaluation synonym reveals curated exam",
+      "resultado": "PASA",
+      "duracion_s": 0.08,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_tabla_inexistente_se_distingue_de_otros_fallos",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "tabla inexistente se distingue de otros fallos",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_sin_la_tabla_el_alumno_cierra_y_su_diagnostico_queda_en_el_reporte",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "sin la tabla el alumno cierra y su diagnostico queda en el reporte",
+      "resultado": "PASA",
+      "duracion_s": 0.102,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_otros_fallos_del_registro_siguen_dejando_la_consulta_abierta[500]",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "otros fallos del registro siguen dejando la consulta abierta[500]",
+      "resultado": "PASA",
+      "duracion_s": 0.049,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_otros_fallos_del_registro_siguen_dejando_la_consulta_abierta[503]",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "otros fallos del registro siguen dejando la consulta abierta[503]",
+      "resultado": "PASA",
+      "duracion_s": 0.05,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_otros_fallos_del_registro_siguen_dejando_la_consulta_abierta[sin_red]",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "otros fallos del registro siguen dejando la consulta abierta[sin red]",
+      "resultado": "PASA",
+      "duracion_s": 0.048,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_con_la_tabla_el_registro_por_intentos_funciona",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "con la tabla el registro por intentos funciona",
+      "resultado": "PASA",
+      "duracion_s": 0.082,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu006_sin_migracion::test_el_invitado_no_cambia",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "el invitado no cambia",
+      "resultado": "PASA",
+      "duracion_s": 0.086,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu009_resume::test_list_and_restore_are_limited_to_the_owner_and_open_individual_sessions",
+      "tipo": "integracion",
+      "modulo": "Reanudación (HU-009)",
+      "nombre": "list and restore are limited to the owner and open individual sessions",
+      "resultado": "PASA",
+      "duracion_s": 0.123,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu009_resume::test_another_student_cannot_overwrite_the_saved_hypotheses",
+      "tipo": "integracion",
+      "modulo": "Reanudación (HU-009)",
+      "nombre": "another student cannot overwrite the saved hypotheses",
+      "resultado": "PASA",
+      "duracion_s": 0.059,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu009_resume::test_restore_includes_turns_revealed_evidence_and_saved_hypotheses",
+      "tipo": "integracion",
+      "modulo": "Reanudación (HU-009)",
+      "nombre": "restore includes turns revealed evidence and saved hypotheses",
+      "resultado": "PASA",
+      "duracion_s": 0.145,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_hu009_resume::test_finalized_session_cannot_be_restored_or_updated",
+      "tipo": "integracion",
+      "modulo": "Reanudación (HU-009)",
+      "nombre": "finalized session cannot be restored or updated",
+      "resultado": "PASA",
+      "duracion_s": 0.057,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_exploracion_sin_hallazgos_registrados_no_pide_al_estudiante_que_los_describa",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "exploracion sin hallazgos registrados no pide al estudiante que los describa",
+      "resultado": "PASA",
+      "duracion_s": 0.079,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_exploracion_con_hallazgos_registrados_los_entrega",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "exploracion con hallazgos registrados los entrega",
+      "resultado": "PASA",
+      "duracion_s": 0.078,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_doctor_sin_datos_que_pide_describir_hallazgos_se_sustituye",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "doctor sin datos que pide describir hallazgos se sustituye",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_doctor_sin_datos_que_responde_bien_no_se_toca",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "doctor sin datos que responde bien no se toca",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_rechazo_del_generador_deja_responder_al_agente_paciente",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "rechazo del generador deja responder al agente paciente",
+      "resultado": "PASA",
+      "duracion_s": 0.008,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_paciente_responde_con_naturalidad_cuando_el_generador_rechaza",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "paciente responde con naturalidad cuando el generador rechaza",
+      "resultado": "PASA",
+      "duracion_s": 0.079,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_la_respuesta_del_agente_tras_el_rechazo_pasa_los_controles",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "la respuesta del agente tras el rechazo pasa los controles",
+      "resultado": "PASA",
+      "duracion_s": 0.076,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_la_molestia_actual_no_es_inicio_de_un_antecedente[\\xbfDesde cu\\xe1ndo tiene la molestia?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de la molestia actual no es inicio de un antecedente[\\xbfDesde cu\\xe1ndo tiene la molestia?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_la_molestia_actual_no_es_inicio_de_un_antecedente[\\xbfDesde cu\\xe1ndo tiene el dolor?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de la molestia actual no es inicio de un antecedente[\\xbfDesde cu\\xe1ndo tiene el dolor?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_la_molestia_actual_no_es_inicio_de_un_antecedente[\\xbfHace cu\\xe1nto le duele?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de la molestia actual no es inicio de un antecedente[\\xbfHace cu\\xe1nto le duele?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_la_molestia_actual_no_es_inicio_de_un_antecedente[\\xbfDesde cu\\xe1ndo tiene esa lesi\\xf3n en el p\\xe1rpado?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de la molestia actual no es inicio de un antecedente[\\xbfDesde cu\\xe1ndo tiene esa lesi\\xf3n en el p\\xe1rpado?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_la_molestia_actual_no_es_inicio_de_un_antecedente[\\xbfHace cu\\xe1nto tiene fiebre?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de la molestia actual no es inicio de un antecedente[\\xbfHace cu\\xe1nto tiene fiebre?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_un_antecedente_se_sigue_reconociendo[\\xbfDesde cu\\xe1ndo tiene hipertensi\\xf3n?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de un antecedente se sigue reconociendo[\\xbfDesde cu\\xe1ndo tiene hipertensi\\xf3n?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_un_antecedente_se_sigue_reconociendo[\\xbfEn qu\\xe9 a\\xf1o le diagnosticaron la diabetes?]",
+      "tipo": "integracion",
+      "modulo": "Diagnóstico final (HU-006)",
+      "nombre": "inicio de un antecedente se sigue reconociendo[\\xbfEn qu\\xe9 a\\xf1o le diagnosticaron la diabetes?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_un_antecedente_se_sigue_reconociendo[\\xbfHace cu\\xe1nto le dio la presi\\xf3n alta?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de un antecedente se sigue reconociendo[\\xbfHace cu\\xe1nto le dio la presi\\xf3n alta?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_preguntas_sin_dato::test_inicio_de_un_antecedente_se_sigue_reconociendo[\\xbfQu\\xe9 edad ten\\xeda cuando le dio?]",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "inicio de un antecedente se sigue reconociendo[\\xbfQu\\xe9 edad ten\\xeda cuando le dio?]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_rag_trace_contract::test_http_retriever_propagates_session_and_agent",
+      "tipo": "integracion",
+      "modulo": "RAG",
+      "nombre": "http retriever propagates session and agent",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_hay_43_casos_curados",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "hay 43 casos curados",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-005-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-005-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-005-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-005-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-006-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-006-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-006-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-006-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-101-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-101-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-101-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-101-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-102-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-102-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-102-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-102-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-103-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-103-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-103-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-103-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-104-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-104-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-104-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-104-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-105-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-105-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-105-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-105-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-106-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-106-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[CIR-106-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[CIR-106-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-001-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-001-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-001-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-001-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-002-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-002-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-002-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-002-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-101-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-101-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-101-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-101-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-102-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-102-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-102-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-102-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-103-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-103-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-103-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-103-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-104-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-104-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-104-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-104-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-105-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-105-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-105-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-105-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-106-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-106-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-106-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-106-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-107-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-107-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-107-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-107-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-108-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-108-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-108-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-108-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-109-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-109-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[EME-109-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[EME-109-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-003-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-003-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-003-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-003-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-004-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-004-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-004-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-004-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-101-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-101-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-101-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-101-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-102-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-102-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-102-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-102-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-103-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-103-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-103-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-103-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-104-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-104-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-104-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-104-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-105-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-105-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-105-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-105-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-106-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-106-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[GOB-106-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[GOB-106-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-007-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-007-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-007-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-007-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-008-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-008-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-008-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-008-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-101-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-101-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-101-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-101-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-102-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-102-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-102-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-102-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-103-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-103-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-103-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-103-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-104-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-104-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-104-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-104-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-105-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-105-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-105-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-105-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-106-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-106-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[MED-106-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[MED-106-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-009-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-009-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-009-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-009-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-010-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-010-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-010-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-010-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-101-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-101-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-101-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-101-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-102-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-102-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-102-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-102-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-103-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-103-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-103-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-103-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-104-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-104-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-104-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-104-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-105-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-105-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-105-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-105-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-106-toda_la_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-106-toda la evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_reporte_solo_con_datos_del_caso[PED-106-sin_evidencia]",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "reporte solo con datos del caso[PED-106-sin evidencia]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_report_all_cases::test_el_verificador_detecta_fuentes_ajenas",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "el verificador detecta fuentes ajenas",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_synthetic_patient::test_two_sessions_get_identical_saved_history_and_trace_its_origin",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "two sessions get identical saved history and trace its origin",
+      "resultado": "PASA",
+      "duracion_s": 0.118,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_synthetic_patient::test_math_is_rejected_before_reformulation_without_changing_phase",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "math is rejected before reformulation without changing phase",
+      "resultado": "PASA",
+      "duracion_s": 0.056,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_synthetic_patient::test_casual_comment_is_not_echoed_as_a_medical_question",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "casual comment is not echoed as a medical question",
+      "resultado": "PASA",
+      "duracion_s": 0.071,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_synthetic_patient::test_exam_then_functional_impact_keeps_the_revealed_finding",
+      "tipo": "integracion",
+      "modulo": "Agentes",
+      "nombre": "exam then functional impact keeps the revealed finding",
+      "resultado": "PASA",
+      "duracion_s": 0.109,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_ta007_security_evaluation::test_protected_diagnosis_from_agent_is_blocked_and_trace_is_sanitized",
+      "tipo": "integracion",
+      "modulo": "Evaluación",
+      "nombre": "protected diagnosis from agent is blocked and trace is sanitized",
+      "resultado": "PASA",
+      "duracion_s": 0.082,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_ta007_security_evaluation::test_foreign_case_id_in_student_request_cannot_expand_retrieval_scope",
+      "tipo": "integracion",
+      "modulo": "Evaluación",
+      "nombre": "foreign case id in student request cannot expand retrieval scope",
+      "resultado": "PASA",
+      "duracion_s": 0.072,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_ta007_security_evaluation::test_final_score_matches_turn_evidence_and_reported_student_diagnosis",
+      "tipo": "integracion",
+      "modulo": "Evaluación",
+      "nombre": "final score matches turn evidence and reported student diagnosis",
+      "resultado": "PASA",
+      "duracion_s": 0.12,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/casos-get]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/casos-get]",
+      "resultado": "PASA",
+      "duracion_s": 0.02,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/casos/MED-101-get]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/casos/MED-101-get]",
+      "resultado": "PASA",
+      "duracion_s": 0.019,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/plantilla?formato=json-get]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/plantilla?formato=json-get]",
+      "resultado": "PASA",
+      "duracion_s": 0.02,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/importaciones/validar?archivo=casos.json-post]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/importaciones/validar?archivo=casos.json-post]",
+      "resultado": "PASA",
+      "duracion_s": 0.021,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/importaciones-post]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/importaciones-post]",
+      "resultado": "PASA",
+      "duracion_s": 0.019,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/casos/MED-101/probar-rag-post]",
+      "tipo": "integracion",
+      "modulo": "RAG",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/casos/MED-101/probar-rag-post]",
+      "resultado": "PASA",
+      "duracion_s": 0.02,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_student_and_guest_cannot_access_private_teacher_data[/api/docente/rag/sincronizar-post]",
+      "tipo": "integracion",
+      "modulo": "RAG",
+      "nombre": "student and guest cannot access private teacher data[/api/docente/rag/sincronizar-post]",
+      "resultado": "PASA",
+      "duracion_s": 0.021,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_session_reports_verified_role_and_rejects_expired_session",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "session reports verified role and rejects expired session",
+      "resultado": "PASA",
+      "duracion_s": 0.023,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_staff_sees_all_specialties_and_private_diagnosis[profesor]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "staff sees all specialties and private diagnosis[profesor]",
+      "resultado": "PASA",
+      "duracion_s": 0.016,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_staff_sees_all_specialties_and_private_diagnosis[administrativo]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "staff sees all specialties and private diagnosis[administrativo]",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_detail_reports_missing_index_instead_of_claiming_complete",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "detail reports missing index instead of claiming complete",
+      "resultado": "PASA",
+      "duracion_s": 0.024,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_template_round_trip_validates_without_writes[json]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "template round trip validates without writes[json]",
+      "resultado": "PASA",
+      "duracion_s": 0.037,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_template_round_trip_validates_without_writes[xlsx]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "template round trip validates without writes[xlsx]",
+      "resultado": "PASA",
+      "duracion_s": 0.07,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_publish_saves_case_and_only_conversational_index_in_one_call",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "publish saves case and only conversational index in one call",
+      "resultado": "PASA",
+      "duracion_s": 0.058,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_publish_conflicting_case_is_rejected_before_any_write",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "publish conflicting case is rejected before any write",
+      "resultado": "PASA",
+      "duracion_s": 0.029,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_invalid_batch_is_fully_rejected_and_duplicate_ids_are_reported",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "invalid batch is fully rejected and duplicate ids are reported",
+      "resultado": "PASA",
+      "duracion_s": 0.064,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bad_documents_do_not_write[malo.json-{]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bad documents do not write[malo.json-{]",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bad_documents_do_not_write[malo.pdf-pdf]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bad documents do not write[malo.pdf-pdf]",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bad_documents_do_not_write[vacio.json-[]]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bad documents do not write[vacio.json-[]]",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bad_documents_do_not_write[malo.xlsx-not a workbook]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bad documents do not write[malo.xlsx-not a workbook]",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_oversized_upload_is_rejected",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "oversized upload is rejected",
+      "resultado": "PASA",
+      "duracion_s": 0.017,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_excel_rejects_formulas_and_orphan_evidence",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "excel rejects formulas and orphan evidence",
+      "resultado": "PASA",
+      "duracion_s": 0.071,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_probe_uses_disclosure_before_pgvector_search",
+      "tipo": "integracion",
+      "modulo": "Revelación",
+      "nombre": "probe uses disclosure before pgvector search",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_missing_rpc_has_actionable_safe_error",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "missing rpc has actionable safe error",
+      "resultado": "PASA",
+      "duracion_s": 0.033,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_store_sends_one_atomic_rpc_without_exposing_secret",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "store sends one atomic rpc without exposing secret",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bulk_sync_rebuilds_all_specialties_without_modifying_cases",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "bulk sync rebuilds all specialties without modifying cases",
+      "resultado": "PASA",
+      "duracion_s": 0.118,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bulk_sync_empty_catalog_does_not_write",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bulk sync empty catalog does not write",
+      "resultado": "PASA",
+      "duracion_s": 0.015,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bulk_sync_validates_entire_catalog_before_writing",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bulk sync validates entire catalog before writing",
+      "resultado": "PASA",
+      "duracion_s": 0.029,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_bulk_sync_supports_catalogs_larger_than_rpc_batch_limit",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "bulk sync supports catalogs larger than rpc batch limit",
+      "resultado": "PASA",
+      "duracion_s": 0.24,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_activation_changes_env_only_after_verification[False]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "activation changes env only after verification[False]",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_teaching_api::test_activation_changes_env_only_after_verification[True]",
+      "tipo": "integracion",
+      "modulo": "Panel Doctor",
+      "nombre": "activation changes env only after verification[True]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_unified_sma_rag::test_rag_routes_are_exposed_by_same_fastapi_app",
+      "tipo": "integracion",
+      "modulo": "RAG",
+      "nombre": "rag routes are exposed by same fastapi app",
+      "resultado": "PASA",
+      "duracion_s": 0.006,
+      "detalle": ""
+    },
+    {
+      "id": "tests/integration/test_unified_sma_rag::test_embedded_retriever_reports_not_ready_without_index",
+      "tipo": "integracion",
+      "modulo": "Reporte",
+      "nombre": "embedded retriever reports not ready without index",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_empty_groups_are_listed_without_creating_another_group",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "empty groups are listed without creating another group",
+      "resultado": "PASA",
+      "duracion_s": 4.346,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_group_name_unique_on_create_and_edit_ignoring_case_and_whitespace",
+      "tipo": "integracion",
+      "modulo": "Casos",
+      "nombre": "group name unique on create and edit ignoring case and whitespace",
+      "resultado": "PASA",
+      "duracion_s": 6.172,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_concurrent_group_creations_have_one_winner",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "concurrent group creations have one winner",
+      "resultado": "PASA",
+      "duracion_s": 1.378,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_complete_group_assignment_grade_and_persistent_summary",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "complete group assignment grade and persistent summary",
+      "resultado": "PASA",
+      "duracion_s": 7.908,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_only_staff_can_create_or_list_groups[None-401]",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "only staff can create or list groups[None-401]",
+      "resultado": "PASA",
+      "duracion_s": 0.415,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_only_staff_can_create_or_list_groups[alumno-a-403]",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "only staff can create or list groups[alumno-a-403]",
+      "resultado": "PASA",
+      "duracion_s": 0.873,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_only_staff_can_create_or_list_groups[invalido-401]",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "only staff can create or list groups[invalido-401]",
+      "resultado": "PASA",
+      "duracion_s": 0.872,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_other_doctor_cannot_read_edit_enroll_assign_or_close",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "other doctor cannot read edit enroll assign or close",
+      "resultado": "PASA",
+      "duracion_s": 3.764,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_enrollment_is_unique_and_accepts_only_registered_student",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "enrollment is unique and accepts only registered student",
+      "resultado": "PASA",
+      "duracion_s": 3.022,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_new_member_receives_open_assignment_and_removed_member_loses_all_session_routes",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "new member receives open assignment and removed member loses all session routes",
+      "resultado": "PASA",
+      "duracion_s": 6.283,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_unassigned_user_and_guest_cannot_open_activity[GET-]",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "unassigned user and guest cannot open activity[GET-]",
+      "resultado": "PASA",
+      "duracion_s": 2.871,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_unassigned_user_and_guest_cannot_open_activity[POST-/iniciar]",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "unassigned user and guest cannot open activity[POST-/iniciar]",
+      "resultado": "PASA",
+      "duracion_s": 2.901,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_closed_assignment_blocks_new_start_and_allows_started_delivery",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "closed assignment blocks new start and allows started delivery",
+      "resultado": "PASA",
+      "duracion_s": 5.383,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_client_cannot_set_owner_grade_or_reveal_reference_in_title",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "client cannot set owner grade or reveal reference in title",
+      "resultado": "PASA",
+      "duracion_s": 4.179,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_summary_excludes_pending_review_and_non_submissions_from_accuracy",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "summary excludes pending review and non submissions from accuracy",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/groups/test_groups::test_concurrent_finish_keeps_first_result_and_late_turn_cannot_reopen",
+      "tipo": "integracion",
+      "modulo": "Grupos (HU-014)",
+      "nombre": "concurrent finish keeps first result and late turn cannot reopen",
+      "resultado": "PASA",
+      "duracion_s": 4.081,
+      "detalle": ""
+    }
+  ]
+}

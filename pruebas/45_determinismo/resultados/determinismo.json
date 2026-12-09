@@ -1,0 +1,33 @@
+{
+  "fecha": "2026-11-27T09:18:14",
+  "casos": 43,
+  "repeticiones": 100,
+  "segundos": 276.2,
+  "por_componente": {
+    "router": {
+      "entradas": 430,
+      "deterministas": 430,
+      "pct": 100.0
+    },
+    "revelacion": {
+      "entradas": 2580,
+      "deterministas": 2580,
+      "pct": 100.0
+    },
+    "evaluacion": {
+      "entradas": 129,
+      "deterministas": 129,
+      "pct": 100.0
+    },
+    "seguridad": {
+      "entradas": 43,
+      "deterministas": 43,
+      "pct": 100.0
+    }
+  },
+  "entradas_totales": 3182,
+  "entradas_deterministas": 3182,
+  "propuestas_de_tratamiento_con_alerta": 3,
+  "no_deterministas": [],
+  "pct_global": 100.0
+}

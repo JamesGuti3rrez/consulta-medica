@@ -1,0 +1,19 @@
+{
+  "validacion_diagnostico": {
+    "case_id": "CIR-005",
+    "estado": "Consulta abierta",
+    "entrada": "Diagnóstico vacío"
+  },
+  "hoja_evaluacion": {
+    "case_id": "CIR-005",
+    "http": 200,
+    "estado": "Consulta cerrada"
+  },
+  "segundo_turno": {
+    "case_id": "CIR-005",
+    "http": 200,
+    "agente": "laboratorio",
+    "estado": "Tu turno",
+    "entrada": "Transcripción de prueba"
+  }
+}

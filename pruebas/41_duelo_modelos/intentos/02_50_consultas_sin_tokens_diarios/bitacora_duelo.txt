@@ -1,0 +1,1 @@
+2026-11-27T11:43:33	openai/gpt-oss-120b	juez=openai/gpt-oss-120b	codigo=0	minutos=2.9

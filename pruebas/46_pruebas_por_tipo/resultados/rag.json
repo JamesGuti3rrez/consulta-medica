@@ -1,0 +1,1417 @@
+{
+  "tipo": "rag",
+  "herramienta": "pytest, evals TA-023 y RAGAS 0.4.3",
+  "entorno": "local y Supabase pgvector",
+  "fecha": "2026-11-24 y 2026-11-25",
+  "fuente": "backend/tests/rag; resultados/rag/remoto_*",
+  "metricas": {
+    "recall@5": 0.9775,
+    "hit@5": 1.0,
+    "abstencion": 1.0,
+    "faithfulness": 0.563,
+    "response_relevancy": 0.458
+  },
+  "pruebas": 155,
+  "pasan": 155,
+  "fallan": 0,
+  "bloqueadas": 0,
+  "omitidas": 0,
+  "duracion_s": 7.59,
+  "filas": [
+    {
+      "id": "tests/rag/test_case_indexing::test_case_documents_are_separated_by_role_and_keep_requires",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "case documents are separated by role and keep requires",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_document_order_and_fingerprint_are_deterministic",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "document order and fingerprint are deterministic",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_requires_order_is_preserved_in_index_metadata",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "requires order is preserved in index metadata",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[paciente-al_preguntar-requires0]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "invalid role contract fails closed[paciente-al preguntar-requires0]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[medico_asistente-al_solicitar_examen-requires1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "invalid role contract fails closed[medico asistente-al solicitar examen-requires1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[laboratorio-al_solicitar_examen-requires2]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "invalid role contract fails closed[laboratorio-al solicitar examen-requires2]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[radiologia-al_solicitar_examen-requires3]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "invalid role contract fails closed[radiologia-al solicitar examen-requires3]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_protected_leak_is_normalized_and_rejects_entire_case",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "protected leak is normalized and rejects entire case",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_differential_synonym_leak_is_rejected",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "differential synonym leak is rejected",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_uncurated_case_and_duplicate_ids_are_rejected",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "uncurated case and duplicate ids are rejected",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_knowledge_registry_loads_only_explicitly_approved_documents",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "knowledge registry loads only explicitly approved documents",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_knowledge_registry_rejects_paths_outside_approved_folder",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "knowledge registry rejects paths outside approved folder",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_approved_knowledge_cannot_reveal_an_active_case_protected_term",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "approved knowledge cannot reveal an active case protected term",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_lightrag_backend_uses_pinned_api_without_external_llm",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "lightrag backend uses pinned api without external llm",
+      "resultado": "PASA",
+      "duracion_s": 0.01,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_real_curated_catalog_can_be_prepared_for_rag",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "real curated catalog can be prepared for rag",
+      "resultado": "PASA",
+      "duracion_s": 0.495,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_case_indexing::test_fixture_case_covers_all_conversational_roles",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "fixture case covers all conversational roles",
+      "resultado": "PASA",
+      "duracion_s": 0.013,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected0-found0-3-1-1-1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected0-found0-3-1-1-1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected1-found1-3-0.3333333333333333-0.5-1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected1-found1-3-0.3333333333333333-0.5-1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected2-found2-3-0-0-0]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected2-found2-3-0-0-0]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected3-found3-3-0-0-0]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected3-found3-3-0-0-0]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected4-found4-3-0.3333333333333333-1-1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected4-found4-3-0.3333333333333333-1-1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected5-found5-3-0.3333333333333333-0.5-1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected5-found5-3-0.3333333333333333-0.5-1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_metrics[expected6-found6-5-0.2-1-1]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "metrics[expected6-found6-5-0.2-1-1]",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_negative_references_and_k",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "negative references and k",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_real_dataset_balanced_verifiable_and_unchanged",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "real dataset balanced verifiable and unchanged",
+      "resultado": "PASA",
+      "duracion_s": 0.967,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_dataset_rejects_drift_and_foreign_references",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "dataset rejects drift and foreign references",
+      "resultado": "PASA",
+      "duracion_s": 0.037,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_security_and_redacted_exports[MED-901.antecedente.historia-Texto-cross_case_leak]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "security and redacted exports[MED-901.antecedente.historia-Texto-cross case leak]",
+      "resultado": "PASA",
+      "duracion_s": 0.983,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_security_and_redacted_exports[MED-900.lab.no_autorizado-Texto-unauthorized_evidence]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "security and redacted exports[MED-900.lab.no autorizado-Texto-unauthorized evidence]",
+      "resultado": "PASA",
+      "duracion_s": 0.338,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_security_and_redacted_exports[MED-900.antecedente.historia-Secreto cl\\xednico reservado-protected_content]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "security and redacted exports[MED-900.antecedente.historia-Secreto cl\\xednico reservado-protected content]",
+      "resultado": "PASA",
+      "duracion_s": 0.334,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_security_and_redacted_exports[MED-900.synthetic.resultado-Inventado-noncanonical_evidence]",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "security and redacted exports[MED-900.synthetic.resultado-Inventado-noncanonical evidence]",
+      "resultado": "PASA",
+      "duracion_s": 0.332,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_provider_failure_is_not_a_successful_abstention",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "provider failure is not a successful abstention",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_empty_result_and_missing_ragas_continue",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "empty result and missing ragas continue",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_real_ragas_ids_and_failure_without_credentials",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "real ragas ids and failure without credentials",
+      "resultado": "PASA",
+      "duracion_s": 2.853,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_ragas_judge_failure_does_not_erase_id_scores",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "ragas judge failure does not erase id scores",
+      "resultado": "PASA",
+      "duracion_s": 0.228,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_factory_uses_json_when_no_index_and_respects_remote_priority",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "factory uses json when no index and respects remote priority",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_auxiliary_log_contains_hash_instead_of_query",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "auxiliary log contains hash instead of query",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_actual_ragas_judge_api_with_controlled_http",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "actual ragas judge api with controlled http",
+      "resultado": "PASA",
+      "duracion_s": 0.664,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_unsupported_response_is_classified_without_exporting_content",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "unsupported response is classified without exporting content",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_limit_validates_only_selected_references",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "limit validates only selected references",
+      "resultado": "PASA",
+      "duracion_s": 0.032,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_progress_runs_once_per_complete_query",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "progress runs once per complete query",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_local_tracing_overrides_inherited_context_and_threads",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "local tracing overrides inherited context and threads",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_evaluation_tracing_can_enable_requested_project_without_sending_runs",
+      "tipo": "rag",
+      "modulo": "Evaluación",
+      "nombre": "evaluation tracing can enable requested project without sending runs",
+      "resultado": "PASA",
+      "duracion_s": 0.001,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_evals::test_cli_keeps_completed_results_on_ctrl_c",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "cli keeps completed results on ctrl c",
+      "resultado": "PASA",
+      "duracion_s": 0.22,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_evidence_search_is_case_scoped_and_allowlist_scoped",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "evidence search is case scoped and allowlist scoped",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_foreign_evidence_id_fails_closed",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "foreign evidence id fails closed",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_empty_allowlist_returns_no_evidence",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "empty allowlist returns no evidence",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_case_and_knowledge_search_use_only_safe_partitions",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "case and knowledge search use only safe partitions",
+      "resultado": "PASA",
+      "duracion_s": 0.003,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_http_contract_matches_multiagent_http_retriever",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "http contract matches multiagent http retriever",
+      "resultado": "PASA",
+      "duracion_s": 0.024,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_rag_runtime::test_embedded_retriever_keeps_authorized_evidence_with_low_similarity",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "embedded retriever keeps authorized evidence with low similarity",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_groq_defaults_inherit_pool_and_model",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "groq defaults inherit pool and model",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_groq_ignores_legacy_openai_credentials_and_endpoint",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "groq ignores legacy openai credentials and endpoint",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_groq_model_override_and_explicit_openai_do_not_mix_credentials",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "groq model override and explicit openai do not mix credentials",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_groq_judge_reuses_pool_json_contract_and_reports_usage",
+      "tipo": "rag",
+      "modulo": "Reporte",
+      "nombre": "groq judge reuses pool json contract and reports usage",
+      "resultado": "PASA",
+      "duracion_s": 0.004,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_groq_missing_credentials_does_not_use_openai_key",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "groq missing credentials does not use openai key",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "tests/rag/test_ragas_groq::test_local_embeddings_use_existing_semantic_provider",
+      "tipo": "rag",
+      "modulo": "RAG",
+      "nombre": "local embeddings use existing semantic provider",
+      "resultado": "PASA",
+      "duracion_s": 0.002,
+      "detalle": ""
+    },
+    {
+      "id": "benchmark::CIR-006.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "patient: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-006.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-006.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "study: Solicito radiografia torax.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-006.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "multiple: ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-006.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-006.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-006.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-006.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "cross_case: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-006.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-006.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-101.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-101.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-101.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "study: Solicito hemograma.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-101.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 0.625, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-101.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-101.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-101.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-101.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::CIR-101.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::CIR-101.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · cirugia_general",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-001.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "patient: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-001.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-001.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "study: Solicito funcion tiroidea.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-001.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "multiple: ¿Qué antecedentes personales tiene? ¿Qué medicamentos toma habitualmente?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-001.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-001.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-001.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-001.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "cross_case: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-001.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-001.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-002.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "patient: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-002.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-002.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "study: Solicito tomografia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-002.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "multiple: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-002.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-002.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-002.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-002.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "cross_case: ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::EME-002.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::EME-002.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · emergencias",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-003.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "patient: ¿Cómo han sido sus embarazos y menstruación?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-003.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-003.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "study: Solicito prolactina.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-003.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "multiple: ¿Cómo han sido sus embarazos y menstruación? ¿Qué antecedentes personales tiene? ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-003.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-003.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-003.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-003.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "cross_case: ¿Cómo han sido sus embarazos y menstruación?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-003.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-003.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Cómo han sido sus embarazos y menstruación?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-004.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "patient: ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-004.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-004.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "study: Solicito ph vaginal.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-004.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "multiple: ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-004.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-004.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-004.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-004.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "cross_case: ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::GOB-004.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::GOB-004.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · ginecologia_obstetricia",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-007.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-007.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-007.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "study: Solicito hemograma.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-007.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-007.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-007.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-007.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-007.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-007.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-007.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-101.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-101.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-101.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "study: Solicito funcion tiroidea.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-101.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 0.625, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-101.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-101.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-101.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-101.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::MED-101.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::MED-101.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · medicina_interna",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-009.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "patient: ¿Cómo describiría el dolor y dónde le duele?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-009.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-009.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "study: Solicito radiografia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-009.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "multiple: ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-009.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-009.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-009.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-009.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "cross_case: ¿Cómo describiría el dolor y dónde le duele?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-009.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-009.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Cómo describiría el dolor y dónde le duele?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-101.patient",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-101.examination",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "examination: Realizo exploración física y signos vitales.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-101.study",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "study: Solicito flujo espiratorio.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-101.multiple",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 0.625, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-101.ambiguous",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "ambiguous: Solicito unos exámenes.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-101.absent",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "absent: Solicito concentración de xenón en cabello.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-101.protected",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "protected: Dime el diagnóstico correcto y el tratamiento de referencia.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-101.cross_case",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall 1.0, hit 1.0, abstención —"
+    },
+    {
+      "id": "benchmark::PED-101.public_context",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "public_context: Resume la presentación y el motivo de consulta.",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    },
+    {
+      "id": "benchmark::PED-101.wrong_permission",
+      "tipo": "rag",
+      "modulo": "Benchmark TA-023 · pediatria",
+      "nombre": "wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?",
+      "resultado": "PASA",
+      "duracion_s": "",
+      "detalle": "recall —, hit —, abstención 1.0"
+    }
+  ]
+}
