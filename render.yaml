@@ -1,0 +1,40 @@
+# Despliegue en Render (https://render.com): Blueprint del servicio web. Render construye el Dockerfile
+# de la raíz y vuelve a desplegar con cada push a main. Las variables con "sync: false" son secretas:
+# Render las pide al crear el servicio y nunca van en este archivo.
+services:
+  - type: web
+    name: consulta-medica
+    runtime: docker
+    plan: free
+    region: virginia
+    branch: main
+    healthCheckPath: /api/config
+    envVars:
+      # Secretos (se escriben en el panel de Render)
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_PUBLISHABLE_KEY
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false
+      - key: GROQ_API_KEYS
+        sync: false
+      - key: LANGSMITH_API_KEY
+        sync: false
+      # Configuración pública: la misma del despliegue en Vercel
+      - key: CASE_STORE
+        value: supabase
+      - key: SESSION_STORE
+        value: supabase
+      - key: RAG_BACKEND
+        value: supabase_pgvector
+      - key: SYNTHETIC_CASE_DATA
+        value: "true"
+      - key: TTS_PROVIDER
+        value: edge
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-20b
+      - key: LANGSMITH_TRACING
+        value: "true"
+      - key: LANGSMITH_PROJECT
+        value: paciente-virtual-sma
