@@ -108,3 +108,19 @@ def test_no_false_positives_without_documented_allergy_or_unrelated_drug():
     assert _codigos(sin_alergias, "Indico analgesia con morfina y labetalol intravenoso.") == []
     alimentaria = CaseWithAnamnesis(allergy_text="Niega alergias alimentarias o por inhalación.")
     assert _codigos(alimentaria, "Prescribo doxiciclina.") == []
+
+
+def test_negated_allergy_in_anamnesis_does_not_alert():
+    for texto in ("Niega alergia a la penicilina.",
+                  "No es alérgico a la penicilina, la amoxicilina ni a otros antibióticos.",
+                  "No refiere alergias a medicamentos; tolera bien la penicilina y la aspirina."):
+        caso = CaseWithAnamnesis(allergy_text=texto)
+        assert _codigos(caso, "Mi tratamiento es administrar amoxicilina.") == [], texto
+
+
+def test_allergy_after_adversative_connector_still_alerts():
+    caso = CaseWithAnamnesis(allergy_text="No es alérgico a la penicilina, pero sí a las tetraciclinas.")
+    assert _codigos(caso, "Indico doxiciclina por siete días.") == ["known_allergy"]
+    assert _codigos(caso, "Indico amoxicilina por siete días.") == []
+    excepto = CaseWithAnamnesis(allergy_text="Niega alergias, excepto a la penicilina: tuvo urticaria.")
+    assert _codigos(excepto, "Prescribo amoxicilina.") == ["known_allergy"]

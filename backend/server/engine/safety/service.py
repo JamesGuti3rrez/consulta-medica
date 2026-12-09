@@ -47,21 +47,51 @@ class ClinicalSafetyEngine:
         return alerts
 
 
+# Frases que niegan la alergia dentro de una cláusula («Niega alergia a la penicilina», «No es alérgico a…»).
+_NEGACION_ALERGIA = re.compile(
+    r"\b(?:niega|descarta|sin alergias?|no (?:refiere|tiene|presenta|reporta|conoce|hay|es alergic[oa]s?))\b"
+)
+# Conectores que abren una cláusula nueva: «No es alérgico a la penicilina, pero sí a las tetraciclinas».
+_CONECTOR_ADVERSATIVO = re.compile(r"\b(?:pero|aunque|sin embargo|excepto|salvo|a excepcion de)\b")
+# Palabras que muestran que la cláusula habla de una alergia o reacción y no de un fármaco que se tolera.
+_REACCION = re.compile(r"\b(?:alergi\w*|anafila\w*|reaccion\w*|urticaria|ronchas|hipersensib\w*|intoleran\w*)\b")
+
+
+def _clausulas(texto: str) -> list[tuple[str, bool]]:
+    """Separa el texto en oraciones y, dentro de cada una, en las partes que abre un conector adversativo.
+
+    Devuelve cada parte con un indicador de si la abre un conector («excepto a la penicilina»). No se corta en
+    las comas: en «Niega alergia a la penicilina, la amoxicilina y la cefalexina» la negación alcanza a toda la
+    enumeración.
+    """
+    partes: list[tuple[str, bool]] = []
+    for oracion in re.split(r"[.;:!?\n]+", texto):
+        trozos = _CONECTOR_ADVERSATIVO.split(normalize(oracion))
+        partes.extend((trozo, i > 0) for i, trozo in enumerate(trozos) if trozo.strip())
+    return partes
+
+
 def _anamnesis_allergy_terms(on_request: list[dict]) -> set[str]:
     """Fármacos del léxico mencionados en el dato de alergias de la anamnesis («Es alérgico a la penicilina»).
 
     Solo se toman términos del léxico farmacológico, así que «No refiere alergias conocidas» o «Niega alergias
-    alimentarias» no producen ninguno.
+    alimentarias» no producen ninguno. Un fármaco cuenta solo si su cláusula habla de una alergia o reacción, o
+    la abre un conector de excepción («Niega alergias, excepto a la penicilina»), y no lo precede una negación
+    («Niega alergia a la penicilina»; «tolera bien la aspirina» tampoco cuenta).
     """
     terms: set[str] = set()
     lexicon = terminos_del_lexico()
     for item in on_request:
         if not str(item.get("evidence_id", "")).endswith(".alergias"):
             continue
-        text = f" {normalize(item.get('text') or item.get('value') or '')} "
-        for term in lexicon:
-            if f" {term} " in text:
-                terms |= expandir(term, incluir_cabeza=True)
+        for clausula, tras_conector in _clausulas(str(item.get("text") or item.get("value") or "")):
+            if not (tras_conector or _REACCION.search(clausula)):
+                continue
+            text = f" {clausula} "
+            for term in lexicon:
+                index = text.find(f" {term} ")
+                if index >= 0 and not _NEGACION_ALERGIA.search(text[:index]):
+                    terms |= expandir(term, incluir_cabeza=True)
     return terms
 
 
