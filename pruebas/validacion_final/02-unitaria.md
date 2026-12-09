@@ -1,6 +1,6 @@
 # Prueba unitaria
 
-> **02 · UNIDADES AISLADAS** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **02 · UNIDADES AISLADAS** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -28,8 +28,8 @@ El resumen del 27 nov 2026 registra 429/429 aprobadas, con pytest 8.3.4 y Node -
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Sprint3.docx)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Validacion_final.pdf)
+- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Validacion_final.docx)
 - [Resumen de resultados por tipo](../46_pruebas_por_tipo/resultados/resumen_por_tipo.csv)
 
 ## Alcance
@@ -38,4 +38,4 @@ El total y la duración describen esa ejecución concreta. Para certificar el es
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)
