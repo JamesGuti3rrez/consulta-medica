@@ -1,0 +1,28 @@
+# Lo que no entra en la imagen de Docker (Render). Los secretos van en las variables del servicio.
+.git/
+.env
+.env.*
+!.env.example
+.venv/
+backend/.venv/
+backend/logs/
+backend/tests/
+backend/run_tests.py
+backend/evals/
+**/__pycache__/
+*.egg-info/
+node_modules/
+.vercel/
+.superpowers/
+DOCUMENTOS DEL PROYECTO/
+docs/
+pruebas/
+data/raw/
+data/interim/
+data/indexes/
+Entregables/
+supabase/
+# Se generan dentro de la imagen con npm ci y npm run build
+frontend/public/vendor/
+frontend/public/css/tailwind-portada.css
+frontend/public/css/tailwind-simulacion.css
