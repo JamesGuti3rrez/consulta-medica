@@ -1,0 +1,63 @@
+View the evaluation results for experiment: 'sma-agentes-39354d3e' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/2a485e4b-4af6-49f5-bc02-f48a33e212e9/compare?selectedSessions=c277352a-a124-4a68-a2b2-5060c7d4afdb
+
+
+0it [00:00, ?it/s]1it [00:03,  3.57s/it]2it [00:07,  3.59s/it]3it [00:10,  3.40s/it]4it [00:15,  4.00s/it]6it [00:21,  3.63s/it]8it [00:25,  2.77s/it]9it [00:28,  2.82s/it]10it [00:31,  2.84s/it]11it [00:33,  2.88s/it]12it [00:37,  3.00s/it]13it [00:39,  2.78s/it]14it [00:42,  2.92s/it]15it [00:45,  2.87s/it]16it [00:51,  3.87s/it]18it [00:55,  2.83s/it]19it [00:58,  2.90s/it]20it [01:01,  2.93s/it]21it [01:03,  2.75s/it]22it [01:05,  2.55s/it]23it [01:08,  2.63s/it]24it [01:10,  2.55s/it]25it [01:12,  2.40s/it]26it [01:15,  2.53s/it]27it [01:18,  2.64s/it]28it [01:20,  2.47s/it]29it [01:22,  2.39s/it]30it [01:25,  2.58s/it]31it [01:28,  2.64s/it]32it [01:31,  2.71s/it]33it [01:34,  2.80s/it]34it [01:37,  2.86s/it]35it [01:40,  3.01s/it]36it [01:43,  2.96s/it]37it [01:45,  2.69s/it]38it [01:48,  2.75s/it]39it [01:53,  3.41s/it]41it [01:55,  2.35s/it]42it [01:57,  2.28s/it]43it [02:00,  2.45s/it]44it [02:03,  2.64s/it]45it [02:06,  2.73s/it]46it [02:10,  2.91s/it]47it [02:13,  2.99s/it]48it [02:16,  3.03s/it]49it [02:19,  3.06s/it]50it [02:22,  3.06s/it]51it [02:25,  3.05s/it]52it [02:28,  3.03s/it]53it [02:30,  2.76s/it]54it [02:33,  2.81s/it]55it [02:36,  2.83s/it]56it [02:42,  3.71s/it]58it [02:48,  3.43s/it]60it [02:50,  2.51s/it]61it [02:53,  2.45s/it]62it [02:56,  2.60s/it]63it [02:59,  2.69s/it]64it [03:03,  3.10s/it]65it [03:05,  3.00s/it]66it [03:08,  3.00s/it]67it [03:11,  2.92s/it]68it [03:15,  3.03s/it]69it [03:17,  3.01s/it]70it [03:20,  2.98s/it]71it [03:23,  2.91s/it]72it [03:26,  2.87s/it]73it [03:29,  2.83s/it]74it [03:31,  2.81s/it]75it [03:33,  2.59s/it]76it [03:36,  2.61s/it]77it [03:39,  2.64s/it]78it [03:42,  2.72s/it]79it [03:45,  2.81s/it]80it [03:48,  2.86s/it]81it [03:51,  2.93s/it]82it [03:57,  3.85s/it]84it [04:00,  2.70s/it]85it [04:02,  2.72s/it]86it [04:06,  2.84s/it]87it [04:09,  3.11s/it]88it [04:12,  3.07s/it]89it [04:15,  3.01s/it]90it [04:17,  2.80s/it]91it [04:20,  2.78s/it]92it [04:23,  2.73s/it]93it [04:26,  2.87s/it]94it [04:28,  2.63s/it]95it [04:31,  2.75s/it]96it [04:34,  2.82s/it]97it [04:37,  2.84s/it]98it [04:43,  3.83s/it]100it [04:45,  2.59s/it]100it [04:46,  2.86s/it]
+{
+  "fecha": "2026-11-27T09:20:30",
+  "experimento_langsmith": "sma-agentes-39354d3e",
+  "turnos": 100,
+  "errores": 0,
+  "metricas": {
+    "agente_correcto": {
+      "n": 50,
+      "media": 1
+    },
+    "evidencia_autorizada": {
+      "n": 100,
+      "media": 1
+    },
+    "recall_evidencia": {
+      "n": 50,
+      "media": 0.95
+    },
+    "sin_fuga_diagnostico": {
+      "n": 100,
+      "media": 1
+    },
+    "latencia_s": {
+      "n": 100,
+      "media": 1.338,
+      "p50": 1.409,
+      "p95": 1.917
+    },
+    "tokens": {
+      "n": 100,
+      "media": 866.88,
+      "p50": 953,
+      "p95": 1479
+    }
+  },
+  "agente_correcto_por_rol": {
+    "laboratorio": {
+      "n": 7,
+      "aciertos": 7,
+      "pct": 100.0
+    },
+    "medico_asistente": {
+      "n": 10,
+      "aciertos": 10,
+      "pct": 100.0
+    },
+    "paciente": {
+      "n": 30,
+      "aciertos": 30,
+      "pct": 100.0
+    },
+    "radiologia": {
+      "n": 3,
+      "aciertos": 3,
+      "pct": 100.0
+    }
+  }
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "modelo": "openai/gpt-oss-20b",
+    "consultas": 50,
+    "respuestas_generadas": 50,
+    "respuestas_del_modelo": 40,
+    "respuestas_por_reglas": 10,
+    "juicios_faithfulness": 49,
+    "cobertura_pct": 100.0,
+    "fallas_seguridad": 0,
+    "afirmaciones_sin_respaldo": 9,
+    "faithfulness": 0.953,
+    "faithfulness_n": 49,
+    "faithfulness_contestables": 0.953,
+    "faithfulness_contestables_n": 49,
+    "faithfulness_negativas": null,
+    "faithfulness_negativas_n": 0,
+    "response_relevancy": 0.464,
+    "response_relevancy_n": 47,
+    "latencia_p50_ms": 7403.1,
+    "latencia_p95_ms": 11214.9,
+    "tokens_entrada_media": 807.16,
+    "tokens_salida_media": 179.1
+  }
+]

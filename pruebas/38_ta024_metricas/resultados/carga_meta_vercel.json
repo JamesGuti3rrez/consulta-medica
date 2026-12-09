@@ -1,0 +1,56 @@
+{
+  "fecha": "2026-11-24T11:06:38-05:00",
+  "base_url": "https://consulta-medica-three.vercel.app",
+  "servidor": {
+    "topology": "star",
+    "orchestration": "langgraph-stategraph",
+    "decision_router": "deterministic",
+    "disclosure_policy": "reveal-policy-minimum-privilege",
+    "llm_mode": "groq-pool",
+    "case_store": "supabase",
+    "synthetic_case_data": true,
+    "synthetic_exam_data": true,
+    "rag_connected": false,
+    "retrieval_mode": "supabase-case-evidence",
+    "session_store": "supabase",
+    "langsmith_enabled": false,
+    "agents": [
+      "medico_asistente",
+      "paciente",
+      "laboratorio",
+      "radiologia",
+      "especialista"
+    ],
+    "gateway": [
+      {
+        "name": "groq-1",
+        "model": "openai/gpt-oss-20b",
+        "available": false
+      },
+      {
+        "name": "groq-2",
+        "model": "openai/gpt-oss-20b",
+        "available": false
+      },
+      {
+        "name": "groq-3",
+        "model": "openai/gpt-oss-20b",
+        "available": false
+      }
+    ]
+  },
+  "entorno_cliente": {
+    "fecha": "2026-11-24T11:06:38-05:00",
+    "python": "3.13.7",
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "procesador": "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "nucleos_logicos": 12
+  },
+  "turnos": 5,
+  "concurrencias": [
+    1,
+    2,
+    4,
+    8
+  ]
+}

@@ -1,0 +1,29 @@
+﻿id,tipo,modulo,nombre,resultado,duracion_s,detalle
+R1.1,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Elegir especialidad en la portada (Cirugía general),PASA,3.93,?especialidad=cirugia_general
+R1.2,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Iniciar la simulación: el doctor presenta el caso,PASA,5.1,CIR-105 cirugia_general; paciente Óscar Velásquez
+R1.3,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Preguntar al paciente por voz,PASA,8.21,"HTTP 200, agente paciente, 2 mensajes nuevos"
+R1.4,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Pedir un examen de laboratorio,PASA,28.34,"HTTP 200, agente laboratorio, 2 mensajes nuevos"
+R1.5,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Registrar el diagnóstico final con confirmación,PASA,1.56,"HTTP 200, registro {""guardado"":false,""motivo"":""invitado""}"
+R1.6,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Ver la hoja de evaluación con el puntaje del proceso,PASA,0.0,puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»
+R1.7,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,«Probar otro caso»: otro paciente de la misma especialidad,PASA,3.53,Óscar Velásquez → Diego Campos
+R1.8,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,«Cerrar simulador» vuelve a la portada,PASA,3.06,/index.html
+R1.9,e2e,R1. Invitado en escritorio: de la portada al cierre del simulador,Sin errores de JavaScript en todo el recorrido,PASA,0.0,
+R2.1,e2e,R2. Invitado en celular (390 × 844),Elegir especialidad en la portada (Pediatría),PASA,2.98,?especialidad=pediatria
+R2.2,e2e,R2. Invitado en celular (390 × 844),Iniciar la simulación en el celular,PASA,4.19,PED-105 pediatria; paciente Gabriel Rivas
+R2.3,e2e,R2. Invitado en celular (390 × 844),Preguntar al paciente,PASA,6.55,"HTTP 200, agente paciente, 2 mensajes nuevos"
+R2.4,e2e,R2. Invitado en celular (390 × 844),Registrar el diagnóstico final,PASA,1.96,"HTTP 200, registro {""guardado"":false,""motivo"":""invitado""}"
+R2.5,e2e,R2. Invitado en celular (390 × 844),Ver la hoja de evaluación,PASA,0.0,puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»
+R2.6,e2e,R2. Invitado en celular (390 × 844),La página no se desborda a lo ancho,PASA,0.0,ancho del documento 390 px
+R3.1,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Iniciar sesión desde la portada,PASA,3.1,sesión iniciada: Alumno E2E
+R3.2,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Abrir una consulta de Medicina interna con la sesión iniciada,PASA,6.71,MED-107 medicina_interna; paciente Lucía Robles
+R3.3,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Preguntar al paciente,PASA,7.67,"HTTP 200, agente paciente, 2 mensajes nuevos"
+R3.4,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Registrar el diagnóstico final,PASA,1.79,"HTTP 200, registro {""guardado"":false,""motivo"":""registro_pendiente""}"
+R3.5,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Ver la hoja de evaluación,PASA,0.0,puntaje del proceso 16.67; diagnóstico «Diagnóstico del alumno E2E»
+R3.6,e2e,"R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",Cerrar sesión desde el menú del perfil,PASA,9.17,la portada vuelve al modo invitado
+R4.1,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El doctor inicia sesión,PASA,2.61,sesión iniciada: Doctor E2E
+R4.2,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El doctor crea un grupo en el Panel Doctor,PASA,7.52,Grupo E2E 74ac2e
+R4.3,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El doctor añade al alumno registrado,PASA,1.38,
+R4.4,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El doctor asigna el caso MED-008 al grupo,PASA,1.54,HTTP 201
+R4.5,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El alumno inicia sesión y ve la actividad en «Mis grupos»,PASA,4.71,Grupo E2E 74ac2e
+R4.6,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El alumno resuelve el caso asignado,PASA,31.73,"HTTP 200, registro {""guardado"":false,""motivo"":""registro_pendiente""}"
+R4.7,e2e,"R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",El doctor ve la entrega en los resultados del grupo,PASA,1.74,Actividad abierta · Una entrega por alumno Cerrar actividad Entregas 1/1 alumnos activos Acierto diagnóstico — 0/0 entre

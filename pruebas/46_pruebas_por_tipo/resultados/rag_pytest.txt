@@ -1,0 +1,19 @@
+.......................................................                  [100%]
+============================== warnings summary ===============================
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\client.py:406: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    instructor.Mode.FUNCTIONS,
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\process_response.py:222: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\function_calls.py:114: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\46_pruebas_por_tipo\resultados\rag_junit.xml -
+55 passed, 5 warnings in 8.43s

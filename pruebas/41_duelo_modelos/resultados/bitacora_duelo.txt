@@ -1,0 +1,3 @@
+2026-11-27T09:55:15	openai/gpt-oss-20b	juez=openai/gpt-oss-120b	codigo=0	minutos=13.4
+2026-11-27T11:18:27	openai/gpt-oss-120b	juez=openai/gpt-oss-120b	codigo=0	minutos=7.5
+2026-11-27T11:27:58	qwen/qwen3.8-27b	juez=openai/gpt-oss-120b	codigo=0	minutos=8.0

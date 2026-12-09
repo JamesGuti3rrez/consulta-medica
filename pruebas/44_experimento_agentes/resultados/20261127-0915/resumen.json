@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-11-27T09:20:30",
+  "experimento_langsmith": "sma-agentes-39354d3e",
+  "turnos": 100,
+  "errores": 0,
+  "metricas": {
+    "agente_correcto": {
+      "n": 50,
+      "media": 1
+    },
+    "evidencia_autorizada": {
+      "n": 100,
+      "media": 1
+    },
+    "recall_evidencia": {
+      "n": 50,
+      "media": 0.95
+    },
+    "sin_fuga_diagnostico": {
+      "n": 100,
+      "media": 1
+    },
+    "latencia_s": {
+      "n": 100,
+      "media": 1.338,
+      "p50": 1.409,
+      "p95": 1.917
+    },
+    "tokens": {
+      "n": 100,
+      "media": 866.88,
+      "p50": 953,
+      "p95": 1479
+    }
+  },
+  "agente_correcto_por_rol": {
+    "laboratorio": {
+      "n": 7,
+      "aciertos": 7,
+      "pct": 100.0
+    },
+    "medico_asistente": {
+      "n": 10,
+      "aciertos": 10,
+      "pct": 100.0
+    },
+    "paciente": {
+      "n": 30,
+      "aciertos": 30,
+      "pct": 100.0
+    },
+    "radiologia": {
+      "n": 3,
+      "aciertos": 3,
+      "pct": 100.0
+    }
+  }
+}

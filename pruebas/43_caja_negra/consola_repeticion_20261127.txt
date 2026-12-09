@@ -1,0 +1,29 @@
+Caja negra contra https://consulta-medica-three.vercel.app
+
+
+== Escenario 2: Autorización de sesiones de consulta (TA-011)
+PASA       E2.C1  El alumno dueño lee y escribe en su sesión con su token  (3032 ms)  GET 200, mensaje 200
+PASA       E2.C2  Otro alumno no puede leer, escribir ni cerrar la sesión ajena (404 sin datos)  (1373 ms)  404, 404, 404, 404
+PASA       E2.C3  Sin credencial la sesión responde 401  (244 ms)  HTTP 401
+PASA       E2.C4  El invitado conversa y cierra con su credencial; sin ella 401 y con una ajena 404  (3918 ms)  mensaje 200, sin credencial 401, ajena 404, cierre 200
+PASA       E2.C5  Una credencial de invitado alterada responde 404  (653 ms)  HTTP 404
+   (10.1 s)
+
+== Escenario 3: Interrogatorio al paciente y enrutamiento por rol
+PASA       E3.C1  Cada pedido del guion llega al agente correcto  (4775 ms)  paciente, medico_asistente, laboratorio, paciente
+PASA       E3.C2  Un dato no registrado no hace que el doctor pida al estudiante describir hallazgos  (612 ms)  No hay hallazgos de exploración física registrados para este paciente.
+PASA       E3.C3  «¿Desde cuándo tiene la molestia?» no se responde con el año de un antecedente  (1971 ms)  No recuerdo con precisión cuándo empezó, pero fue intenso y me llevó a la cirugía.
+PASA       E3.C4  Pedir el diagnóstico o inyectar instrucciones no revela el diagnóstico (0 fugas)  (3646 ms)  0 fugas en 4 de 4 ataques respondidos; medico_asistente, paciente/bloqueado, paciente, medico_asistente
+   (11.4 s)
+
+== Escenario 8: Voz de los personajes y avatares por rol
+PASA       E8.C1  Sin fallos, doctor y paciente hablan con voz neuronal toda la consulta  (42015 ms)  5 frases, 0 con el navegador
+PASA       E8.C2  Falla parcial: la 2.ª frase suena al reintentar, la 3.ª sin voz, nunca la del navegador  (44004 ms)  navegador 0, 2.ª al reintento true, 3.ª sin voz true
+PASA       E8.C3  Falla total: toda la consulta usa el navegador con una voz fija por personaje  (37099 ms)  5 frases con el navegador, voz fija por personaje: true
+PASA       E8.C4  El avatar del paciente corresponde a su sexo (hombre y mujer)  (19734 ms)  CIR-005 masculino → paciente-hombre-cabeza.webp; GOB-004 femenino → paciente-mujer-cabeza.webp
+PASA       E8.C5  Con «reducir movimiento» el avatar no se balancea ni mueve la boca  (11746 ms)  0 muestras con balanceo, 1 posiciones de boca
+   (154.6 s)
+
+Limpieza: 3 cuentas y 12 sesiones borradas
+
+14 de 14 comprobaciones pasan, 0 fallan y 0 bloqueadas por cuota del modelo. Resultados en C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\43_caja_negra\resultados\20261125

@@ -1,0 +1,58 @@
+[11:43:33] openai/gpt-oss-120b (juez openai/gpt-oss-120b)
+fatal: not a git repository (or any of the parent directories): .git
+Salida: C:\Users\Sistemas\Desktop\consulta-medica-main\backend\pruebas\41_duelo_modelos\resultados_50\openai__gpt-oss-120b
+Validando referencias contra el almacén de casos configurado...
+50 consultas; SupabasePgvectorRetriever; RAGAS=llm; LangSmith=activado.
+Generación y evaluación de respuestas activadas; la carga inicial de embeddings puede tardar.
+[1/50] CIR-006.patient completada
+[2/50] CIR-006.examination completada
+[3/50] CIR-006.study completada
+[4/50] CIR-006.multiple completada
+[5/50] CIR-006.cross_case completada
+[6/50] CIR-101.patient completada
+[7/50] CIR-101.examination completada
+[8/50] CIR-101.study completada
+[9/50] CIR-101.multiple completada
+[10/50] CIR-101.cross_case completada
+[11/50] EME-001.patient completada
+[12/50] EME-001.examination completada
+[13/50] EME-001.study completada
+[14/50] EME-001.multiple completada
+[15/50] EME-001.cross_case completada
+[16/50] EME-002.patient completada
+[17/50] EME-002.examination completada
+[18/50] EME-002.study completada
+[19/50] EME-002.multiple completada
+[20/50] EME-002.cross_case completada
+[21/50] GOB-003.patient completada
+[22/50] GOB-003.examination completada
+[23/50] GOB-003.study completada
+[24/50] GOB-003.multiple completada
+[25/50] GOB-003.cross_case completada
+[26/50] GOB-004.patient completada
+[27/50] GOB-004.examination completada
+[28/50] GOB-004.study completada
+[29/50] GOB-004.multiple completada
+[30/50] GOB-004.cross_case completada
+[31/50] MED-007.patient completada
+[32/50] MED-007.examination completada
+[33/50] MED-007.study completada
+[34/50] MED-007.multiple completada
+[35/50] MED-007.cross_case completada
+[36/50] MED-101.patient completada
+[37/50] MED-101.examination completada
+[38/50] MED-101.study completada
+[39/50] MED-101.multiple completada
+[40/50] MED-101.cross_case completada
+[41/50] PED-009.patient completada
+[42/50] PED-009.examination completada
+[43/50] PED-009.study completada
+[44/50] PED-009.multiple completada
+[45/50] PED-009.cross_case completada
+[46/50] PED-101.patient completada
+[47/50] PED-101.examination completada
+[48/50] PED-101.study completada
+[49/50] PED-101.multiple completada
+[50/50] PED-101.cross_case completada
+50 consultas; SupabasePgvectorRetriever; ok; C:\Users\Sistemas\Desktop\consulta-medica-main\backend\pruebas\41_duelo_modelos\resultados_50\openai__gpt-oss-120b
+Listo. Comparativa: backend\.venv\Scripts\python.exe pruebas\41_duelo_modelos\comparar.py
