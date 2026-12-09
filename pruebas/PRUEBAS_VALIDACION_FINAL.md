@@ -1,6 +1,6 @@
 # Validación del sistema
 
-> **Paciente Virtual Adaptativo · Sprint 3**
+> **Paciente Virtual Adaptativo · Validación final**
 > Catálogo de pruebas, ejecución y evidencia técnica
 
 Esta sección reúne las ocho baterías acordadas para validar la aplicación. Cada ficha explica el propósito de la prueba, apunta al código que la ejecuta y enlaza el informe detallado y las evidencias disponibles. Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
@@ -9,16 +9,16 @@ Esta sección reúne las ocho baterías acordadas para validar la aplicación. C
 
 | Batería | Enfoque | Código y evidencia | Informe |
 |:--|:--|:--|:--|
-| [01 · Funcional](sprint3/01-funcional.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Sprint3.pdf) |
-| [02 · Unitaria](sprint3/02-unitaria.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Sprint3.pdf) |
-| [03 · Caja negra](sprint3/03-caja-negra.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/03_Prueba_caja_negra_Sprint3.pdf) |
-| [04 · Caja blanca](sprint3/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Sprint3.pdf) |
-| [05 · Integración](sprint3/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/05_Prueba_integracion_Sprint3.pdf) |
-| [06 · Agentes](sprint3/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Sprint3.pdf) |
-| [07 · Carga](sprint3/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Sprint3.pdf) |
-| [08 · Humo](sprint3/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Sprint3.pdf) |
+| [01 · Funcional](validacion_final/01-funcional.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Validacion_final.pdf) |
+| [02 · Unitaria](validacion_final/02-unitaria.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Validacion_final.pdf) |
+| [03 · Caja negra](validacion_final/03-caja-negra.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/03_Prueba_caja_negra_Validacion_final.pdf) |
+| [04 · Caja blanca](validacion_final/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.pdf) |
+| [05 · Integración](validacion_final/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/05_Prueba_integracion_Validacion_final.pdf) |
+| [06 · Agentes](validacion_final/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Validacion_final.pdf) |
+| [07 · Carga](validacion_final/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | PDF (se entrega aparte) |
+| [08 · Humo](validacion_final/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | PDF (se entrega aparte) |
 
-Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). La carpeta [Evidencias de carga y humo](../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/) conserva salidas, gráficos, datos y capturas de esas ejecuciones.
+Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). La carpeta Evidencias de carga y humo (se entrega aparte) conserva salidas, gráficos, datos y capturas de esas ejecuciones.
 
 ## Resultados destacados
 
@@ -42,11 +42,11 @@ Los resultados repetibles más recientes están en [reporte de cobertura](42_cob
 
 ### Vista rápida de carga
 
-![Latencia por concurrencia medida en la ejecución de carga del 2 de diciembre de 2026](../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Graficos/G01_latencia_por_concurrencia.png)
+*Latencia por concurrencia medida en la ejecución de carga del 2 de diciembre de 2026 (figura incluida en las evidencias que se entregan aparte).*
 
 ### Vista rápida de humo
 
-![Diagrama del recorrido de humo del 2 de diciembre de 2026](../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Graficos/Diagrama_humo.png)
+*Diagrama del recorrido de humo del 2 de diciembre de 2026 (figura incluida en las evidencias que se entregan aparte).*
 
 ## Cómo recorrer esta sección
 

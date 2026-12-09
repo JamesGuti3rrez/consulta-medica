@@ -1,6 +1,6 @@
 # Prueba de caja blanca
 
-> **04 · ESTRUCTURA INTERNA** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **04 · ESTRUCTURA INTERNA** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -28,8 +28,8 @@ La corrida local del 9 dic 2026 ejecutó 907 pruebas: 901 aprobadas, 6 omitidas,
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Sprint3.docx)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.pdf)
+- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.docx)
 - [Transcripción de ejecución](../42_cobertura/ejecucion_20261125.txt)
 - [Matriz de módulos CSV](../42_cobertura/matriz_modulos.csv)
 - [Generador de matriz](../42_cobertura/matriz_modulos.py)
@@ -44,4 +44,4 @@ El HTML y la cobertura se producen para todas las pruebas encontradas bajo backe
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)

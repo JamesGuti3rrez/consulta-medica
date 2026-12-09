@@ -1,6 +1,6 @@
 # Prueba funcional
 
-> **01 · COMPORTAMIENTO** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **01 · COMPORTAMIENTO** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -28,8 +28,8 @@ La consolidación del 27 nov 2026 registra 325/325 aprobadas. El corredor combin
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Sprint3.docx)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Validacion_final.pdf)
+- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Validacion_final.docx)
 - [Resumen de resultados por tipo](../46_pruebas_por_tipo/resultados/resumen_por_tipo.csv)
 
 ## Alcance
@@ -38,4 +38,4 @@ El resultado corresponde a esa corrida; no representa una validación clínica p
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)

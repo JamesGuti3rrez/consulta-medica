@@ -1,6 +1,6 @@
 # Prueba de agentes
 
-> **06 · EVALUACIÓN AGÉNTICA** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **06 · EVALUACIÓN AGÉNTICA** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -26,8 +26,8 @@ El resumen del 27 nov 2026 registra 95/100 aprobadas. El arnés emplea cinco eva
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Sprint3.docx)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Validacion_final.pdf)
+- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Validacion_final.docx)
 - [Código del experimento](../44_experimento_agentes/experimento_langsmith.py)
 - [Dataset clínico](../../backend/evals/datasets/clinical_v1.json)
 - [Resumen por tipo](../46_pruebas_por_tipo/resultados/resumen_por_tipo.csv)
@@ -38,4 +38,4 @@ La opción --local evita registrar la corrida en LangSmith. El arnés puede invo
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)

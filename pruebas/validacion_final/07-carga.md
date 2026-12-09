@@ -1,6 +1,6 @@
 # Prueba de carga
 
-> **07 · RENDIMIENTO** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **07 · RENDIMIENTO** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -24,14 +24,14 @@ backend/.venv/Scripts/python.exe pruebas/38_ta024_metricas/codigo/02_carga_concu
 
 El 2 dic 2026 se registraron 225/225 turnos exitosos y cero errores observados en los niveles 1–8. Percentiles y detalles están en el JSON y CSV del consolidado.
 
-![Latencia medida por nivel de concurrencia](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Graficos/G01_latencia_por_concurrencia.png)
+*Latencia medida por nivel de concurrencia (figura incluida en las evidencias que se entregan aparte).*
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Sprint3.docx)
-- [Consolidado JSON](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Carga/consolidado.json)
-- [Captura de terminal](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Carga/terminal_carga.png)
+- Informe PDF (se entrega aparte)
+- Informe editable DOCX (se entrega aparte)
+- Consolidado JSON (se entrega aparte)
+- Captura de terminal (se entrega aparte)
 - [Código del arnés](../38_ta024_metricas/codigo/02_carga_concurrente.py)
 
 ## Alcance
@@ -40,4 +40,4 @@ La medición corresponde al entorno y configuración local registrados. No repre
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)

@@ -1,6 +1,6 @@
 # Prueba de humo
 
-> **08 · DISPONIBILIDAD BÁSICA** · [← Volver al catálogo Sprint 3](../PRUEBAS_SPRINT3.md)
+> **08 · DISPONIBILIDAD BÁSICA** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
 
 ## Propósito
 
@@ -28,15 +28,15 @@ El 9 dic 2026 se aprobaron 11/11 comprobaciones: estado, OpenAPI, proyección p�
 
 ![Captura de la portada en Chromium durante la prueba local](../48_humo/resultados/20261209T215022Z/portada.png)
 
-![Recorrido comprobado por la prueba de humo](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Graficos/Diagrama_humo.png)
+*Recorrido comprobado por la prueba de humo (figura incluida en las evidencias que se entregan aparte).*
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Sprint3.pdf)
-- [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Sprint3.docx)
-- [Resultado estructurado JSON](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Humo/resultado_humo.json)
-- [Captura del primer turno](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Humo/primer_turno_visible.png)
-- [Captura de terminal](../../Entregables/Casos_de_Prueba_Seis_Baterias/Evidencias/Carga_y_Humo_20261202/Humo/terminal_humo.png)
+- Informe PDF (se entrega aparte)
+- Informe editable DOCX (se entrega aparte)
+- Resultado estructurado JSON (se entrega aparte)
+- Captura del primer turno (se entrega aparte)
+- Captura de terminal (se entrega aparte)
 - [Código del arnés reproducible](../48_humo/humo.cjs)
 - [Resultado JSON de la corrida del 9 dic 2026](../48_humo/resultados/20261209T215022Z/resultado_humo.json)
 - [Transcripción breve de consola](../48_humo/resultados/20261209T215022Z/resumen.txt)
@@ -47,4 +47,4 @@ El resultado corresponde al perfil local registrado y no confirma por sí solo e
 
 ---
 
-[← Catálogo Sprint 3](../PRUEBAS_SPRINT3.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)
