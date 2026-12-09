@@ -1,0 +1,5 @@
+Prueba de humo · 20261209T215022Z
+Resultado: 11/11 aprobadas
+Backend: http://127.0.0.1:52994
+Perfil: local/memoria; servicios externos desactivados
+Evidencia: pruebas\48_humo\resultados\20261209T215022Z

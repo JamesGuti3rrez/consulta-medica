@@ -1,0 +1,147 @@
+........................................................................ [  7%]
+........................................................................ [ 15%]
+........................................................................ [ 23%]
+................................ss..s...............sss................. [ 31%]
+........................................................................ [ 39%]
+........................................................................ [ 47%]
+........................................................................ [ 55%]
+........................................................................ [ 63%]
+........................................................................ [ 71%]
+........................................................................ [ 79%]
+........................................................................ [ 87%]
+........................................................................ [ 95%]
+...........................................                              [100%]
+- generated xml file: C:\Users\Rodrigo\OneDrive\Desktop\consulta-medica-main\pruebas\42_cobertura\resultados\20261209_164541\junit.xml -
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                                               Stmts   Miss  Cover   Missing
+--------------------------------------------------------------------------------
+case_preparation\__init__.py                           0      0   100%
+case_preparation\__main__.py                          81     81     0%   1-148
+case_preparation\adapters\__init__.py                  2      0   100%
+case_preparation\adapters\medqa.py                   293     83    72%   126, 128, 159-160, 165, 168-174, 179, 185, 193, 199-200, 207-211, 216-234, 238-249, 257, 284, 292-294, 323, 326, 332, 363, 365, 367, 376, 419-420, 422, 431, 440, 442, 466-479, 483
+case_preparation\curation.py                          10     10     0%   1-18
+case_preparation\familias\__init__.py                  0      0   100%
+case_preparation\familias\ampliacion.py               61     23    62%   120-141, 145
+case_preparation\familias\dolor_toracico.py           59     16    73%   283-297, 301
+case_preparation\indexing\__init__.py                  2      0   100%
+case_preparation\indexing\documents.py               215     31    86%   41, 97-100, 144, 163, 182, 194, 199, 203, 206, 209, 225, 228, 231, 242, 245, 265, 268, 280, 283-284, 287, 299, 311, 318, 321, 332-333, 335
+case_preparation\indexing\lightrag_backend.py         68     10    85%   19, 63, 66, 73, 78-83, 110, 203
+case_preparation\quality_gates\__init__.py            24      0   100%
+case_preparation\sources\__init__.py                   0      0   100%
+case_preparation\sources\fetch.py                     77     15    81%   23-24, 36-39, 61, 66, 87, 121-125, 129
+case_preparation\sources\registry.py                  17      0   100%
+case_preparation\transform\__init__.py                 0      0   100%
+case_preparation\transform\medqa_case_builder.py      91     10    89%   58-64, 112, 138, 173
+case_preparation\transform\medqa_final_review.py     190    130    32%   51-73, 80, 86, 97-137, 144-257, 265, 273-397, 408
+evals\__init__.py                                      0      0   100%
+evals\__main__.py                                    110     27    75%   33-35, 51, 53, 63, 66, 82-83, 96, 106-107, 109, 115, 119-123, 131, 134-141, 145
+evals\build_dataset.py                                54     54     0%   2-107
+evals\dataset.py                                      45      7    84%   15, 20, 23, 30, 37, 41, 51
+evals\groq_judge.py                                   34     34     0%   5-59
+evals\judge_config.py                                 36      2    94%   28, 47
+evals\metrics.py                                       6      0   100%
+evals\ragas_bridge.py                                146    115    21%   42-50, 54-55, 62-78, 81-150, 153-193
+evals\reporting.py                                    74      3    96%   55-56, 118
+evals\runner.py                                      136     12    91%   56, 81, 94-95, 105, 107, 120-121, 131-132, 134, 162
+evals\telemetry.py                                    22      3    86%   16, 24-25
+server\__init__.py                                     0      0   100%
+server\ai\__init__.py                                  0      0   100%
+server\ai\agents\__init__.py                           0      0   100%
+server\ai\agents\base.py                             126      1    99%   103
+server\ai\agents\especialista.py                       7      0   100%
+server\ai\agents\exam_composer.py                      9      0   100%
+server\ai\agents\history_composer.py                  33      3    91%   33, 37, 40
+server\ai\agents\invencion.py                         52      0   100%
+server\ai\agents\laboratorio.py                        8      0   100%
+server\ai\agents\medico_asistente.py                  16      0   100%
+server\ai\agents\paciente.py                          15      0   100%
+server\ai\agents\radiologia.py                         8      0   100%
+server\ai\agents\reformulador.py                      39      3    92%   45, 64-65
+server\ai\agents\registry.py                           9      0   100%
+server\ai\embeddings\__init__.py                       2      0   100%
+server\ai\embeddings\provider.py                      63     14    78%   48, 58-69, 77, 91-98, 101
+server\ai\llm\__init__.py                              0      0   100%
+server\ai\llm\base.py                                 14      0   100%
+server\ai\llm\factory.py                               9      2    78%   11-21
+server\ai\llm\gateway.py                              60      5    92%   23, 34, 40, 58, 66
+server\ai\llm\providers.py                            61      7    89%   44-45, 48-50, 84-85
+server\api\__init__.py                                 0      0   100%
+server\api\ai.py                                     331     45    86%   60, 62, 133-135, 142, 155, 247, 255-256, 284-285, 305-308, 316, 318, 330, 332, 342, 344, 350-351, 363-366, 416, 429, 440-443, 462, 469, 472, 500, 522, 528, 542-546
+server\api\groups.py                                  83      3    96%   92, 111, 120
+server\api\routes.py                                  41      1    98%   68
+server\api\teaching.py                               135     17    87%   33, 38, 41-42, 48-49, 57-58, 95-96, 114, 125-126, 156, 163, 195-196
+server\api\voice.py                                   40      2    95%   63-64
+server\auth.py                                        48      4    92%   36, 39, 41, 52
+server\cases\__init__.py                               2      0   100%
+server\cases\catalog.py                               28      2    93%   20, 55
+server\cases\consistency.py                           64      3    95%   43, 63, 71
+server\cases\repository.py                            64      3    95%   59-60, 70
+server\cases\rules.py                                164      3    98%   153, 167, 169
+server\cases\source.py                                15      1    93%   15
+server\cases\supabase.py                              87     13    85%   27, 39-40, 52, 54, 63, 93, 99, 111-115, 117
+server\cases\upload_templates.py                      71      2    97%   30, 36
+server\cases\uploads.py                              180     26    86%   43, 50, 52-53, 58, 82, 84, 89-90, 96, 103, 107, 109, 114, 121-122, 126, 133, 140, 143, 155, 171, 199, 210, 220-221
+server\cases\validator.py                             13      0   100%
+server\config.py                                      48      0   100%
+server\domain\__init__.py                              2      0   100%
+server\domain\final_diagnosis.py                      33      0   100%
+server\domain\models.py                               81      0   100%
+server\engine\__init__.py                              0      0   100%
+server\engine\disclosure\__init__.py                   0      0   100%
+server\engine\disclosure\context.py                   27      0   100%
+server\engine\disclosure\exam_policy.py               25      4    84%   27-29, 32
+server\engine\disclosure\policy.py                    50      0   100%
+server\engine\disclosure\synthetic_scope.py           49      2    96%   105, 108
+server\engine\evaluation\__init__.py                   2      0   100%
+server\engine\evaluation\report.py                    73      1    99%   38
+server\engine\evaluation\service.py                   27      0   100%
+server\engine\safety\__init__.py                       2      0   100%
+server\engine\safety\drug_classes.py                  27      0   100%
+server\engine\safety\protected_lexicon.py             24      0   100%
+server\engine\safety\service.py                       62      1    98%   86
+server\engine\state_machine\__init__.py                0      0   100%
+server\engine\state_machine\service.py                30      1    97%   57
+server\engine\validation\__init__.py                   0      0   100%
+server\engine\validation\exams.py                     36      3    92%   23, 40, 49
+server\groups.py                                      35      4    89%   10, 14-15, 25
+server\guardrails\__init__.py                          2      0   100%
+server\guardrails\output_guard.py                     15      0   100%
+server\main.py                                        43      2    95%   41, 65
+server\orchestration\__init__.py                       6      0   100%
+server\orchestration\exam_completion.py               47      3    94%   38-39, 50
+server\orchestration\graph_compat.py                  33     30     9%   4-41
+server\orchestration\patient_completion.py           194      8    96%   91, 134, 177, 187, 237, 250, 273, 279
+server\orchestration\router.py                        74      0   100%
+server\orchestration\service.py                      158     12    92%   95, 112, 127, 295, 301-302, 316-321
+server\orchestration\star_graph.py                   105      4    96%   15-16, 123, 165
+server\orchestration\store.py                         43      3    93%   48, 54, 60
+server\orchestration\supabase_store.py                79      5    94%   50-51, 90, 125, 135
+server\persistence\__init__.py                         3      0   100%
+server\persistence\attempts.py                        38      4    89%   27, 33, 39-40
+server\persistence\diagnoses.py                       91      4    96%   77-78, 98, 152
+server\persistence\groups.py                          41     13    68%   15, 19, 25, 29-30, 33-34, 41, 44-48
+server\persistence\synthetic_facts.py                 39      6    85%   13, 26-29, 43
+server\persistence\teaching.py                        46     22    52%   16, 20, 29-32, 34-38, 41-42, 45-56, 63
+server\rag\__init__.py                                 2      0   100%
+server\rag\catalog_sync.py                            38      5    87%   28, 33, 45-46, 51
+server\rag\embedded.py                                36      0   100%
+server\rag\factory.py                                 19      3    84%   12, 18, 24
+server\rag\port.py                                    10      0   100%
+server\rag\retrieval_log.py                           17      0   100%
+server\rag\retriever.py                              167     19    89%   47, 169, 171, 175, 178, 181, 185, 200, 205, 221-222, 254, 273, 275, 281, 311, 313, 315, 363
+server\rag\router.py                                  77     21    73%   70-74, 85-88, 101-102, 107-124, 129-138
+server\rag\service.py                                 32      4    88%   19-20, 44, 47
+server\rag\supabase.py                                88     18    80%   29, 51, 60, 90-91, 95, 100-101, 103, 109, 121-122, 136, 138, 166, 175-176, 180
+server\tracing\__init__.py                             3      0   100%
+server\tracing\langsmith.py                           25     12    52%   16-20, 25-43
+server\tracing\local.py                               15      0   100%
+server\tracing\sanitize.py                             4      0   100%
+server\voice\__init__.py                               0      0   100%
+server\voice\tts.py                                   34     16    53%   38-42, 47-58
+--------------------------------------------------------------------------------
+TOTAL                                               6007   1056    82%
+Coverage HTML written to dir C:\Users\Rodrigo\OneDrive\Desktop\consulta-medica-main\pruebas\42_cobertura\resultados\20261209_164541\html
+Coverage JSON written to file C:\Users\Rodrigo\OneDrive\Desktop\consulta-medica-main\pruebas\42_cobertura\resultados\20261209_164541\cobertura.json
+901 passed, 6 skipped, 3 deselected in 143.07s (0:02:23)
