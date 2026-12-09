@@ -1,0 +1,163 @@
+........................................................................ [  7%]
+........................................................................ [ 15%]
+........................................................................ [ 23%]
+........................................................................ [ 31%]
+........................................................................ [ 39%]
+........................................................................ [ 47%]
+........................................................................ [ 55%]
+........................................................................ [ 63%]
+........................................................................ [ 71%]
+........................................................................ [ 79%]
+........................................................................ [ 87%]
+........................................................................ [ 95%]
+...........................................                              [100%]
+============================== warnings summary ===============================
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\client.py:406: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    instructor.Mode.FUNCTIONS,
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\process_response.py:222: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\function_calls.py:114: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\42_cobertura\junit.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.7-final-0 _______________
+
+Name                                               Stmts   Miss  Cover
+----------------------------------------------------------------------
+case_preparation\__init__.py                           0      0   100%
+case_preparation\__main__.py                          81     81     0%
+case_preparation\adapters\__init__.py                  2      0   100%
+case_preparation\adapters\medqa.py                   293     83    72%
+case_preparation\curation.py                          10     10     0%
+case_preparation\familias\__init__.py                  0      0   100%
+case_preparation\familias\ampliacion.py               61     23    62%
+case_preparation\familias\dolor_toracico.py           59     16    73%
+case_preparation\indexing\__init__.py                  2      0   100%
+case_preparation\indexing\documents.py               215     31    86%
+case_preparation\indexing\lightrag_backend.py         68     10    85%
+case_preparation\quality_gates\__init__.py            24      0   100%
+case_preparation\sources\__init__.py                   0      0   100%
+case_preparation\sources\fetch.py                     77     13    83%
+case_preparation\sources\registry.py                  17      0   100%
+case_preparation\transform\__init__.py                 0      0   100%
+case_preparation\transform\medqa_case_builder.py      91     10    89%
+case_preparation\transform\medqa_final_review.py     190    130    32%
+evals\__init__.py                                      0      0   100%
+evals\__main__.py                                    110     27    75%
+evals\build_dataset.py                                54     54     0%
+evals\dataset.py                                      45      7    84%
+evals\groq_judge.py                                   34      2    94%
+evals\judge_config.py                                 36      2    94%
+evals\metrics.py                                       6      0   100%
+evals\ragas_bridge.py                                146     49    66%
+evals\reporting.py                                    74      3    96%
+evals\runner.py                                      136     12    91%
+evals\telemetry.py                                    22      3    86%
+server\__init__.py                                     0      0   100%
+server\ai\__init__.py                                  0      0   100%
+server\ai\agents\__init__.py                           0      0   100%
+server\ai\agents\base.py                             126      1    99%
+server\ai\agents\especialista.py                       7      0   100%
+server\ai\agents\exam_composer.py                      9      0   100%
+server\ai\agents\history_composer.py                  33      3    91%
+server\ai\agents\invencion.py                         52      0   100%
+server\ai\agents\laboratorio.py                        8      0   100%
+server\ai\agents\medico_asistente.py                  16      0   100%
+server\ai\agents\paciente.py                          15      0   100%
+server\ai\agents\radiologia.py                         8      0   100%
+server\ai\agents\reformulador.py                      39      3    92%
+server\ai\agents\registry.py                           9      0   100%
+server\ai\embeddings\__init__.py                       2      0   100%
+server\ai\embeddings\provider.py                      63     14    78%
+server\ai\llm\__init__.py                              0      0   100%
+server\ai\llm\base.py                                 14      0   100%
+server\ai\llm\factory.py                               9      0   100%
+server\ai\llm\gateway.py                              60      4    93%
+server\ai\llm\providers.py                            61      4    93%
+server\api\__init__.py                                 0      0   100%
+server\api\ai.py                                     331     45    86%
+server\api\groups.py                                  83      3    96%
+server\api\routes.py                                  41      1    98%
+server\api\teaching.py                               135     17    87%
+server\api\voice.py                                   40      2    95%
+server\auth.py                                        48      4    92%
+server\cases\__init__.py                               2      0   100%
+server\cases\catalog.py                               28      2    93%
+server\cases\consistency.py                           64      3    95%
+server\cases\repository.py                            64      3    95%
+server\cases\rules.py                                164      3    98%
+server\cases\source.py                                15      1    93%
+server\cases\supabase.py                              87     13    85%
+server\cases\upload_templates.py                      71      2    97%
+server\cases\uploads.py                              180     26    86%
+server\cases\validator.py                             13      0   100%
+server\config.py                                      48      0   100%
+server\domain\__init__.py                              2      0   100%
+server\domain\final_diagnosis.py                      33      0   100%
+server\domain\models.py                               81      0   100%
+server\engine\__init__.py                              0      0   100%
+server\engine\disclosure\__init__.py                   0      0   100%
+server\engine\disclosure\context.py                   27      0   100%
+server\engine\disclosure\exam_policy.py               25      4    84%
+server\engine\disclosure\policy.py                    50      0   100%
+server\engine\disclosure\synthetic_scope.py           49      2    96%
+server\engine\evaluation\__init__.py                   2      0   100%
+server\engine\evaluation\report.py                    73      1    99%
+server\engine\evaluation\service.py                   27      0   100%
+server\engine\safety\__init__.py                       2      0   100%
+server\engine\safety\drug_classes.py                  27      0   100%
+server\engine\safety\protected_lexicon.py             24      0   100%
+server\engine\safety\service.py                       62      1    98%
+server\engine\state_machine\__init__.py                0      0   100%
+server\engine\state_machine\service.py                30      1    97%
+server\engine\validation\__init__.py                   0      0   100%
+server\engine\validation\exams.py                     36      3    92%
+server\groups.py                                      35      4    89%
+server\guardrails\__init__.py                          2      0   100%
+server\guardrails\output_guard.py                     15      0   100%
+server\main.py                                        43      2    95%
+server\orchestration\__init__.py                       6      0   100%
+server\orchestration\exam_completion.py               47      3    94%
+server\orchestration\graph_compat.py                  33     30     9%
+server\orchestration\patient_completion.py           194      8    96%
+server\orchestration\router.py                        74      0   100%
+server\orchestration\service.py                      158     13    92%
+server\orchestration\star_graph.py                   105      4    96%
+server\orchestration\store.py                         43      3    93%
+server\orchestration\supabase_store.py                79      7    91%
+server\persistence\__init__.py                         3      0   100%
+server\persistence\attempts.py                        38      4    89%
+server\persistence\diagnoses.py                       91      4    96%
+server\persistence\groups.py                          41     13    68%
+server\persistence\synthetic_facts.py                 39      6    85%
+server\persistence\teaching.py                        46     22    52%
+server\rag\__init__.py                                 2      0   100%
+server\rag\catalog_sync.py                            38      5    87%
+server\rag\embedded.py                                36      0   100%
+server\rag\factory.py                                 19      3    84%
+server\rag\port.py                                    10      0   100%
+server\rag\retrieval_log.py                           17      0   100%
+server\rag\retriever.py                              167     19    89%
+server\rag\router.py                                  77     21    73%
+server\rag\service.py                                 32      4    88%
+server\rag\supabase.py                                88     18    80%
+server\tracing\__init__.py                             3      0   100%
+server\tracing\langsmith.py                           25     12    52%
+server\tracing\local.py                               15      0   100%
+server\tracing\sanitize.py                             4      0   100%
+server\voice\__init__.py                               0      0   100%
+server\voice\tts.py                                   34     16    53%
+----------------------------------------------------------------------
+TOTAL                                               6007    953    84%
+Coverage HTML written to dir ../pruebas/42_cobertura/html
+Coverage JSON written to file ../pruebas/42_cobertura/cobertura.json
+907 passed, 3 deselected, 5 warnings in 152.49s (0:02:32)

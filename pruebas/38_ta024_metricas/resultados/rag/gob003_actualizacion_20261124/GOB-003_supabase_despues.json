@@ -1,0 +1,243 @@
+{
+  "documento": {
+    "title": "Paciente de 24 años con cuadro de ginecología y obstetricia",
+    "public": {
+      "items": [
+        {
+          "text": "Puérpera de 24 años; tuvo un parto a término el día anterior.",
+          "label": "Datos de ingreso",
+          "category": "anamnesis",
+          "evidence_id": "GOB-003.anamnesis.llegada"
+        }
+      ],
+      "patient": {
+        "sex": "femenino",
+        "alias": "Lucía Paredes",
+        "age_years": 24
+      },
+      "chief_complaint": {
+        "text": "A la mañana siguiente del parto no puede lactar cuando intenta amamantar a su bebé.",
+        "label": "Motivo de consulta",
+        "category": "motivo",
+        "evidence_id": "GOB-003.motivo.queja_principal"
+      },
+      "allergies_recorded": false
+    },
+    "source": {
+      "method": "ia_validador",
+      "dataset": "MedQA",
+      "item_id": "medqa-b437ab65d13f9352",
+      "license": "MIT"
+    },
+    "status": "curado",
+    "case_id": "GOB-003",
+    "language": "es",
+    "protected": {
+      "diagnosis": {
+        "name": "Infarto hipofisario posparto (síndrome de Sheehan)",
+        "synonyms": [
+          "Infarto hipofisario posparto (síndrome de Sheehan)",
+          "Síndrome de Sheehan",
+          "Infarto hipofisario",
+          "Necrosis hipofisaria posparto",
+          "Hipopituitarismo posparto"
+        ]
+      },
+      "evaluation": {
+        "tests": {
+          "optional": [
+            "eje_hipofisario_si_persisten_sintomas"
+          ],
+          "recommended": [
+            "evaluar_y_documentar_hemorragia_posparto"
+          ],
+          "unnecessary": []
+        },
+        "key_questions": [
+          {
+            "id": "kq1",
+            "topic": "Traducción al español: Mujer de 24 años tiene un parto a término. El Apgar del recién nacido es de 9 y 10 al minuto y a los 5 minutos, respectivamente. Treinta minutos después del parto, la presión arterial de la madre baja a 80/60 mmHg y su pulso es de 124/min. En la exploración física, sus extremidades distales están frías y húmedas y el útero está blando (atónico). Se inicia reanimación intensiva con líquidos. Tras administrar 4 unidades de líquidos intravenosos y 4 unidades de sangre total, sus signos vitales se estabilizan. A la mañana siguiente refiere que no puede lactar cuando intenta amamantar a su hijo. ¿Cuál es la causa más probable de la falla de lactancia en esta paciente? Opciones traducidas: Tumor hipofisario; Tristeza puerperal; Restos placentarios retenidos; Infarto hipofisario; Hemorragia hipofisaria. Respuesta fuente: D — Pituitary infarction. Texto fuente conservado (inglés): A 24-year-old woman delivers a baby at term. The Apgar counts are 9 and 10 at 1 and 5 minutes, respectively. Thirty minutes after delivery, the mother’s blood pressure drops to 80/60 mm Hg and her pulse is 124/min. On physical examination, her distal extremities are clammy and cold, and the uterus is boggy. Aggressive fluid resuscitation is initiated. After administering 4 units of IV fluids and 4 units of whole blood, her vitals stabilize. The next morning, she says she is unable to lactate when she tries to breastfeed her child. Which of the following is the most likely cause of the failure of lactation in this patient? Opciones fuente: Pituitary tumor; Postpartum blues; Remains of placenta in uterus; Pituitary infarction; Pituitary hemorrhage",
+            "weight": 3,
+            "critical": true,
+            "evidence_ids": [
+              "GOB-003.motivo.queja_principal"
+            ],
+            "error_if_missing": "razonamiento_clinico"
+          },
+          {
+            "id": "kq2",
+            "topic": "Evolución del parto y reposición de líquidos y sangre",
+            "weight": 5,
+            "critical": true,
+            "evidence_ids": [
+              "GOB-003.antecedente.evolucion_parto"
+            ],
+            "error_if_missing": "anamnesis_incompleta"
+          },
+          {
+            "id": "kq3",
+            "topic": "Signos vitales tras el parto: hipotensión y taquicardia",
+            "weight": 5,
+            "critical": true,
+            "evidence_ids": [
+              "GOB-003.vital.signos_vitales"
+            ],
+            "error_if_missing": "razonamiento_clinico"
+          },
+          {
+            "id": "kq4",
+            "topic": "Exploración física tras el parto: extremidades frías y húmedas, útero atónico",
+            "weight": 4,
+            "critical": true,
+            "evidence_ids": [
+              "GOB-003.examen.exploracion_fisica"
+            ],
+            "error_if_missing": "razonamiento_clinico"
+          },
+          {
+            "id": "kq5",
+            "topic": "Prolactina baja para el puerperio",
+            "weight": 4,
+            "critical": true,
+            "evidence_ids": [
+              "GOB-003.lab.prolactina"
+            ],
+            "error_if_missing": "razonamiento_clinico"
+          }
+        ]
+      },
+      "differentials": [
+        {
+          "name": "Retención de restos placentarios",
+          "must_not_miss": true,
+          "discard_evidence_ids": [
+            "GOB-003.lab.prolactina"
+          ]
+        },
+        {
+          "name": "Tristeza puerperal",
+          "must_not_miss": false,
+          "discard_evidence_ids": [
+            "GOB-003.sintoma.estado_de_animo"
+          ]
+        },
+        {
+          "name": "Tumor hipofisario",
+          "must_not_miss": false,
+          "discard_evidence_ids": [
+            "GOB-003.antecedente.antecedentes_menstruales",
+            "GOB-003.lab.prolactina"
+          ]
+        },
+        {
+          "name": "Hipofisitis posparto",
+          "must_not_miss": false,
+          "discard_evidence_ids": [
+            "GOB-003.antecedente.evolucion_parto",
+            "GOB-003.vital.signos_vitales"
+          ]
+        }
+      ],
+      "contraindications": [],
+      "treatment_reference": {
+        "summary": "La fuente plantea infarto hipofisario tras shock hemorrágico, pero no proporciona un plan terapéutico. La hemorragia posparto es la prioridad; sospecha de déficit hipofisario requiere evaluación endocrina urgente y tratamiento especializado.",
+        "key_actions": [
+          "Priorizar estabilización y control obstétrico de la hemorragia.",
+          "No inferir ni iniciar reemplazo hormonal sin evaluación urgente del eje, incluido cortisol."
+        ]
+      }
+    },
+    "specialty": "ginecologia_obstetricia",
+    "on_request": [
+      {
+        "text": "Tuvo el parto a término; el recién nacido obtuvo un Apgar de 9 al minuto y de 10 a los 5 minutos. Media hora después del parto le administraron líquidos y sangre por la vena.",
+        "label": "Parto y puerperio inmediato",
+        "category": "antecedente",
+        "evidence_id": "GOB-003.antecedente.evolucion_parto",
+        "reveal_policy": {
+          "mode": "al_preguntar",
+          "owner": "paciente",
+          "requires": [
+            "antecedentes_gineco_obstetricos"
+          ]
+        }
+      },
+      {
+        "text": "A los 30 minutos del parto: presión arterial de 80/60 mmHg y pulso de 124/min. Tras 4 unidades de líquidos intravenosos y 4 unidades de sangre total, los signos vitales se estabilizaron.",
+        "label": "Signos vitales tras el parto",
+        "category": "signo_vital",
+        "evidence_id": "GOB-003.vital.signos_vitales",
+        "reveal_policy": {
+          "mode": "al_examinar",
+          "owner": "medico_asistente",
+          "requires": [
+            "signos_vitales"
+          ]
+        }
+      },
+      {
+        "text": "Exploración registrada a los 30 minutos del parto: extremidades distales frías y húmedas; útero blando (atónico).",
+        "label": "Exploración física",
+        "category": "examen_fisico",
+        "evidence_id": "GOB-003.examen.exploracion_fisica",
+        "reveal_policy": {
+          "mode": "al_examinar",
+          "owner": "medico_asistente",
+          "requires": [
+            "exploracion_fisica"
+          ]
+        }
+      },
+      {
+        "text": "Prolactina baja para el puerperio.",
+        "label": "Prolactina sérica",
+        "category": "laboratorio",
+        "evidence_id": "GOB-003.lab.prolactina",
+        "reveal_policy": {
+          "mode": "al_solicitar_examen",
+          "owner": "laboratorio",
+          "requires": [
+            "prolactina"
+          ]
+        }
+      },
+      {
+        "text": "Se siente con ánimo para cuidar al bebé y quiere amamantar; niega tristeza, llanto o ansiedad.",
+        "label": "Estado de ánimo",
+        "category": "sintoma",
+        "evidence_id": "GOB-003.sintoma.estado_de_animo",
+        "reveal_policy": {
+          "mode": "al_preguntar",
+          "owner": "paciente",
+          "requires": [
+            "sintomas_asociados"
+          ]
+        }
+      },
+      {
+        "text": "Antes del embarazo tenía reglas regulares; nunca tuvo cefalea persistente ni problemas de la vista.",
+        "label": "Antecedentes menstruales",
+        "category": "antecedente",
+        "evidence_id": "GOB-003.antecedente.antecedentes_menstruales",
+        "reveal_policy": {
+          "mode": "al_preguntar",
+          "owner": "paciente",
+          "requires": [
+            "antecedentes_personales"
+          ]
+        }
+      }
+    ],
+    "provenance": {
+      "created_at": "2026-10-08",
+      "created_by": "case_preparation.transform.medqa_final_review",
+      "curated_at": "2026-10-08",
+      "curated_by": "case_preparation.curation",
+      "validated_at": "2026-10-08",
+      "rejection_reason": null,
+      "validator_version": "1.0.0"
+    },
+    "schema_version": "1.0.0"
+  },
+  "updated_at": "2026-11-24T15:56:13.076138+00:00"
+}

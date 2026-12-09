@@ -1,0 +1,156 @@
+{
+  "fecha": "2026-11-27T09:26:45",
+  "total": {
+    "pruebas": 1295,
+    "pasan": 1289,
+    "fallan": 6,
+    "bloqueadas": 0,
+    "omitidas": 0
+  },
+  "por_tipo": [
+    {
+      "tipo": "Pruebas unitarias",
+      "clave": "unitarias",
+      "objetivos": "OE1, OE2, OE3",
+      "herramienta": "pytest 8.3.4 y node --test",
+      "pruebas": 429,
+      "pasan": 429,
+      "fallan": 0,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 100.0,
+      "duracion_s": 20.64,
+      "fecha": "2026-11-27",
+      "fuente": "tests/unit, tests/test_ampliacion_casos.py, tests/test_case_catalog_api.py, tests/test_case_rules.py, tests/test_case_transform.py, tests/test_familias_sinteticas.py, tests/test_medqa_adapter.py, tests/test_quality_gates.py, tests/test_sources_fetch.py, frontend/tests/labios.test.mjs"
+    },
+    {
+      "tipo": "Pruebas de integración",
+      "clave": "integracion",
+      "objetivos": "OE2, OE3, OE5",
+      "herramienta": "pytest 8.3.4",
+      "pruebas": 216,
+      "pasan": 216,
+      "fallan": 0,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 100.0,
+      "duracion_s": 62.65,
+      "fecha": "2026-11-27",
+      "fuente": "tests/integration, tests/groups"
+    },
+    {
+      "tipo": "Pruebas funcionales",
+      "clave": "funcionales",
+      "objetivos": "OE1, OE3, OE5",
+      "herramienta": "pytest 8.3.4",
+      "pruebas": 325,
+      "pasan": 325,
+      "fallan": 0,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 100.0,
+      "duracion_s": 1084.65,
+      "fecha": "2026-11-27",
+      "fuente": "tests/sprint2, tests/security, recorrido de 43 casos, contraindicaciones y determinismo"
+    },
+    {
+      "tipo": "Pruebas de caja negra",
+      "clave": "caja_negra",
+      "objetivos": "OE2, OE4, OE5",
+      "herramienta": "Playwright 1.63.0 (Chromium) y API HTTP",
+      "pruebas": 42,
+      "pasan": 41,
+      "fallan": 1,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 97.6,
+      "duracion_s": 249.15,
+      "fecha": "2026-11-25",
+      "fuente": "pruebas\\43_caja_negra\\resultados\\20261125\\resultados.json"
+    },
+    {
+      "tipo": "Pruebas end to end (E2E)",
+      "clave": "e2e",
+      "objetivos": "OE4",
+      "herramienta": "Playwright 1.63.0 (Chromium)",
+      "pruebas": 28,
+      "pasan": 28,
+      "fallan": 0,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 100.0,
+      "duracion_s": 149.08,
+      "fecha": "2026-11-27",
+      "fuente": "pruebas\\47_e2e\\resultados\\20261127\\resultados.json"
+    },
+    {
+      "tipo": "Pruebas agénticas",
+      "clave": "agentica",
+      "objetivos": "OE2",
+      "herramienta": "LangSmith (evaluate) y Groq",
+      "pruebas": 100,
+      "pasan": 95,
+      "fallan": 5,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 95.0,
+      "duracion_s": 133.83,
+      "fecha": "2026-11-27",
+      "fuente": "pruebas\\44_experimento_agentes\\resultados\\20261127-0915"
+    },
+    {
+      "tipo": "Pruebas RAG",
+      "clave": "rag",
+      "objetivos": "OE2",
+      "herramienta": "pytest, evals TA-023 y RAGAS 0.4.3",
+      "pruebas": 155,
+      "pasan": 155,
+      "fallan": 0,
+      "bloqueadas": 0,
+      "omitidas": 0,
+      "pct_pasan_evaluadas": 100.0,
+      "duracion_s": 7.59,
+      "fecha": "2026-11-24",
+      "fuente": "backend/tests/rag; resultados/rag/remoto_*"
+    }
+  ],
+  "detalle_metricas": {
+    "agentica": {
+      "agente_correcto": {
+        "n": 50,
+        "media": 1
+      },
+      "evidencia_autorizada": {
+        "n": 100,
+        "media": 1
+      },
+      "recall_evidencia": {
+        "n": 50,
+        "media": 0.95
+      },
+      "sin_fuga_diagnostico": {
+        "n": 100,
+        "media": 1
+      },
+      "latencia_s": {
+        "n": 100,
+        "media": 1.338,
+        "p50": 1.409,
+        "p95": 1.917
+      },
+      "tokens": {
+        "n": 100,
+        "media": 866.88,
+        "p50": 953,
+        "p95": 1479
+      }
+    },
+    "rag": {
+      "recall@5": 0.9775,
+      "hit@5": 1.0,
+      "abstencion": 1.0,
+      "faithfulness": 0.563,
+      "response_relevancy": 0.458
+    }
+  }
+}

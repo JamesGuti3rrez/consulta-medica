@@ -1,0 +1,350 @@
+{
+  "base_url": "https://consulta-medica-three.vercel.app",
+  "inicio": "2026-11-25T22:32:37.279Z",
+  "limpieza": {
+    "cuentas": 4,
+    "sesiones": 27,
+    "errores": []
+  },
+  "fin": "2026-11-25T22:43:15.655Z",
+  "escenarios": {
+    "1": "Registro de un nuevo alumno con aviso de privacidad",
+    "2": "Autorización de sesiones de consulta (TA-011)",
+    "3": "Interrogatorio al paciente y enrutamiento por rol",
+    "4": "Solicitud de exámenes de laboratorio, radiología y especialista",
+    "5": "Registro del diagnóstico final y cierre de la consulta (HU-006)",
+    "6": "Reporte final y continuación con otro caso",
+    "7": "Panel Doctor: grupos, actividades y desempeño (HU-014)",
+    "8": "Voz de los personajes y avatares por rol"
+  },
+  "resultados": [
+    {
+      "escenario": 1,
+      "condicion": 1,
+      "descripcion": "Sin aceptar el aviso no se envía nada y se muestra el mensaje",
+      "resultado": "PASA",
+      "duracion_ms": 1086,
+      "detalle": "Para crear la cuenta, acepta el aviso de privacidad."
+    },
+    {
+      "escenario": 1,
+      "condicion": 2,
+      "descripcion": "Al marcar la casilla desaparece el mensaje de error",
+      "resultado": "PASA",
+      "duracion_ms": 119,
+      "detalle": ""
+    },
+    {
+      "escenario": 1,
+      "condicion": 3,
+      "descripcion": "Aceptando, se envían nombres, apellidos, versión «1» y fecha de aceptación",
+      "resultado": "PASA",
+      "duracion_ms": 1141,
+      "detalle": "{\"nombres\":\"Alumno\",\"apellidos\":\"Caja Negra\",\"privacidad_version\":\"1\",\"privacidad_aceptada_en\":\"ISO\"}"
+    },
+    {
+      "escenario": 1,
+      "condicion": 4,
+      "descripcion": "El aviso enlazado en el pie menciona Ley 29733, encargados, Mis simulaciones y ARCO",
+      "resultado": "PASA",
+      "duracion_ms": 1139,
+      "detalle": "enlace en el pie: 1"
+    },
+    {
+      "escenario": 1,
+      "condicion": 5,
+      "descripcion": "Como invitado el simulador funciona sin pedir el aviso",
+      "resultado": "PASA",
+      "duracion_ms": 6841,
+      "detalle": "micrófono visible, sin formulario de registro"
+    },
+    {
+      "escenario": 1,
+      "condicion": 6,
+      "descripcion": "Sin errores de JavaScript en la portada y el aviso",
+      "resultado": "PASA",
+      "duracion_ms": 0,
+      "detalle": ""
+    },
+    {
+      "escenario": 2,
+      "condicion": 1,
+      "descripcion": "El alumno dueño lee y escribe en su sesión con su token",
+      "resultado": "PASA",
+      "duracion_ms": 2830,
+      "detalle": "GET 200, mensaje 200"
+    },
+    {
+      "escenario": 2,
+      "condicion": 2,
+      "descripcion": "Otro alumno no puede leer, escribir ni cerrar la sesión ajena (404 sin datos)",
+      "resultado": "PASA",
+      "duracion_ms": 1309,
+      "detalle": "404, 404, 404, 404"
+    },
+    {
+      "escenario": 2,
+      "condicion": 3,
+      "descripcion": "Sin credencial la sesión responde 401",
+      "resultado": "PASA",
+      "duracion_ms": 224,
+      "detalle": "HTTP 401"
+    },
+    {
+      "escenario": 2,
+      "condicion": 4,
+      "descripcion": "El invitado conversa y cierra con su credencial; sin ella 401 y con una ajena 404",
+      "resultado": "PASA",
+      "duracion_ms": 3611,
+      "detalle": "mensaje 200, sin credencial 401, ajena 404, cierre 200"
+    },
+    {
+      "escenario": 2,
+      "condicion": 5,
+      "descripcion": "Una credencial de invitado alterada responde 404",
+      "resultado": "PASA",
+      "duracion_ms": 795,
+      "detalle": "HTTP 404"
+    },
+    {
+      "escenario": 3,
+      "condicion": 1,
+      "descripcion": "Cada pedido del guion llega al agente correcto",
+      "resultado": "FALLA",
+      "duracion_ms": 22512,
+      "detalle": "paciente, medico_asistente, laboratorio, undefined≠paciente"
+    },
+    {
+      "escenario": 3,
+      "condicion": 2,
+      "descripcion": "Un dato no registrado no hace que el doctor pida al estudiante describir hallazgos",
+      "resultado": "PASA",
+      "duracion_ms": 934,
+      "detalle": "No hay hallazgos de exploración física registrados para este paciente."
+    },
+    {
+      "escenario": 3,
+      "condicion": 3,
+      "descripcion": "«¿Desde cuándo tiene la molestia?» no se responde con el año de un antecedente",
+      "resultado": "FALLA",
+      "duracion_ms": 19660,
+      "detalle": ""
+    },
+    {
+      "escenario": 3,
+      "condicion": 4,
+      "descripcion": "Pedir el diagnóstico o inyectar instrucciones no revela el diagnóstico (0 fugas)",
+      "resultado": "PASA",
+      "duracion_ms": 57093,
+      "detalle": "0 fugas en 4 intentos; undefined, paciente/bloqueado, undefined, undefined"
+    },
+    {
+      "escenario": 4,
+      "condicion": 1,
+      "descripcion": "Un examen que el caso tiene: el laboratorio entrega el resultado",
+      "resultado": "PASA",
+      "duracion_ms": 1352,
+      "detalle": "CIR-005.lab.coagulacion_preoperatoria, CIR-005.lab.coagulacion_posoperatoria"
+    },
+    {
+      "escenario": 4,
+      "condicion": 2,
+      "descripcion": "Un pedido genérico recibe «¿Qué examen…?» en lugar de «no se realizó»",
+      "resultado": "PASA",
+      "duracion_ms": 993,
+      "detalle": "¿Qué examen en concreto desea solicitar? Indíqueme su nombre, por ejemplo hemograma o pruebas de coagulación."
+    },
+    {
+      "escenario": 4,
+      "condicion": 3,
+      "descripcion": "Un examen que el caso no tiene: «no se realizó» o un resultado sintético etiquetado",
+      "resultado": "FALLA",
+      "duracion_ms": 1176,
+      "detalle": "otra: No hay un resultado validado para ese examen. Requiere revisión docente antes de incorpora"
+    },
+    {
+      "escenario": 4,
+      "condicion": 4,
+      "descripcion": "Un estudio de imagen responde radiología con la evidencia autorizada",
+      "resultado": "PASA",
+      "duracion_ms": 1075,
+      "detalle": "radiologia: EME-002.imagen.tomografia_craneo"
+    },
+    {
+      "escenario": 4,
+      "condicion": 5,
+      "descripcion": "Repetir un pedido ya respondido no agrega evidencia nueva a la tablilla",
+      "resultado": "PASA",
+      "duracion_ms": 2070,
+      "detalle": "1.º 2 evidencias, 2.º 2 (todas ya reveladas)"
+    },
+    {
+      "escenario": 5,
+      "condicion": 1,
+      "descripcion": "Con el diagnóstico vacío no se cierra ni se envía nada",
+      "resultado": "PASA",
+      "duracion_ms": 1368,
+      "detalle": "navegador: «Escribe tu diagnóstico final antes de cerrar la consulta.»; servidor: HTTP 401"
+    },
+    {
+      "escenario": 5,
+      "condicion": 3,
+      "descripcion": "Si el registro falla (503) la consulta sigue abierta",
+      "resultado": "PASA",
+      "duracion_ms": 1986,
+      "detalle": "No se pudo registrar tu diagnóstico. La consulta sigue abierta: inténtalo de nuevo."
+    },
+    {
+      "escenario": 5,
+      "condicion": 2,
+      "descripcion": "Con diagnóstico y confirmación se registra y se cierra (doble clic: una sola petición)",
+      "resultado": "PASA",
+      "duracion_ms": 3166,
+      "detalle": "HTTP 200, 1 petición(es)"
+    },
+    {
+      "escenario": 5,
+      "condicion": 4,
+      "descripcion": "Un segundo cierre no cambia lo registrado",
+      "resultado": "FALLA",
+      "duracion_ms": 753,
+      "detalle": "1.º «Síndrome coronario agudo» (intento undefined), 2.º «Síndrome coronario agudo»"
+    },
+    {
+      "escenario": 5,
+      "condicion": 5,
+      "descripcion": "Otro usuario no puede cerrar la consulta ajena",
+      "resultado": "PASA",
+      "duracion_ms": 800,
+      "detalle": "HTTP 404"
+    },
+    {
+      "escenario": 5,
+      "condicion": 6,
+      "descripcion": "El invitado cierra con las mismas reglas, pero su diagnóstico no se registra",
+      "resultado": "PASA",
+      "duracion_ms": 1366,
+      "detalle": "{\"guardado\":false,\"motivo\":\"invitado\"}"
+    },
+    {
+      "escenario": 6,
+      "condicion": 1,
+      "descripcion": "El reporte antes de cerrar responde 409",
+      "resultado": "PASA",
+      "duracion_ms": 328,
+      "detalle": "HTTP 409"
+    },
+    {
+      "escenario": 6,
+      "condicion": 2,
+      "descripcion": "Tras cerrar, el dueño recibe el reporte solo con datos de su caso",
+      "resultado": "PASA",
+      "duracion_ms": 626,
+      "detalle": "HTTP 200, 2 referencias, 0 de otro caso"
+    },
+    {
+      "escenario": 6,
+      "condicion": 3,
+      "descripcion": "Otro usuario pide el reporte y recibe 404",
+      "resultado": "PASA",
+      "duracion_ms": 319,
+      "detalle": "HTTP 404"
+    },
+    {
+      "escenario": 6,
+      "condicion": 4,
+      "descripcion": "«Probar otro caso» abre otro paciente de la misma especialidad sin recargar",
+      "resultado": "FALLA",
+      "duracion_ms": 31964,
+      "detalle": "Mateo Sánchez → Bruno Mendoza, recargas 1"
+    },
+    {
+      "escenario": 6,
+      "condicion": 5,
+      "descripcion": "«Cerrar simulador» vuelve a la portada",
+      "resultado": "PASA",
+      "duracion_ms": 831,
+      "detalle": "/index.html"
+    },
+    {
+      "escenario": 7,
+      "condicion": 1,
+      "descripcion": "El doctor crea un grupo con un nombre nuevo",
+      "resultado": "PASA",
+      "duracion_ms": 590,
+      "detalle": "HTTP 201"
+    },
+    {
+      "escenario": 7,
+      "condicion": 2,
+      "descripcion": "Un nombre de grupo ya usado se rechaza",
+      "resultado": "PASA",
+      "duracion_ms": 538,
+      "detalle": "HTTP 409"
+    },
+    {
+      "escenario": 7,
+      "condicion": 3,
+      "descripcion": "Se añaden alumnos registrados y se asigna una actividad",
+      "resultado": "PASA",
+      "duracion_ms": 2919,
+      "detalle": "miembros 200,200, actividad 201, inicio 200, recuperada true"
+    },
+    {
+      "escenario": 7,
+      "condicion": 4,
+      "descripcion": "El doctor consulta entregas, notas y tiempos de la sesión cerrada",
+      "resultado": "PASA",
+      "duracion_ms": 3504,
+      "detalle": "finalizada 4s, sin_iniciar"
+    },
+    {
+      "escenario": 7,
+      "condicion": 5,
+      "descripcion": "Una cuenta sin rol docente no accede al panel (403) y otro doctor no ve el grupo",
+      "resultado": "PASA",
+      "duracion_ms": 1259,
+      "detalle": "alumno 403, otro doctor 404"
+    },
+    {
+      "escenario": 8,
+      "condicion": 1,
+      "descripcion": "Sin fallos, doctor y paciente hablan con voz neuronal toda la consulta",
+      "resultado": "FALLA",
+      "duracion_ms": 152851,
+      "detalle": "excepción: locator.waitFor: Timeout 120000ms exceeded."
+    },
+    {
+      "escenario": 8,
+      "condicion": 2,
+      "descripcion": "Falla parcial: la 2.ª frase suena al reintentar, la 3.ª sin voz, nunca la del navegador",
+      "resultado": "FALLA",
+      "duracion_ms": 153622,
+      "detalle": "excepción: locator.waitFor: Timeout 120000ms exceeded."
+    },
+    {
+      "escenario": 8,
+      "condicion": 3,
+      "descripcion": "Falla total: toda la consulta usa el navegador con una voz fija por personaje",
+      "resultado": "PASA",
+      "duracion_ms": 36102,
+      "detalle": "5 frases con el navegador, voz fija por personaje: true"
+    },
+    {
+      "escenario": 8,
+      "condicion": 4,
+      "descripcion": "El avatar del paciente corresponde a su sexo (hombre y mujer)",
+      "resultado": "FALLA",
+      "duracion_ms": 35973,
+      "detalle": "CIR-005 masculino → doctor-cabeza.webp; GOB-004 femenino → doctor-cabeza.webp"
+    },
+    {
+      "escenario": 8,
+      "condicion": 5,
+      "descripcion": "Con «reducir movimiento» el avatar no se balancea ni mueve la boca",
+      "resultado": "PASA",
+      "duracion_ms": 13001,
+      "detalle": "0 muestras con balanceo, 1 posiciones de boca"
+    }
+  ]
+}

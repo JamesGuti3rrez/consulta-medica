@@ -1,0 +1,30 @@
+........................................................................ [  7%]
+........................................................................ [ 15%]
+........................................................................ [ 23%]
+........................................................................ [ 31%]
+........................................................................ [ 39%]
+........................................................................ [ 47%]
+........................................................................ [ 55%]
+........................................................................ [ 63%]
+........................................................................ [ 71%]
+........................................................................ [ 79%]
+........................................................................ [ 87%]
+........................................................................ [ 95%]
+...........................................                              [100%]
+============================== warnings summary ===============================
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\client.py:406: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    instructor.Mode.FUNCTIONS,
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\process_response.py:222: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+tests/rag/test_evals.py::test_actual_ragas_judge_api_with_controlled_http
+  C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Lib\site-packages\instructor\function_calls.py:114: DeprecationWarning: FUNCTIONS is deprecated and will be removed in future versions
+    if mode == Mode.FUNCTIONS:
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+907 passed, 3 deselected, 5 warnings in 109.25s (0:01:49)

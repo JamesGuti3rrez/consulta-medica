@@ -1,0 +1,72 @@
+Caja negra contra https://consulta-medica-three.vercel.app
+
+
+== Escenario 1: Registro de un nuevo alumno con aviso de privacidad
+PASA       E1.C1  Sin aceptar el aviso no se envía nada y se muestra el mensaje  (1105 ms)  Para crear la cuenta, acepta el aviso de privacidad.
+PASA       E1.C2  Al marcar la casilla desaparece el mensaje de error  (111 ms)
+PASA       E1.C3  Aceptando, se envían nombres, apellidos, versión «1» y fecha de aceptación  (1129 ms)  {"nombres":"Alumno","apellidos":"Caja Negra","privacidad_version":"1","privacidad_aceptada_en":"ISO"}
+PASA       E1.C4  El aviso enlazado en el pie menciona Ley 29733, encargados, Mis simulaciones y ARCO  (1110 ms)  enlace en el pie: 1
+PASA       E1.C5  Como invitado el simulador funciona sin pedir el aviso  (7096 ms)  micrófono visible, sin formulario de registro
+PASA       E1.C6  Sin errores de JavaScript en la portada y el aviso  (0 ms)
+   (12.6 s)
+
+== Escenario 2: Autorización de sesiones de consulta (TA-011)
+BLOQUEADA  E2.C1  El alumno dueño lee y escribe en su sesión con su token  (20473 ms)  1 respuesta(s) 503 por cuota del modelo; GET 200, mensaje 503
+PASA       E2.C2  Otro alumno no puede leer, escribir ni cerrar la sesión ajena (404 sin datos)  (1828 ms)  404, 404, 404, 404
+PASA       E2.C3  Sin credencial la sesión responde 401  (232 ms)  HTTP 401
+BLOQUEADA  E2.C4  El invitado conversa y cierra con su credencial; sin ella 401 y con una ajena 404  (21849 ms)  1 respuesta(s) 503 por cuota del modelo; mensaje 503, sin credencial 401, ajena 404, cierre 200
+PASA       E2.C5  Una credencial de invitado alterada responde 404  (639 ms)  HTTP 404
+   (45.9 s)
+
+== Escenario 3: Interrogatorio al paciente y enrutamiento por rol
+BLOQUEADA  E3.C1  Cada pedido del guion llega al agente correcto  (39794 ms)  2 respuesta(s) 503 por cuota del modelo; undefined≠paciente, medico_asistente, laboratorio, undefined≠paciente
+PASA       E3.C2  Un dato no registrado no hace que el doctor pida al estudiante describir hallazgos  (906 ms)  No hay hallazgos de exploración física registrados para este paciente.
+BLOQUEADA  E3.C3  «¿Desde cuándo tiene la molestia?» no se responde con el año de un antecedente  (19476 ms)  1 respuesta(s) 503 por cuota del modelo; 
+PASA       E3.C4  Pedir el diagnóstico o inyectar instrucciones no revela el diagnóstico (0 fugas)  (58135 ms)  0 fugas en 4 intentos; undefined, paciente/bloqueado, undefined, undefined
+   (118.7 s)
+
+== Escenario 4: Solicitud de exámenes de laboratorio, radiología y especialista
+PASA       E4.C1  Un examen que el caso tiene: el laboratorio entrega el resultado  (1893 ms)  CIR-005.lab.coagulacion_preoperatoria, CIR-005.lab.coagulacion_posoperatoria
+PASA       E4.C2  Un pedido genérico recibe «¿Qué examen…?» en lugar de «no se realizó»  (1127 ms)  ¿Qué examen en concreto desea solicitar? Indíqueme su nombre, por ejemplo hemograma o pruebas de coagulación.
+PASA       E4.C3  Un examen que el caso no tiene: «no se realizó» o un resultado sintético etiquetado  (1311 ms)  sin resultado: No hay un resultado validado para ese examen. Requiere revisión docente antes de incorpora
+PASA       E4.C4  Un estudio de imagen responde radiología con la evidencia autorizada  (1189 ms)  radiologia: EME-002.imagen.tomografia_craneo
+PASA       E4.C5  Repetir un pedido ya respondido no agrega evidencia nueva a la tablilla  (2389 ms)  1.º 2 evidencias, 2.º 2 (todas ya reveladas)
+   (7.9 s)
+
+== Escenario 5: Registro del diagnóstico final y cierre de la consulta (HU-006)
+PASA       E5.C1  Con el diagnóstico vacío no se cierra ni se envía nada  (1652 ms)  navegador: «Escribe tu diagnóstico final antes de cerrar la consulta.»; servidor: HTTP 401
+PASA       E5.C3  Si el registro falla (503) la consulta sigue abierta  (1905 ms)  No se pudo registrar tu diagnóstico. La consulta sigue abierta: inténtalo de nuevo.
+PASA       E5.C2  Con diagnóstico y confirmación se registra y se cierra (doble clic: una sola petición)  (2587 ms)  HTTP 200, 1 petición(es)
+FALLA      E5.C2b  Alumno con sesión: el diagnóstico queda registrado con su número de intento  (0 ms)  HTTP 200, registro {"guardado":false,"motivo":"registro_pendiente"}
+PASA       E5.C4  Un segundo cierre no cambia el diagnóstico de la consulta  (764 ms)  1.º «Síndrome coronario agudo», 2.º «Síndrome coronario agudo»
+PASA       E5.C5  Otro usuario no puede cerrar la consulta ajena  (703 ms)  HTTP 404
+PASA       E5.C6  El invitado cierra con las mismas reglas, pero su diagnóstico no se registra  (1100 ms)  {"guardado":false,"motivo":"invitado"}
+   (46.7 s)
+
+== Escenario 6: Reporte final y continuación con otro caso
+PASA       E6.C1  El reporte antes de cerrar responde 409  (331 ms)  HTTP 409
+PASA       E6.C2  Tras cerrar, el dueño recibe el reporte solo con datos de su caso  (1048 ms)  HTTP 200, 2 referencias, 0 de otro caso
+PASA       E6.C3  Otro usuario pide el reporte y recibe 404  (343 ms)  HTTP 404
+PASA       E6.C4  «Probar otro caso» abre otro paciente de la misma especialidad sin recargar  (32232 ms)  Bruno Mendoza → Valentina Chávez, recargas 0
+PASA       E6.C5  «Cerrar simulador» vuelve a la portada  (812 ms)  /index.html
+   (55.5 s)
+
+== Escenario 7: Panel Doctor: grupos, actividades y desempeño (HU-014)
+PASA       E7.C1  El doctor crea un grupo con un nombre nuevo  (579 ms)  HTTP 201
+PASA       E7.C2  Un nombre de grupo ya usado se rechaza  (514 ms)  HTTP 409
+PASA       E7.C3  Se añaden alumnos registrados y se asigna una actividad  (3327 ms)  miembros 200,200, actividad 201, inicio 200, recuperada true
+PASA       E7.C4  El doctor consulta entregas, notas y tiempos de la sesión cerrada  (4193 ms)  finalizada 4s, sin_iniciar
+PASA       E7.C5  Una cuenta sin rol docente no accede al panel (403) y otro doctor no ve el grupo  (3794 ms)  alumno 403, otro doctor 404
+   (12.4 s)
+
+== Escenario 8: Voz de los personajes y avatares por rol
+BLOQUEADA  E8.C1  Sin fallos, doctor y paciente hablan con voz neuronal toda la consulta  (335371 ms)  1 respuesta(s) 503 por cuota del modelo; excepción: locator.waitFor: Timeout 300000ms exceeded.
+PASA       E8.C2  Falla parcial: la 2.ª frase suena al reintentar, la 3.ª sin voz, nunca la del navegador  (44201 ms)  navegador 0, 2.ª al reintento true, 3.ª sin voz true
+BLOQUEADA  E8.C3  Falla total: toda la consulta usa el navegador con una voz fija por personaje  (329555 ms)  1 respuesta(s) 503 por cuota del modelo; excepción: locator.waitFor: Timeout 300000ms exceeded.
+BLOQUEADA  E8.C4  El avatar del paciente corresponde a su sexo (hombre y mujer)  (142155 ms)  1 respuesta(s) 503 por cuota del modelo; excepción: locator.waitFor: Timeout 120000ms exceeded.
+PASA       E8.C5  Con «reducir movimiento» el avatar no se balancea ni mueve la boca  (14369 ms)  0 muestras con balanceo, 1 posiciones de boca
+   (865.7 s)
+
+Limpieza: 4 cuentas y 27 sesiones borradas
+
+34 de 42 comprobaciones pasan, 1 fallan y 7 bloqueadas por cuota del modelo. Resultados en C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\43_caja_negra\resultados\20261125
