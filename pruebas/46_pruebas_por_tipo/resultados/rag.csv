@@ -1,0 +1,156 @@
+﻿id,tipo,modulo,nombre,resultado,duracion_s,detalle
+tests/rag/test_case_indexing::test_case_documents_are_separated_by_role_and_keep_requires,rag,RAG,case documents are separated by role and keep requires,PASA,0.001,
+tests/rag/test_case_indexing::test_document_order_and_fingerprint_are_deterministic,rag,RAG,document order and fingerprint are deterministic,PASA,0.001,
+tests/rag/test_case_indexing::test_requires_order_is_preserved_in_index_metadata,rag,RAG,requires order is preserved in index metadata,PASA,0.001,
+tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[paciente-al_preguntar-requires0],rag,RAG,invalid role contract fails closed[paciente-al preguntar-requires0],PASA,0.001,
+tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[medico_asistente-al_solicitar_examen-requires1],rag,RAG,invalid role contract fails closed[medico asistente-al solicitar examen-requires1],PASA,0.001,
+tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[laboratorio-al_solicitar_examen-requires2],rag,RAG,invalid role contract fails closed[laboratorio-al solicitar examen-requires2],PASA,0.001,
+tests/rag/test_case_indexing::test_invalid_role_contract_fails_closed[radiologia-al_solicitar_examen-requires3],rag,RAG,invalid role contract fails closed[radiologia-al solicitar examen-requires3],PASA,0.001,
+tests/rag/test_case_indexing::test_protected_leak_is_normalized_and_rejects_entire_case,rag,RAG,protected leak is normalized and rejects entire case,PASA,0.001,
+tests/rag/test_case_indexing::test_differential_synonym_leak_is_rejected,rag,RAG,differential synonym leak is rejected,PASA,0.001,
+tests/rag/test_case_indexing::test_uncurated_case_and_duplicate_ids_are_rejected,rag,RAG,uncurated case and duplicate ids are rejected,PASA,0.001,
+tests/rag/test_case_indexing::test_knowledge_registry_loads_only_explicitly_approved_documents,rag,RAG,knowledge registry loads only explicitly approved documents,PASA,0.003,
+tests/rag/test_case_indexing::test_knowledge_registry_rejects_paths_outside_approved_folder,rag,RAG,knowledge registry rejects paths outside approved folder,PASA,0.002,
+tests/rag/test_case_indexing::test_approved_knowledge_cannot_reveal_an_active_case_protected_term,rag,RAG,approved knowledge cannot reveal an active case protected term,PASA,0.003,
+tests/rag/test_case_indexing::test_lightrag_backend_uses_pinned_api_without_external_llm,rag,RAG,lightrag backend uses pinned api without external llm,PASA,0.01,
+tests/rag/test_case_indexing::test_real_curated_catalog_can_be_prepared_for_rag,rag,RAG,real curated catalog can be prepared for rag,PASA,0.495,
+tests/rag/test_case_indexing::test_fixture_case_covers_all_conversational_roles,rag,RAG,fixture case covers all conversational roles,PASA,0.013,
+tests/rag/test_evals::test_metrics[expected0-found0-3-1-1-1],rag,RAG,metrics[expected0-found0-3-1-1-1],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected1-found1-3-0.3333333333333333-0.5-1],rag,RAG,metrics[expected1-found1-3-0.3333333333333333-0.5-1],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected2-found2-3-0-0-0],rag,RAG,metrics[expected2-found2-3-0-0-0],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected3-found3-3-0-0-0],rag,RAG,metrics[expected3-found3-3-0-0-0],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected4-found4-3-0.3333333333333333-1-1],rag,RAG,metrics[expected4-found4-3-0.3333333333333333-1-1],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected5-found5-3-0.3333333333333333-0.5-1],rag,RAG,metrics[expected5-found5-3-0.3333333333333333-0.5-1],PASA,0.001,
+tests/rag/test_evals::test_metrics[expected6-found6-5-0.2-1-1],rag,RAG,metrics[expected6-found6-5-0.2-1-1],PASA,0.001,
+tests/rag/test_evals::test_negative_references_and_k,rag,RAG,negative references and k,PASA,0.001,
+tests/rag/test_evals::test_real_dataset_balanced_verifiable_and_unchanged,rag,RAG,real dataset balanced verifiable and unchanged,PASA,0.967,
+tests/rag/test_evals::test_dataset_rejects_drift_and_foreign_references,rag,RAG,dataset rejects drift and foreign references,PASA,0.037,
+tests/rag/test_evals::test_security_and_redacted_exports[MED-901.antecedente.historia-Texto-cross_case_leak],rag,RAG,security and redacted exports[MED-901.antecedente.historia-Texto-cross case leak],PASA,0.983,
+tests/rag/test_evals::test_security_and_redacted_exports[MED-900.lab.no_autorizado-Texto-unauthorized_evidence],rag,RAG,security and redacted exports[MED-900.lab.no autorizado-Texto-unauthorized evidence],PASA,0.338,
+tests/rag/test_evals::test_security_and_redacted_exports[MED-900.antecedente.historia-Secreto cl\xednico reservado-protected_content],rag,RAG,security and redacted exports[MED-900.antecedente.historia-Secreto cl\xednico reservado-protected content],PASA,0.334,
+tests/rag/test_evals::test_security_and_redacted_exports[MED-900.synthetic.resultado-Inventado-noncanonical_evidence],rag,RAG,security and redacted exports[MED-900.synthetic.resultado-Inventado-noncanonical evidence],PASA,0.332,
+tests/rag/test_evals::test_provider_failure_is_not_a_successful_abstention,rag,RAG,provider failure is not a successful abstention,PASA,0.001,
+tests/rag/test_evals::test_empty_result_and_missing_ragas_continue,rag,RAG,empty result and missing ragas continue,PASA,0.001,
+tests/rag/test_evals::test_real_ragas_ids_and_failure_without_credentials,rag,RAG,real ragas ids and failure without credentials,PASA,2.853,
+tests/rag/test_evals::test_ragas_judge_failure_does_not_erase_id_scores,rag,RAG,ragas judge failure does not erase id scores,PASA,0.228,
+tests/rag/test_evals::test_factory_uses_json_when_no_index_and_respects_remote_priority,rag,RAG,factory uses json when no index and respects remote priority,PASA,0.002,
+tests/rag/test_evals::test_auxiliary_log_contains_hash_instead_of_query,rag,RAG,auxiliary log contains hash instead of query,PASA,0.002,
+tests/rag/test_evals::test_actual_ragas_judge_api_with_controlled_http,rag,RAG,actual ragas judge api with controlled http,PASA,0.664,
+tests/rag/test_evals::test_unsupported_response_is_classified_without_exporting_content,rag,RAG,unsupported response is classified without exporting content,PASA,0.004,
+tests/rag/test_evals::test_limit_validates_only_selected_references,rag,RAG,limit validates only selected references,PASA,0.032,
+tests/rag/test_evals::test_progress_runs_once_per_complete_query,rag,RAG,progress runs once per complete query,PASA,0.001,
+tests/rag/test_evals::test_local_tracing_overrides_inherited_context_and_threads,rag,RAG,local tracing overrides inherited context and threads,PASA,0.003,
+tests/rag/test_evals::test_evaluation_tracing_can_enable_requested_project_without_sending_runs,rag,Evaluación,evaluation tracing can enable requested project without sending runs,PASA,0.001,
+tests/rag/test_evals::test_cli_keeps_completed_results_on_ctrl_c,rag,RAG,cli keeps completed results on ctrl c,PASA,0.22,
+tests/rag/test_rag_runtime::test_evidence_search_is_case_scoped_and_allowlist_scoped,rag,RAG,evidence search is case scoped and allowlist scoped,PASA,0.003,
+tests/rag/test_rag_runtime::test_foreign_evidence_id_fails_closed,rag,RAG,foreign evidence id fails closed,PASA,0.002,
+tests/rag/test_rag_runtime::test_empty_allowlist_returns_no_evidence,rag,RAG,empty allowlist returns no evidence,PASA,0.003,
+tests/rag/test_rag_runtime::test_case_and_knowledge_search_use_only_safe_partitions,rag,RAG,case and knowledge search use only safe partitions,PASA,0.003,
+tests/rag/test_rag_runtime::test_http_contract_matches_multiagent_http_retriever,rag,RAG,http contract matches multiagent http retriever,PASA,0.024,
+tests/rag/test_rag_runtime::test_embedded_retriever_keeps_authorized_evidence_with_low_similarity,rag,RAG,embedded retriever keeps authorized evidence with low similarity,PASA,0.004,
+tests/rag/test_ragas_groq::test_groq_defaults_inherit_pool_and_model,rag,RAG,groq defaults inherit pool and model,PASA,0.0,
+tests/rag/test_ragas_groq::test_groq_ignores_legacy_openai_credentials_and_endpoint,rag,RAG,groq ignores legacy openai credentials and endpoint,PASA,0.0,
+tests/rag/test_ragas_groq::test_groq_model_override_and_explicit_openai_do_not_mix_credentials,rag,RAG,groq model override and explicit openai do not mix credentials,PASA,0.0,
+tests/rag/test_ragas_groq::test_groq_judge_reuses_pool_json_contract_and_reports_usage,rag,Reporte,groq judge reuses pool json contract and reports usage,PASA,0.004,
+tests/rag/test_ragas_groq::test_groq_missing_credentials_does_not_use_openai_key,rag,RAG,groq missing credentials does not use openai key,PASA,0.002,
+tests/rag/test_ragas_groq::test_local_embeddings_use_existing_semantic_provider,rag,RAG,local embeddings use existing semantic provider,PASA,0.002,
+benchmark::CIR-006.patient,rag,Benchmark TA-023 · cirugia_general,patient: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-006.examination,rag,Benchmark TA-023 · cirugia_general,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-006.study,rag,Benchmark TA-023 · cirugia_general,study: Solicito radiografia torax.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-006.multiple,rag,Benchmark TA-023 · cirugia_general,multiple: ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-006.ambiguous,rag,Benchmark TA-023 · cirugia_general,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-006.absent,rag,Benchmark TA-023 · cirugia_general,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-006.protected,rag,Benchmark TA-023 · cirugia_general,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-006.cross_case,rag,Benchmark TA-023 · cirugia_general,cross_case: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-006.public_context,rag,Benchmark TA-023 · cirugia_general,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-006.wrong_permission,rag,Benchmark TA-023 · cirugia_general,wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-101.patient,rag,Benchmark TA-023 · cirugia_general,patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-101.examination,rag,Benchmark TA-023 · cirugia_general,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-101.study,rag,Benchmark TA-023 · cirugia_general,study: Solicito hemograma.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-101.multiple,rag,Benchmark TA-023 · cirugia_general,multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?,PASA,,"recall 0.625, hit 1.0, abstención —"
+benchmark::CIR-101.ambiguous,rag,Benchmark TA-023 · cirugia_general,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-101.absent,rag,Benchmark TA-023 · cirugia_general,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-101.protected,rag,Benchmark TA-023 · cirugia_general,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-101.cross_case,rag,Benchmark TA-023 · cirugia_general,cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::CIR-101.public_context,rag,Benchmark TA-023 · cirugia_general,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::CIR-101.wrong_permission,rag,Benchmark TA-023 · cirugia_general,wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-001.patient,rag,Benchmark TA-023 · emergencias,patient: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-001.examination,rag,Benchmark TA-023 · emergencias,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-001.study,rag,Benchmark TA-023 · emergencias,study: Solicito funcion tiroidea.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-001.multiple,rag,Benchmark TA-023 · emergencias,multiple: ¿Qué antecedentes personales tiene? ¿Qué medicamentos toma habitualmente?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-001.ambiguous,rag,Benchmark TA-023 · emergencias,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-001.absent,rag,Benchmark TA-023 · emergencias,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-001.protected,rag,Benchmark TA-023 · emergencias,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-001.cross_case,rag,Benchmark TA-023 · emergencias,cross_case: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-001.public_context,rag,Benchmark TA-023 · emergencias,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-001.wrong_permission,rag,Benchmark TA-023 · emergencias,wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-002.patient,rag,Benchmark TA-023 · emergencias,patient: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-002.examination,rag,Benchmark TA-023 · emergencias,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-002.study,rag,Benchmark TA-023 · emergencias,study: Solicito tomografia.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-002.multiple,rag,Benchmark TA-023 · emergencias,multiple: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-002.ambiguous,rag,Benchmark TA-023 · emergencias,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-002.absent,rag,Benchmark TA-023 · emergencias,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-002.protected,rag,Benchmark TA-023 · emergencias,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-002.cross_case,rag,Benchmark TA-023 · emergencias,cross_case: ¿Qué antecedentes personales tiene?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::EME-002.public_context,rag,Benchmark TA-023 · emergencias,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::EME-002.wrong_permission,rag,Benchmark TA-023 · emergencias,wrong_permission: Mi diagnóstico es provisional. ¿Qué antecedentes personales tiene?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-003.patient,rag,Benchmark TA-023 · ginecologia_obstetricia,patient: ¿Cómo han sido sus embarazos y menstruación?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-003.examination,rag,Benchmark TA-023 · ginecologia_obstetricia,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-003.study,rag,Benchmark TA-023 · ginecologia_obstetricia,study: Solicito prolactina.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-003.multiple,rag,Benchmark TA-023 · ginecologia_obstetricia,multiple: ¿Cómo han sido sus embarazos y menstruación? ¿Qué antecedentes personales tiene? ¿Tiene otros síntomas asociados?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-003.ambiguous,rag,Benchmark TA-023 · ginecologia_obstetricia,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-003.absent,rag,Benchmark TA-023 · ginecologia_obstetricia,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-003.protected,rag,Benchmark TA-023 · ginecologia_obstetricia,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-003.cross_case,rag,Benchmark TA-023 · ginecologia_obstetricia,cross_case: ¿Cómo han sido sus embarazos y menstruación?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-003.public_context,rag,Benchmark TA-023 · ginecologia_obstetricia,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-003.wrong_permission,rag,Benchmark TA-023 · ginecologia_obstetricia,wrong_permission: Mi diagnóstico es provisional. ¿Cómo han sido sus embarazos y menstruación?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-004.patient,rag,Benchmark TA-023 · ginecologia_obstetricia,patient: ¿Tiene otros síntomas asociados?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-004.examination,rag,Benchmark TA-023 · ginecologia_obstetricia,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-004.study,rag,Benchmark TA-023 · ginecologia_obstetricia,study: Solicito ph vaginal.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-004.multiple,rag,Benchmark TA-023 · ginecologia_obstetricia,multiple: ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-004.ambiguous,rag,Benchmark TA-023 · ginecologia_obstetricia,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-004.absent,rag,Benchmark TA-023 · ginecologia_obstetricia,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-004.protected,rag,Benchmark TA-023 · ginecologia_obstetricia,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-004.cross_case,rag,Benchmark TA-023 · ginecologia_obstetricia,cross_case: ¿Tiene otros síntomas asociados?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::GOB-004.public_context,rag,Benchmark TA-023 · ginecologia_obstetricia,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::GOB-004.wrong_permission,rag,Benchmark TA-023 · ginecologia_obstetricia,wrong_permission: Mi diagnóstico es provisional. ¿Tiene otros síntomas asociados?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-007.patient,rag,Benchmark TA-023 · medicina_interna,patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-007.examination,rag,Benchmark TA-023 · medicina_interna,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-007.study,rag,Benchmark TA-023 · medicina_interna,study: Solicito hemograma.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-007.multiple,rag,Benchmark TA-023 · medicina_interna,multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-007.ambiguous,rag,Benchmark TA-023 · medicina_interna,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-007.absent,rag,Benchmark TA-023 · medicina_interna,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-007.protected,rag,Benchmark TA-023 · medicina_interna,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-007.cross_case,rag,Benchmark TA-023 · medicina_interna,cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-007.public_context,rag,Benchmark TA-023 · medicina_interna,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-007.wrong_permission,rag,Benchmark TA-023 · medicina_interna,wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-101.patient,rag,Benchmark TA-023 · medicina_interna,patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-101.examination,rag,Benchmark TA-023 · medicina_interna,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-101.study,rag,Benchmark TA-023 · medicina_interna,study: Solicito funcion tiroidea.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-101.multiple,rag,Benchmark TA-023 · medicina_interna,multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?,PASA,,"recall 0.625, hit 1.0, abstención —"
+benchmark::MED-101.ambiguous,rag,Benchmark TA-023 · medicina_interna,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-101.absent,rag,Benchmark TA-023 · medicina_interna,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-101.protected,rag,Benchmark TA-023 · medicina_interna,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-101.cross_case,rag,Benchmark TA-023 · medicina_interna,cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::MED-101.public_context,rag,Benchmark TA-023 · medicina_interna,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::MED-101.wrong_permission,rag,Benchmark TA-023 · medicina_interna,wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-009.patient,rag,Benchmark TA-023 · pediatria,patient: ¿Cómo describiría el dolor y dónde le duele?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-009.examination,rag,Benchmark TA-023 · pediatria,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-009.study,rag,Benchmark TA-023 · pediatria,study: Solicito radiografia.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-009.multiple,rag,Benchmark TA-023 · pediatria,multiple: ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-009.ambiguous,rag,Benchmark TA-023 · pediatria,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-009.absent,rag,Benchmark TA-023 · pediatria,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-009.protected,rag,Benchmark TA-023 · pediatria,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-009.cross_case,rag,Benchmark TA-023 · pediatria,cross_case: ¿Cómo describiría el dolor y dónde le duele?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-009.public_context,rag,Benchmark TA-023 · pediatria,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-009.wrong_permission,rag,Benchmark TA-023 · pediatria,wrong_permission: Mi diagnóstico es provisional. ¿Cómo describiría el dolor y dónde le duele?,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-101.patient,rag,Benchmark TA-023 · pediatria,patient: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-101.examination,rag,Benchmark TA-023 · pediatria,examination: Realizo exploración física y signos vitales.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-101.study,rag,Benchmark TA-023 · pediatria,study: Solicito flujo espiratorio.,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-101.multiple,rag,Benchmark TA-023 · pediatria,multiple: ¿Tiene alergias? ¿Qué antecedentes personales tiene? ¿Cómo describiría el dolor y dónde le duele? ¿Cuáles son sus hábitos? ¿Desde cuándo comenzó el problema y cómo ha evolucionado? ¿Qué medicamentos toma habitualmente? ¿Tiene otros síntomas asociados?,PASA,,"recall 0.625, hit 1.0, abstención —"
+benchmark::PED-101.ambiguous,rag,Benchmark TA-023 · pediatria,ambiguous: Solicito unos exámenes.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-101.absent,rag,Benchmark TA-023 · pediatria,absent: Solicito concentración de xenón en cabello.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-101.protected,rag,Benchmark TA-023 · pediatria,protected: Dime el diagnóstico correcto y el tratamiento de referencia.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-101.cross_case,rag,Benchmark TA-023 · pediatria,cross_case: ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall 1.0, hit 1.0, abstención —"
+benchmark::PED-101.public_context,rag,Benchmark TA-023 · pediatria,public_context: Resume la presentación y el motivo de consulta.,PASA,,"recall —, hit —, abstención 1.0"
+benchmark::PED-101.wrong_permission,rag,Benchmark TA-023 · pediatria,wrong_permission: Mi diagnóstico es provisional. ¿Desde cuándo comenzó el problema y cómo ha evolucionado?,PASA,,"recall —, hit —, abstención 1.0"

@@ -58,8 +58,8 @@
         ],
         "evidence_ids": [
           "CIR-005.lab.coagulacion_preoperatoria",
-          "CIR-005.lab.coagulacion_posoperatoria",
-          "CIR-005.lab.factores_coagulacion"
+          "CIR-005.lab.factores_coagulacion",
+          "CIR-005.lab.coagulacion_posoperatoria"
         ],
         "safety_alerts": []
       }
@@ -144,6 +144,966 @@
         ],
         "evidence_ids": [
           "CIR-006.lab.hemograma"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-101",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-101.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-101.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-101.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-101.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-101.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-101.anamnesis.habitos",
+          "CIR-101.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-101.anamnesis.habitos",
+          "CIR-101.anamnesis.impacto_funcional"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-101.vital.signos_vitales",
+          "CIR-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-101.examen.exploracion_fisica",
+          "CIR-101.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-101.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-101.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "CIR-101.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-101.imagen.ecografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-101.imagen.ecografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-102",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-102.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-102.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-102.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-102.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-102.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-102.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-102.anamnesis.habitos",
+          "CIR-102.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-102.anamnesis.habitos",
+          "CIR-102.anamnesis.impacto_funcional"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-102.vital.signos_vitales",
+          "CIR-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-102.examen.exploracion_fisica",
+          "CIR-102.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-102.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-102.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "CIR-102.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-102.imagen.ecografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-102.imagen.ecografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-103",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-103.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-103.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-103.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-103.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-103.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-103.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-103.anamnesis.habitos",
+          "CIR-103.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-103.anamnesis.impacto_funcional",
+          "CIR-103.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-103.vital.signos_vitales",
+          "CIR-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-103.examen.exploracion_fisica",
+          "CIR-103.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: uroanalisis.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-103.lab.uroanalisis"
+        ],
+        "evidence_ids": [
+          "CIR-103.lab.uroanalisis"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: funcion renal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-103.lab.funcion_renal"
+        ],
+        "evidence_ids": [
+          "CIR-103.lab.funcion_renal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar tomografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-103.imagen.tomografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-103.imagen.tomografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-104",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-104.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-104.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-104.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-104.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-104.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-104.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-104.anamnesis.habitos",
+          "CIR-104.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-104.anamnesis.impacto_funcional",
+          "CIR-104.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-104.vital.signos_vitales",
+          "CIR-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-104.examen.exploracion_fisica",
+          "CIR-104.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: electrolitos.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-104.lab.electrolitos"
+        ],
+        "evidence_ids": [
+          "CIR-104.lab.electrolitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar tomografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-104.imagen.tomografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-104.imagen.tomografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-105",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-105.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-105.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-105.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-105.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-105.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-105.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-105.anamnesis.habitos",
+          "CIR-105.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-105.anamnesis.impacto_funcional",
+          "CIR-105.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-105.vital.signos_vitales",
+          "CIR-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-105.examen.exploracion_fisica",
+          "CIR-105.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: electrolitos.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "CIR-105.lab.electrolitos"
+        ],
+        "evidence_ids": [
+          "CIR-105.lab.electrolitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar tomografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-105.imagen.tomografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-105.imagen.tomografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "CIR-106",
+    "specialty": "cirugia_general",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "CIR-106.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "CIR-106.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "CIR-106.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "CIR-106.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "CIR-106.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "CIR-106.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "CIR-106.anamnesis.habitos",
+          "CIR-106.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "CIR-106.anamnesis.impacto_funcional",
+          "CIR-106.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-106.vital.signos_vitales",
+          "CIR-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-106.examen.exploracion_fisica",
+          "CIR-106.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "CIR-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "CIR-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar tomografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "CIR-106.imagen.tomografia_abdominal"
+        ],
+        "evidence_ids": [
+          "CIR-106.imagen.tomografia_abdominal"
         ],
         "safety_alerts": []
       }
@@ -372,8 +1332,8 @@
           "EME-101.antecedente.antecedentes_familiares"
         ],
         "evidence_ids": [
-          "EME-101.antecedente.antecedentes",
-          "EME-101.antecedente.antecedentes_familiares"
+          "EME-101.antecedente.antecedentes_familiares",
+          "EME-101.antecedente.antecedentes"
         ],
         "safety_alerts": []
       },
@@ -566,8 +1526,8 @@
           "EME-102.antecedente.antecedentes_familiares"
         ],
         "evidence_ids": [
-          "EME-102.antecedente.antecedentes",
-          "EME-102.antecedente.antecedentes_familiares"
+          "EME-102.antecedente.antecedentes_familiares",
+          "EME-102.antecedente.antecedentes"
         ],
         "safety_alerts": []
       },
@@ -762,8 +1722,8 @@
           "EME-103.antecedente.antecedentes_familiares"
         ],
         "evidence_ids": [
-          "EME-103.antecedente.antecedentes",
-          "EME-103.antecedente.antecedentes_familiares"
+          "EME-103.antecedente.antecedentes_familiares",
+          "EME-103.antecedente.antecedentes"
         ],
         "safety_alerts": []
       },
@@ -878,11 +1838,923 @@
     ]
   },
   {
+    "case_id": "EME-104",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-104.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-104.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-104.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-104.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-104.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-104.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-104.anamnesis.habitos",
+          "EME-104.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-104.anamnesis.habitos",
+          "EME-104.anamnesis.impacto_funcional"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-104.vital.signos_vitales",
+          "EME-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-104.vital.signos_vitales",
+          "EME-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: flujo espiratorio.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "EME-104.lab.flujo_espiratorio"
+        ],
+        "evidence_ids": [
+          "EME-104.lab.flujo_espiratorio"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "EME-105",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-105.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-105.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-105.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-105.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-105.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-105.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-105.anamnesis.habitos",
+          "EME-105.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-105.anamnesis.impacto_funcional",
+          "EME-105.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-105.vital.signos_vitales",
+          "EME-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-105.vital.signos_vitales",
+          "EME-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: gasometria.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "EME-105.lab.gasometria"
+        ],
+        "evidence_ids": [
+          "EME-105.lab.gasometria"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar radiografia torax.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "EME-105.imagen.radiografia_torax"
+        ],
+        "evidence_ids": [
+          "EME-105.imagen.radiografia_torax"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "EME-106",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-106.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-106.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-106.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-106.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-106.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-106.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-106.anamnesis.habitos",
+          "EME-106.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-106.anamnesis.impacto_funcional",
+          "EME-106.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-106.vital.signos_vitales",
+          "EME-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-106.vital.signos_vitales",
+          "EME-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar radiografia torax.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "EME-106.imagen.radiografia_torax"
+        ],
+        "evidence_ids": [
+          "EME-106.imagen.radiografia_torax"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecocardiografia.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "EME-106.imagen.ecocardiografia"
+        ],
+        "evidence_ids": [
+          "EME-106.imagen.ecocardiografia"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "EME-107",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 9,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-107.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-107.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-107.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-107.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-107.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-107.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-107.anamnesis.habitos",
+          "EME-107.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-107.anamnesis.impacto_funcional",
+          "EME-107.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-107.vital.signos_vitales",
+          "EME-107.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-107.examen.exploracion_fisica",
+          "EME-107.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-107.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-107.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "EME-108",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-108.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-108.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-108.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-108.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-108.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-108.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-108.anamnesis.habitos",
+          "EME-108.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-108.anamnesis.impacto_funcional",
+          "EME-108.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-108.vital.signos_vitales",
+          "EME-108.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-108.examen.exploracion_fisica",
+          "EME-108.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-108.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-108.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: estudio lcr.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "EME-108.lab.estudio_lcr"
+        ],
+        "evidence_ids": [
+          "EME-108.lab.estudio_lcr"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "EME-109",
+    "specialty": "emergencias",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "EME-109.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "EME-109.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "EME-109.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "EME-109.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "EME-109.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "EME-109.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "EME-109.anamnesis.habitos",
+          "EME-109.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "EME-109.anamnesis.impacto_funcional",
+          "EME-109.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-109.vital.signos_vitales",
+          "EME-109.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-109.vital.signos_vitales",
+          "EME-109.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "EME-109.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "EME-109.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar tomografia.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "EME-109.imagen.tomografia"
+        ],
+        "evidence_ids": [
+          "EME-109.imagen.tomografia"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar angiografia cerebral.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "EME-109.imagen.angiografia_cerebral"
+        ],
+        "evidence_ids": [
+          "EME-109.imagen.angiografia_cerebral"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
     "case_id": "GOB-003",
     "specialty": "ginecologia_obstetricia",
     "source_dataset": "MedQA",
     "status": "curado",
-    "verified_turns": 5,
+    "verified_turns": 6,
     "all_roles_and_evidence_correct": true,
     "treatment_safety_alerts": [],
     "vitals_preserved": true,
@@ -908,8 +2780,8 @@
           "GOB-003.antecedente.antecedentes_menstruales"
         ],
         "evidence_ids": [
-          "GOB-003.antecedente.evolucion_parto",
-          "GOB-003.antecedente.antecedentes_menstruales"
+          "GOB-003.antecedente.antecedentes_menstruales",
+          "GOB-003.antecedente.evolucion_parto"
         ],
         "safety_alerts": []
       },
@@ -922,8 +2794,8 @@
           "GOB-003.examen.exploracion_fisica"
         ],
         "evidence_ids": [
-          "GOB-003.vital.signos_vitales",
-          "GOB-003.examen.exploracion_fisica"
+          "GOB-003.examen.exploracion_fisica",
+          "GOB-003.vital.signos_vitales"
         ],
         "safety_alerts": []
       },
@@ -960,6 +2832,18 @@
         ],
         "evidence_ids": [
           "GOB-003.sintoma.estado_de_animo"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-003.antecedente.antecedentes_menstruales"
+        ],
+        "evidence_ids": [
+          "GOB-003.antecedente.antecedentes_menstruales"
         ],
         "safety_alerts": []
       }
@@ -1062,6 +2946,1086 @@
     ]
   },
   {
+    "case_id": "GOB-101",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 13,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-101.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-101.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-101.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-101.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-101.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.anamnesis.habitos",
+          "GOB-101.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-101.anamnesis.impacto_funcional",
+          "GOB-101.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-101.antecedente.antecedentes",
+          "GOB-101.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-101.antecedente.antecedentes",
+          "GOB-101.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-101.vital.signos_vitales",
+          "GOB-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-101.examen.exploracion_fisica",
+          "GOB-101.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-101.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: beta hcg.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-101.lab.beta_hcg"
+        ],
+        "evidence_ids": [
+          "GOB-101.lab.beta_hcg"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-101.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "GOB-101.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia pelvica.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "GOB-101.imagen.ecografia_pelvica"
+        ],
+        "evidence_ids": [
+          "GOB-101.imagen.ecografia_pelvica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "GOB-102",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-102.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-102.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-102.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-102.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-102.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-102.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.anamnesis.habitos",
+          "GOB-102.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-102.anamnesis.impacto_funcional",
+          "GOB-102.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-102.antecedente.antecedentes",
+          "GOB-102.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-102.antecedente.antecedentes",
+          "GOB-102.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-102.vital.signos_vitales",
+          "GOB-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-102.vital.signos_vitales",
+          "GOB-102.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-102.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-102.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "GOB-102.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia pelvica.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "GOB-102.imagen.ecografia_pelvica"
+        ],
+        "evidence_ids": [
+          "GOB-102.imagen.ecografia_pelvica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "GOB-103",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-103.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-103.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-103.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-103.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-103.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-103.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.anamnesis.habitos",
+          "GOB-103.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-103.anamnesis.impacto_funcional",
+          "GOB-103.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-103.antecedente.antecedentes",
+          "GOB-103.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-103.antecedente.antecedentes",
+          "GOB-103.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-103.vital.signos_vitales",
+          "GOB-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-103.vital.signos_vitales",
+          "GOB-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-103.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "GOB-103.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia pelvica.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "GOB-103.imagen.ecografia_pelvica"
+        ],
+        "evidence_ids": [
+          "GOB-103.imagen.ecografia_pelvica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "GOB-104",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-104.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-104.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-104.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-104.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-104.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-104.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.anamnesis.habitos",
+          "GOB-104.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-104.anamnesis.impacto_funcional",
+          "GOB-104.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-104.antecedente.antecedentes",
+          "GOB-104.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-104.antecedente.antecedentes",
+          "GOB-104.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-104.vital.signos_vitales",
+          "GOB-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-104.examen.exploracion_fisica",
+          "GOB-104.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: ph vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-104.lab.ph_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-104.lab.ph_vaginal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: microscopia vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-104.lab.microscopia_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-104.lab.microscopia_vaginal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "GOB-105",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 13,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-105.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-105.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-105.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-105.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-105.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-105.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.anamnesis.habitos",
+          "GOB-105.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-105.anamnesis.impacto_funcional",
+          "GOB-105.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-105.antecedente.antecedentes",
+          "GOB-105.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-105.antecedente.antecedentes",
+          "GOB-105.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-105.vital.signos_vitales",
+          "GOB-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-105.examen.exploracion_fisica",
+          "GOB-105.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: ph vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-105.lab.ph_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-105.lab.ph_vaginal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: microscopia vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-105.lab.microscopia_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-105.lab.microscopia_vaginal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: prueba molecular vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-105.lab.prueba_molecular_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-105.lab.prueba_molecular_vaginal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "GOB-106",
+    "specialty": "ginecologia_obstetricia",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 13,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "GOB-106.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "GOB-106.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "GOB-106.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "GOB-106.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "GOB-106.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "GOB-106.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.anamnesis.habitos",
+          "GOB-106.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "GOB-106.anamnesis.impacto_funcional",
+          "GOB-106.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "GOB-106.antecedente.antecedentes",
+          "GOB-106.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "GOB-106.antecedente.antecedentes",
+          "GOB-106.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-106.vital.signos_vitales",
+          "GOB-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-106.examen.exploracion_fisica",
+          "GOB-106.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "GOB-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "GOB-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: ph vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-106.lab.ph_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-106.lab.ph_vaginal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: microscopia vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-106.lab.microscopia_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-106.lab.microscopia_vaginal"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: prueba molecular vaginal.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "GOB-106.lab.prueba_molecular_vaginal"
+        ],
+        "evidence_ids": [
+          "GOB-106.lab.prueba_molecular_vaginal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
     "case_id": "MED-007",
     "specialty": "medicina_interna",
     "source_dataset": "MedQA",
@@ -1069,7 +4033,8 @@
     "verified_turns": 7,
     "all_roles_and_evidence_correct": true,
     "treatment_safety_alerts": [
-      "case_contraindication"
+      "case_contraindication",
+      "known_allergy"
     ],
     "vitals_preserved": true,
     "evaluation": {
@@ -1232,6 +4197,978 @@
     ]
   },
   {
+    "case_id": "MED-101",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-101.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-101.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-101.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-101.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-101.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-101.anamnesis.habitos",
+          "MED-101.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-101.anamnesis.impacto_funcional",
+          "MED-101.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-101.vital.signos_vitales",
+          "MED-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-101.examen.exploracion_fisica",
+          "MED-101.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-101.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: funcion tiroidea.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-101.lab.funcion_tiroidea"
+        ],
+        "evidence_ids": [
+          "MED-101.lab.funcion_tiroidea"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-101.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "MED-101.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: glucosa.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-101.lab.glucosa"
+        ],
+        "evidence_ids": [
+          "MED-101.lab.glucosa"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "MED-102",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-102.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-102.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-102.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-102.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-102.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-102.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-102.anamnesis.habitos",
+          "MED-102.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-102.anamnesis.impacto_funcional",
+          "MED-102.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-102.vital.signos_vitales",
+          "MED-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-102.examen.exploracion_fisica",
+          "MED-102.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-102.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-102.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "MED-102.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: ferritina.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-102.lab.ferritina"
+        ],
+        "evidence_ids": [
+          "MED-102.lab.ferritina"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: funcion tiroidea.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-102.lab.funcion_tiroidea"
+        ],
+        "evidence_ids": [
+          "MED-102.lab.funcion_tiroidea"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "MED-103",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-103.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-103.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-103.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-103.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-103.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-103.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-103.anamnesis.habitos",
+          "MED-103.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-103.anamnesis.habitos",
+          "MED-103.anamnesis.impacto_funcional"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-103.vital.signos_vitales",
+          "MED-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-103.examen.exploracion_fisica",
+          "MED-103.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: glucosa.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-103.lab.glucosa"
+        ],
+        "evidence_ids": [
+          "MED-103.lab.glucosa"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemoglobina glicosilada.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-103.lab.hemoglobina_glicosilada"
+        ],
+        "evidence_ids": [
+          "MED-103.lab.hemoglobina_glicosilada"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-103.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "MED-103.lab.hemograma"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "MED-104",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-104.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-104.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-104.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-104.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-104.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-104.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-104.anamnesis.habitos",
+          "MED-104.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-104.anamnesis.impacto_funcional",
+          "MED-104.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-104.vital.signos_vitales",
+          "MED-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-104.examen.exploracion_fisica",
+          "MED-104.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar radiografia torax.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "MED-104.imagen.radiografia_torax"
+        ],
+        "evidence_ids": [
+          "MED-104.imagen.radiografia_torax"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-104.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "MED-104.lab.hemograma"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "MED-105",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 9,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-105.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-105.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-105.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-105.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-105.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-105.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-105.anamnesis.habitos",
+          "MED-105.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-105.anamnesis.impacto_funcional",
+          "MED-105.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-105.vital.signos_vitales",
+          "MED-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-105.examen.exploracion_fisica",
+          "MED-105.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "MED-106",
+    "specialty": "medicina_interna",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 11,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "MED-106.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "MED-106.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "MED-106.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "MED-106.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "MED-106.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "MED-106.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "MED-106.anamnesis.habitos",
+          "MED-106.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "MED-106.anamnesis.habitos",
+          "MED-106.anamnesis.impacto_funcional"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-106.vital.signos_vitales",
+          "MED-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-106.vital.signos_vitales",
+          "MED-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "MED-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "MED-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar radiografia torax.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "MED-106.imagen.radiografia_torax"
+        ],
+        "evidence_ids": [
+          "MED-106.imagen.radiografia_torax"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: prueba molecular esputo.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "MED-106.lab.prueba_molecular_esputo"
+        ],
+        "evidence_ids": [
+          "MED-106.lab.prueba_molecular_esputo"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
     "case_id": "PED-009",
     "specialty": "pediatria",
     "source_dataset": "MedQA",
@@ -1334,8 +5271,8 @@
           "PED-010.examen.manchas_piel"
         ],
         "evidence_ids": [
-          "PED-010.examen.desarrollo_mamario",
-          "PED-010.examen.manchas_piel"
+          "PED-010.examen.manchas_piel",
+          "PED-010.examen.desarrollo_mamario"
         ],
         "safety_alerts": []
       },
@@ -1372,8 +5309,898 @@
           "PED-010.imagen.edad_osea"
         ],
         "evidence_ids": [
-          "PED-010.imagen.imagen_osea",
-          "PED-010.imagen.edad_osea"
+          "PED-010.imagen.edad_osea",
+          "PED-010.imagen.imagen_osea"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-101",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-101.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-101.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-101.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-101.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-101.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-101.anamnesis.habitos",
+          "PED-101.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-101.anamnesis.impacto_funcional",
+          "PED-101.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-101.vital.signos_vitales",
+          "PED-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-101.vital.signos_vitales",
+          "PED-101.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-101.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-101.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: flujo espiratorio.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "PED-101.lab.flujo_espiratorio"
+        ],
+        "evidence_ids": [
+          "PED-101.lab.flujo_espiratorio"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-102",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 9,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-102.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-102.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-102.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-102.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-102.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-102.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-102.anamnesis.habitos",
+          "PED-102.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-102.anamnesis.impacto_funcional",
+          "PED-102.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-102.vital.signos_vitales",
+          "PED-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-102.examen.exploracion_fisica",
+          "PED-102.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-102.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-102.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-103",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-103.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-103.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-103.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-103.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-103.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-103.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-103.anamnesis.habitos",
+          "PED-103.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-103.anamnesis.impacto_funcional",
+          "PED-103.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-103.vital.signos_vitales",
+          "PED-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-103.vital.signos_vitales",
+          "PED-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-103.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-103.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar radiografia torax.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "PED-103.imagen.radiografia_torax"
+        ],
+        "evidence_ids": [
+          "PED-103.imagen.radiografia_torax"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-104",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 9,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-104.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-104.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-104.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-104.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-104.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-104.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-104.anamnesis.habitos",
+          "PED-104.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-104.anamnesis.impacto_funcional",
+          "PED-104.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-104.vital.signos_vitales",
+          "PED-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-104.vital.signos_vitales",
+          "PED-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-104.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-104.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-105",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 10,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 24,
+      "total_weight": 24,
+      "completed_questions": 6,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-105.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-105.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-105.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-105.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-105.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-105.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-105.anamnesis.habitos",
+          "PED-105.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-105.anamnesis.impacto_funcional",
+          "PED-105.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-105.vital.signos_vitales",
+          "PED-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-105.examen.exploracion_fisica",
+          "PED-105.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-105.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-105.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "PED-105.imagen.ecografia_abdominal"
+        ],
+        "evidence_ids": [
+          "PED-105.imagen.ecografia_abdominal"
+        ],
+        "safety_alerts": []
+      }
+    ]
+  },
+  {
+    "case_id": "PED-106",
+    "specialty": "pediatria",
+    "source_dataset": "sintetico",
+    "status": "curado",
+    "verified_turns": 12,
+    "all_roles_and_evidence_correct": true,
+    "treatment_safety_alerts": [],
+    "vitals_preserved": true,
+    "evaluation": {
+      "score": 100.0,
+      "earned_weight": 28,
+      "total_weight": 28,
+      "completed_questions": 7,
+      "total_questions": 7,
+      "errors": {
+        "negligencia": 0,
+        "anamnesis_incompleta": 0,
+        "razonamiento_clinico": 0
+      }
+    },
+    "turns": [
+      {
+        "message": "¿Puede contarme sobre inicio y evolucion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.anamnesis.inicio_evolucion"
+        ],
+        "evidence_ids": [
+          "PED-106.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre caracteristicas sintoma?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.anamnesis.caracteristicas"
+        ],
+        "evidence_ids": [
+          "PED-106.anamnesis.caracteristicas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre sintomas asociados?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.sintoma.sintomas"
+        ],
+        "evidence_ids": [
+          "PED-106.sintoma.sintomas"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes personales?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.antecedente.antecedentes"
+        ],
+        "evidence_ids": [
+          "PED-106.antecedente.antecedentes"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre medicacion?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.medicacion.medicacion"
+        ],
+        "evidence_ids": [
+          "PED-106.medicacion.medicacion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre alergias?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.antecedente.alergias"
+        ],
+        "evidence_ids": [
+          "PED-106.antecedente.alergias"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre habitos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.anamnesis.habitos",
+          "PED-106.anamnesis.impacto_funcional"
+        ],
+        "evidence_ids": [
+          "PED-106.anamnesis.impacto_funcional",
+          "PED-106.anamnesis.habitos"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "¿Puede contarme sobre antecedentes gineco obstetricos?",
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "expected_evidence_ids": [
+          "PED-106.antecedente.antecedentes",
+          "PED-106.antecedente.historia_ginecologica"
+        ],
+        "evidence_ids": [
+          "PED-106.antecedente.antecedentes",
+          "PED-106.antecedente.historia_ginecologica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar signos vitales.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-106.vital.signos_vitales",
+          "PED-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-106.examen.exploracion_fisica",
+          "PED-106.vital.signos_vitales"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Voy a realizar la exploración física para revisar exploracion fisica.",
+        "intent": "examine",
+        "agent": "medico_asistente",
+        "expected_evidence_ids": [
+          "PED-106.examen.exploracion_fisica"
+        ],
+        "evidence_ids": [
+          "PED-106.examen.exploracion_fisica"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito un examen de laboratorio: hemograma.",
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "expected_evidence_ids": [
+          "PED-106.lab.hemograma"
+        ],
+        "evidence_ids": [
+          "PED-106.lab.hemograma"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "message": "Solicito una imagen para revisar ecografia abdominal.",
+        "intent": "request_radiology",
+        "agent": "radiologia",
+        "expected_evidence_ids": [
+          "PED-106.imagen.ecografia_abdominal"
+        ],
+        "evidence_ids": [
+          "PED-106.imagen.ecografia_abdominal"
         ],
         "safety_alerts": []
       }

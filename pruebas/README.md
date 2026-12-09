@@ -86,3 +86,7 @@ usa el puerto 3100 y las pruebas del navegador usan Playwright: si no está disp
 
 Las fases 1 a 5 cubren el flujo de datos; las siguientes, el diálogo clínico (7, 9, 12 y 13), la
 persistencia de sesiones en Supabase (11) el motor clínico con la evaluación del estudiante (14 y 15) y el historial de simulaciones (16).
+
+## Validación final (cierre del proyecto)
+
+Consulta el [índice y guía de pruebas de la validación final](PRUEBAS_VALIDACION_FINAL.md) para ver los ocho tipos, sus arneses, informes y evidencias.

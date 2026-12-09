@@ -1,0 +1,267 @@
+{
+  "tipo": "e2e",
+  "herramienta": "Playwright 1.63.0 (Chromium)",
+  "entorno": "https://consulta-medica-three.vercel.app",
+  "fecha": "2026-11-27",
+  "fuente": "pruebas\\47_e2e\\resultados\\20261127\\resultados.json",
+  "pruebas": 28,
+  "pasan": 28,
+  "fallan": 0,
+  "bloqueadas": 0,
+  "omitidas": 0,
+  "duracion_s": 149.08,
+  "filas": [
+    {
+      "id": "R1.1",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Elegir especialidad en la portada (Cirugía general)",
+      "resultado": "PASA",
+      "duracion_s": 3.93,
+      "detalle": "?especialidad=cirugia_general"
+    },
+    {
+      "id": "R1.2",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Iniciar la simulación: el doctor presenta el caso",
+      "resultado": "PASA",
+      "duracion_s": 5.1,
+      "detalle": "CIR-105 cirugia_general; paciente Óscar Velásquez"
+    },
+    {
+      "id": "R1.3",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Preguntar al paciente por voz",
+      "resultado": "PASA",
+      "duracion_s": 8.21,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "id": "R1.4",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Pedir un examen de laboratorio",
+      "resultado": "PASA",
+      "duracion_s": 28.34,
+      "detalle": "HTTP 200, agente laboratorio, 2 mensajes nuevos"
+    },
+    {
+      "id": "R1.5",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Registrar el diagnóstico final con confirmación",
+      "resultado": "PASA",
+      "duracion_s": 1.56,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"invitado\"}"
+    },
+    {
+      "id": "R1.6",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Ver la hoja de evaluación con el puntaje del proceso",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»"
+    },
+    {
+      "id": "R1.7",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "«Probar otro caso»: otro paciente de la misma especialidad",
+      "resultado": "PASA",
+      "duracion_s": 3.53,
+      "detalle": "Óscar Velásquez → Diego Campos"
+    },
+    {
+      "id": "R1.8",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "«Cerrar simulador» vuelve a la portada",
+      "resultado": "PASA",
+      "duracion_s": 3.06,
+      "detalle": "/index.html"
+    },
+    {
+      "id": "R1.9",
+      "tipo": "e2e",
+      "modulo": "R1. Invitado en escritorio: de la portada al cierre del simulador",
+      "nombre": "Sin errores de JavaScript en todo el recorrido",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": ""
+    },
+    {
+      "id": "R2.1",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "Elegir especialidad en la portada (Pediatría)",
+      "resultado": "PASA",
+      "duracion_s": 2.98,
+      "detalle": "?especialidad=pediatria"
+    },
+    {
+      "id": "R2.2",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "Iniciar la simulación en el celular",
+      "resultado": "PASA",
+      "duracion_s": 4.19,
+      "detalle": "PED-105 pediatria; paciente Gabriel Rivas"
+    },
+    {
+      "id": "R2.3",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "Preguntar al paciente",
+      "resultado": "PASA",
+      "duracion_s": 6.55,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "id": "R2.4",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "Registrar el diagnóstico final",
+      "resultado": "PASA",
+      "duracion_s": 1.96,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"invitado\"}"
+    },
+    {
+      "id": "R2.5",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "Ver la hoja de evaluación",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»"
+    },
+    {
+      "id": "R2.6",
+      "tipo": "e2e",
+      "modulo": "R2. Invitado en celular (390 × 844)",
+      "nombre": "La página no se desborda a lo ancho",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": "ancho del documento 390 px"
+    },
+    {
+      "id": "R3.1",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Iniciar sesión desde la portada",
+      "resultado": "PASA",
+      "duracion_s": 3.1,
+      "detalle": "sesión iniciada: Alumno E2E"
+    },
+    {
+      "id": "R3.2",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Abrir una consulta de Medicina interna con la sesión iniciada",
+      "resultado": "PASA",
+      "duracion_s": 6.71,
+      "detalle": "MED-107 medicina_interna; paciente Lucía Robles"
+    },
+    {
+      "id": "R3.3",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Preguntar al paciente",
+      "resultado": "PASA",
+      "duracion_s": 7.67,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "id": "R3.4",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Registrar el diagnóstico final",
+      "resultado": "PASA",
+      "duracion_s": 1.79,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"registro_pendiente\"}"
+    },
+    {
+      "id": "R3.5",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Ver la hoja de evaluación",
+      "resultado": "PASA",
+      "duracion_s": 0.0,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico del alumno E2E»"
+    },
+    {
+      "id": "R3.6",
+      "tipo": "e2e",
+      "modulo": "R3. Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+      "nombre": "Cerrar sesión desde el menú del perfil",
+      "resultado": "PASA",
+      "duracion_s": 9.17,
+      "detalle": "la portada vuelve al modo invitado"
+    },
+    {
+      "id": "R4.1",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El doctor inicia sesión",
+      "resultado": "PASA",
+      "duracion_s": 2.61,
+      "detalle": "sesión iniciada: Doctor E2E"
+    },
+    {
+      "id": "R4.2",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El doctor crea un grupo en el Panel Doctor",
+      "resultado": "PASA",
+      "duracion_s": 7.52,
+      "detalle": "Grupo E2E 74ac2e"
+    },
+    {
+      "id": "R4.3",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El doctor añade al alumno registrado",
+      "resultado": "PASA",
+      "duracion_s": 1.38,
+      "detalle": ""
+    },
+    {
+      "id": "R4.4",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El doctor asigna el caso MED-008 al grupo",
+      "resultado": "PASA",
+      "duracion_s": 1.54,
+      "detalle": "HTTP 201"
+    },
+    {
+      "id": "R4.5",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El alumno inicia sesión y ve la actividad en «Mis grupos»",
+      "resultado": "PASA",
+      "duracion_s": 4.71,
+      "detalle": "Grupo E2E 74ac2e"
+    },
+    {
+      "id": "R4.6",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El alumno resuelve el caso asignado",
+      "resultado": "PASA",
+      "duracion_s": 31.73,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"registro_pendiente\"}"
+    },
+    {
+      "id": "R4.7",
+      "tipo": "e2e",
+      "modulo": "R4. Doctor y alumno: grupo, actividad asignada, entrega y resultados",
+      "nombre": "El doctor ve la entrega en los resultados del grupo",
+      "resultado": "PASA",
+      "duracion_s": 1.74,
+      "detalle": "Actividad abierta · Una entrega por alumno Cerrar actividad Entregas 1/1 alumnos activos Acierto diagnóstico — 0/0 entre"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "pruebas": 907,
+  "aprobadas": 901,
+  "fallidas": 0,
+  "omitidas": 6,
+  "pruebas_por_nivel": {
+    "Integración": 216,
+    "RAG": 55,
+    "Seguridad": 95,
+    "Regresión de Sprint 2": 124,
+    "Unitaria (casos y fuentes)": 188,
+    "Unitaria": 229
+  },
+  "sentencias": 6007,
+  "cubiertas": 4951,
+  "cobertura_total_pct": 82.4,
+  "modulos": [
+    {
+      "modulo": "Orquestación multiagente (LangGraph)",
+      "archivos": 29,
+      "sentencias": 1270,
+      "cubiertas": 1170,
+      "cobertura_pct": 92.1
+    },
+    {
+      "modulo": "Revelación de evidencia (DisclosurePolicy)",
+      "archivos": 5,
+      "sentencias": 151,
+      "cubiertas": 145,
+      "cobertura_pct": 96.0
+    },
+    {
+      "modulo": "Evaluación y puntaje del caso",
+      "archivos": 3,
+      "sentencias": 102,
+      "cubiertas": 101,
+      "cobertura_pct": 99.0
+    },
+    {
+      "modulo": "Seguridad clínica (contraindicaciones)",
+      "archivos": 4,
+      "sentencias": 115,
+      "cubiertas": 114,
+      "cobertura_pct": 99.1
+    },
+    {
+      "modulo": "Máquina de estados de la consulta",
+      "archivos": 2,
+      "sentencias": 30,
+      "cubiertas": 29,
+      "cobertura_pct": 96.7
+    },
+    {
+      "modulo": "Validación de diagnóstico",
+      "archivos": 2,
+      "sentencias": 36,
+      "cubiertas": 33,
+      "cobertura_pct": 91.7
+    },
+    {
+      "modulo": "Guardrails (fugas e inyección)",
+      "archivos": 2,
+      "sentencias": 17,
+      "cubiertas": 17,
+      "cobertura_pct": 100.0
+    },
+    {
+      "modulo": "Recuperación de evidencia (RAG)",
+      "archivos": 10,
+      "sentencias": 486,
+      "cubiertas": 416,
+      "cobertura_pct": 85.6
+    },
+    {
+      "modulo": "Casos clínicos (catálogo y reglas)",
+      "archivos": 13,
+      "sentencias": 804,
+      "cubiertas": 751,
+      "cobertura_pct": 93.4
+    },
+    {
+      "modulo": "API, autenticación y grupos",
+      "archivos": 10,
+      "sentencias": 804,
+      "cubiertas": 726,
+      "cobertura_pct": 90.3
+    },
+    {
+      "modulo": "Persistencia (Supabase)",
+      "archivos": 6,
+      "sentencias": 258,
+      "cubiertas": 209,
+      "cobertura_pct": 81.0
+    },
+    {
+      "modulo": "Voz (edge-tts)",
+      "archivos": 2,
+      "sentencias": 34,
+      "cubiertas": 18,
+      "cobertura_pct": 52.9
+    },
+    {
+      "modulo": "Trazas (LangSmith)",
+      "archivos": 4,
+      "sentencias": 47,
+      "cubiertas": 35,
+      "cobertura_pct": 74.5
+    },
+    {
+      "modulo": "Preparación de casos (Quality Gates)",
+      "archivos": 18,
+      "sentencias": 1190,
+      "cubiertas": 781,
+      "cobertura_pct": 65.6
+    },
+    {
+      "modulo": "Evaluación del RAG (TA-023, RAGAS)",
+      "archivos": 11,
+      "sentencias": 663,
+      "cubiertas": 406,
+      "cobertura_pct": 61.2
+    }
+  ]
+}

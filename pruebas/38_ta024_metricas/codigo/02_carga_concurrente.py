@@ -26,14 +26,16 @@ from collections import defaultdict
 
 import httpx
 
-from comun import DATASET, RESULTADOS, ahora, entorno, escribir_csv, escribir_json, resumen, wilson
+from comun import DATASET, RESULTADOS, ahora, detalle_error, entorno, escribir_csv, escribir_json, resumen, wilson
 
 
 async def alumno(cliente, nivel, idx, caso, preguntas, turnos, registros):
     r = await cliente.post("/api/ai/sessions", json={"case_id": caso})
     if r.status_code != 200:
+        detalle, causa = detalle_error(r)
         registros.append({"concurrencia": nivel, "alumno": idx, "case_id": caso, "turno": 0,
-                          "status": r.status_code, "latencia_ms": None, "t_inicio": None, "t_fin": None})
+                          "status": r.status_code, "latencia_ms": None, "t_inicio": None, "t_fin": None,
+                          "causa_error": causa, "detalle_error": detalle})
         return
     datos = r.json()
     sid = datos["session"]["session_id"] if "session" in datos else datos["session_id"]
@@ -43,13 +45,14 @@ async def alumno(cliente, nivel, idx, caso, preguntas, turnos, registros):
         try:
             r = await cliente.post(f"/api/ai/sessions/{sid}/message", json={"message": p["query"]}, headers=cab)
             status = r.status_code
-        except httpx.TimeoutException:
-            status = 0
-        except httpx.HTTPError:
-            status = -1
+            detalle, causa = detalle_error(r)
+        except httpx.HTTPError as exc:
+            status = 0 if isinstance(exc, httpx.TimeoutException) else -1
+            detalle, causa = detalle_error(excepcion=exc)
         t1 = time.perf_counter()
         registros.append({"concurrencia": nivel, "alumno": idx, "case_id": caso, "turno": n, "status": status,
-                          "latencia_ms": round((t1 - t0) * 1000, 1), "t_inicio": t0, "t_fin": t1})
+                          "latencia_ms": round((t1 - t0) * 1000, 1), "t_inicio": t0, "t_fin": t1,
+                          "causa_error": causa, "detalle_error": detalle})
 
 
 async def ronda(base_url, nivel, turnos, por_caso, timeout):
@@ -103,7 +106,10 @@ def main():
                 "throughput_turnos_min": round(60 * len(ok) / duracion, 2) if duracion else None,
                 **{f"lat_{k}_ms": round(v, 1) for k, v in lat.items() if k != "n"},
                 "status": json.dumps({str(s): sum(r["status"] == s for r in turnos)
-                                      for s in sorted({r["status"] for r in turnos})})}
+                                      for s in sorted({r["status"] for r in turnos})}),
+                "errores_por_causa": json.dumps({c: sum(r["causa_error"] == c for r in turnos)
+                                                 for c in sorted({r["causa_error"] for r in turnos} - {""})},
+                                                ensure_ascii=False)}
         resumenes.append(fila)
         t0 = min((r["t_inicio"] for r in turnos if r["t_inicio"]), default=0)
         for r in registros:
@@ -112,7 +118,7 @@ def main():
                           "t_fin": round(r["t_fin"] - t0, 3) if r["t_fin"] else None})
         print(f"c={nivel:>2}: {len(ok)}/{enviados} OK en {duracion:6.1f} s · "
               f"{fila['throughput_turnos_min']} turnos/min · p50 {lat.get('p50', 0):.0f} ms · "
-              f"p95 {lat.get('p95', 0):.0f} ms · errores {errores}")
+              f"p95 {lat.get('p95', 0):.0f} ms · errores {errores} {fila['errores_por_causa']}")
 
     sufijo = "" if args.etiqueta == "local" else f"_{args.etiqueta}"
     escribir_csv(RESULTADOS / f"carga_peticiones{sufijo}.csv", todas)

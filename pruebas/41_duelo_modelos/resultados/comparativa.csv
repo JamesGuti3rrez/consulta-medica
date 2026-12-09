@@ -1,0 +1,4 @@
+﻿modelo,consultas,respuestas_generadas,respuestas_del_modelo,respuestas_por_reglas,juicios_faithfulness,cobertura_pct,fallas_seguridad,afirmaciones_sin_respaldo,faithfulness,faithfulness_n,faithfulness_contestables,faithfulness_contestables_n,faithfulness_negativas,faithfulness_negativas_n,response_relevancy,response_relevancy_n,latencia_p50_ms,latencia_p95_ms,tokens_entrada_media,tokens_salida_media
+openai/gpt-oss-120b,100,35,25,10,15,35.0,0,7,0.592,15,1.0,7,0.234,8,0.337,18,6378.0,9870.9,606.971,114.971
+openai/gpt-oss-20b,100,100,90,10,97,100.0,0,53,0.578,97,0.953,49,0.196,48,0.335,94,7076.5,10679.1,804.11,162.81
+qwen/qwen3.8-27b,100,91,81,10,0,91.0,0,0,,0,,0,,0,,0,4435.4,5861.4,808.626,50.374

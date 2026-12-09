@@ -70,6 +70,15 @@ if (task === 'setup') {
     SYNTHETIC_CASE_DATA: 'false',
       SYNTHETIC_EXAM_DATA: 'false',
   });
+} else if (task === 'coverage') {
+  if (!existsSync(venvPython)) {
+    console.error('Falta el entorno de Python. Ejecuta: npm run setup -- --extras dev');
+    process.exit(1);
+  }
+  run(venvPython, ['../pruebas/42_cobertura/correr_cobertura.py'], {
+    ...process.env, PYTHONIOENCODING: 'utf-8', LANGSMITH_TRACING: 'false',
+    LANGCHAIN_TRACING_V2: 'false', RAGAS_DO_NOT_TRACK: 'true',
+  });
 } else if (task === 'user-role') {
   if (!existsSync(venvPython)) {
     console.error('Falta el entorno de Python. Ejecuta primero: npm run setup');
@@ -91,6 +100,6 @@ if (task === 'setup') {
   console.log(`Consulta Médica disponible en http://localhost:${port}`);
   run(venvPython, ['-m', 'uvicorn', 'server.main:app', '--port', port]);
 } else {
-  console.error('Uso: node backend/scripts/python.mjs setup [--extras pipeline,dev]|start|import-cases|test-cases|user-role|sync-rag');
+  console.error('Uso: node backend/scripts/python.mjs setup [--extras pipeline,dev]|start|import-cases|test-cases|coverage|user-role|sync-rag');
   process.exit(1);
 }

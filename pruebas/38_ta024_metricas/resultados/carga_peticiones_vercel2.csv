@@ -1,0 +1,76 @@
+﻿concurrencia,alumno,case_id,turno,status,latencia_ms,t_inicio,t_fin,causa_error,detalle_error,etiqueta
+1,0,CIR-006,1,200,1419.9,0.0,1.42,,,vercel2
+1,0,CIR-006,2,503,638.9,1.42,2.059,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+1,0,CIR-006,3,200,705.5,2.059,2.764,,,vercel2
+1,0,CIR-006,4,200,2100.5,2.764,4.865,,,vercel2
+1,0,CIR-006,5,200,582.6,4.865,5.448,,,vercel2
+2,1,CIR-101,1,200,1451.5,0.0,1.451,,,vercel2
+2,1,CIR-101,2,200,1316.0,1.451,2.768,,,vercel2
+2,1,CIR-101,3,200,819.0,2.768,3.587,,,vercel2
+2,0,CIR-006,1,200,1659.0,2.831,4.49,,,vercel2
+2,1,CIR-101,4,200,1443.1,3.587,5.03,,,vercel2
+2,1,CIR-101,5,200,632.7,5.03,5.662,,,vercel2
+2,0,CIR-006,2,200,1460.4,4.49,5.951,,,vercel2
+2,0,CIR-006,3,200,671.7,5.951,6.623,,,vercel2
+2,0,CIR-006,4,200,1504.3,6.623,8.127,,,vercel2
+2,0,CIR-006,5,200,609.2,8.127,8.736,,,vercel2
+4,0,CIR-006,1,200,1590.8,0.005,1.596,,,vercel2
+4,2,EME-001,1,200,1717.7,0.017,1.735,,,vercel2
+4,3,EME-002,1,200,2297.6,0.0,2.298,,,vercel2
+4,2,EME-001,2,200,1225.8,1.735,2.961,,,vercel2
+4,0,CIR-006,2,200,1569.2,1.596,3.165,,,vercel2
+4,2,EME-001,3,200,815.9,2.961,3.777,,,vercel2
+4,3,EME-002,2,200,1563.7,2.298,3.861,,,vercel2
+4,0,CIR-006,3,200,750.4,3.165,3.916,,,vercel2
+4,1,CIR-101,1,200,1551.1,2.867,4.418,,,vercel2
+4,3,EME-002,3,200,743.9,3.861,4.605,,,vercel2
+4,3,EME-002,4,503,790.0,4.605,5.395,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+4,1,CIR-101,2,200,1120.1,4.418,5.539,,,vercel2
+4,0,CIR-006,4,200,1681.9,3.916,5.598,,,vercel2
+4,2,EME-001,4,200,1837.0,3.777,5.614,,,vercel2
+4,3,EME-002,5,200,684.7,5.395,6.08,,,vercel2
+4,2,EME-001,5,200,674.9,5.614,6.289,,,vercel2
+4,1,CIR-101,3,200,768.3,5.539,6.307,,,vercel2
+4,0,CIR-006,5,200,738.9,5.598,6.337,,,vercel2
+4,1,CIR-101,4,200,1339.7,6.307,7.647,,,vercel2
+4,1,CIR-101,5,200,649.0,7.647,8.296,,,vercel2
+8,2,EME-001,1,503,1006.7,0.019,1.025,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,4,GOB-003,1,503,1032.9,0.009,1.042,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,0,CIR-006,1,503,1041.3,0.043,1.084,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,6,MED-007,1,503,1365.8,0.0,1.366,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,0,CIR-006,2,503,890.8,1.084,1.975,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,2,EME-001,2,503,996.3,1.025,2.021,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,7,MED-101,1,503,946.7,1.594,2.54,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,4,GOB-003,2,200,1516.4,1.042,2.559,,,vercel2
+8,3,EME-002,1,503,923.7,1.873,2.797,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,2,EME-001,3,200,877.7,2.021,2.899,,,vercel2
+8,0,CIR-006,3,200,962.3,1.975,2.937,,,vercel2
+8,6,MED-007,2,200,1653.6,1.366,3.019,,,vercel2
+8,5,GOB-004,1,503,978.4,2.105,3.084,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,1,CIR-101,1,503,1004.6,2.089,3.094,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,7,MED-101,2,503,935.4,2.54,3.476,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,3,EME-002,2,503,923.8,2.797,3.721,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,4,GOB-003,3,200,1639.6,2.559,4.198,,,vercel2
+8,2,EME-001,4,503,1504.1,2.899,4.403,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,0,CIR-006,4,503,1481.5,2.937,4.419,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,6,MED-007,3,200,1501.5,3.019,4.521,,,vercel2
+8,7,MED-101,3,200,1107.8,3.476,4.583,,,vercel2
+8,1,CIR-101,2,503,1621.6,3.094,4.716,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,3,EME-002,3,200,1078.3,3.721,4.799,,,vercel2
+8,5,GOB-004,2,503,1852.0,3.084,4.936,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,4,GOB-003,4,503,954.2,4.198,5.153,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,0,CIR-006,5,200,803.1,4.419,5.222,,,vercel2
+8,2,EME-001,5,200,927.0,4.403,5.33,,,vercel2
+8,6,MED-007,4,503,1102.3,4.521,5.623,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,7,MED-101,4,503,1048.3,4.583,5.632,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,1,CIR-101,3,200,1083.7,4.716,5.799,,,vercel2
+8,4,GOB-003,5,200,757.4,5.153,5.91,,,vercel2
+8,3,EME-002,4,503,1118.7,4.799,5.918,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,5,GOB-004,3,200,988.0,4.936,5.924,,,vercel2
+8,6,MED-007,5,200,588.4,5.623,6.212,,,vercel2
+8,7,MED-101,5,200,717.4,5.632,6.349,,,vercel2
+8,3,EME-002,5,200,635.2,5.918,6.553,,,vercel2
+8,1,CIR-101,4,503,846.3,5.799,6.646,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,5,GOB-004,4,503,745.8,5.924,6.67,llm_no_disponible,El simulador no puede responder en este momento. Inténtalo de nuevo en unos minutos.,vercel2
+8,5,GOB-004,5,200,586.7,6.67,7.256,,,vercel2
+8,1,CIR-101,5,200,704.3,6.646,7.35,,,vercel2

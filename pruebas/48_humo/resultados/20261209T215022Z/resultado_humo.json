@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-09T21:50:28.239Z",
+  "base_url": "http://127.0.0.1:52994",
+  "perfil": {
+    "case_store": "local",
+    "session_store": "memoria",
+    "rag_backend": "local",
+    "llamadas_externas": false
+  },
+  "pruebas": [
+    {
+      "id": "HM-00",
+      "resultado": "PASA",
+      "detalle": "Backend local disponible en http://127.0.0.1:52994",
+      "duracion_ms": 3034.63,
+      "http": 200,
+      "ruta": "/api/status"
+    },
+    {
+      "id": "HM-01",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 15.39,
+      "http": 200,
+      "ruta": "/"
+    },
+    {
+      "id": "HM-02",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 412.92,
+      "http": 200,
+      "ruta": "/api/status"
+    },
+    {
+      "id": "HM-03",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 17.82,
+      "http": 200,
+      "ruta": "/api/ai/status"
+    },
+    {
+      "id": "HM-04",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 5.96,
+      "http": 200,
+      "ruta": "/api/voz/estado"
+    },
+    {
+      "id": "HM-05",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 33.19,
+      "http": 200,
+      "ruta": "/api/openapi.json"
+    },
+    {
+      "id": "HM-06",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 380.4,
+      "http": 200,
+      "ruta": "/api/caso?caso=CIR-005"
+    },
+    {
+      "id": "HM-07",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 14.88,
+      "http": 200,
+      "ruta": "/api/ai/sessions"
+    },
+    {
+      "id": "HM-08",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 4.2,
+      "http": 200,
+      "ruta": "/api/ai/sessions/a9f2848c-f1af-4316-b797-99c4a71b7f38"
+    },
+    {
+      "id": "HM-09",
+      "resultado": "PASA",
+      "detalle": "HTTP 200",
+      "duracion_ms": 81.57,
+      "http": 200,
+      "ruta": "/api/ai/sessions/a9f2848c-f1af-4316-b797-99c4a71b7f38/message"
+    },
+    {
+      "id": "HM-10",
+      "resultado": "PASA",
+      "detalle": "Portada visible; título: Consulta Médica Virtual | Simulador Clínico; errores JS: 0",
+      "duracion_ms": 1888.64,
+      "titulo": "Consulta Médica Virtual | Simulador Clínico"
+    }
+  ],
+  "aprobadas": 11,
+  "fallidas": 0,
+  "errores_javascript": [],
+  "codigo_salida": 0
+}

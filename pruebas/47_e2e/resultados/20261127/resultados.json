@@ -1,0 +1,268 @@
+{
+  "base_url": "https://consulta-medica-three.vercel.app",
+  "navegador": "Chromium (Playwright 1.63.0)",
+  "inicio": "2026-11-27T14:13:17.694Z",
+  "fin": "2026-11-27T14:22:52.052Z",
+  "recorridos": {
+    "1": "Invitado en escritorio: de la portada al cierre del simulador",
+    "2": "Invitado en celular (390 × 844)",
+    "3": "Alumno con cuenta: iniciar sesión, consultar, cerrar y salir",
+    "4": "Doctor y alumno: grupo, actividad asignada, entrega y resultados"
+  },
+  "limpieza": {
+    "cuentas": 7,
+    "sesiones": 5,
+    "errores": []
+  },
+  "filas": [
+    {
+      "recorrido": 1,
+      "paso": 1,
+      "descripcion": "Elegir especialidad en la portada (Cirugía general)",
+      "resultado": "PASA",
+      "duracion_ms": 3927,
+      "detalle": "?especialidad=cirugia_general"
+    },
+    {
+      "recorrido": 1,
+      "paso": 2,
+      "descripcion": "Iniciar la simulación: el doctor presenta el caso",
+      "resultado": "PASA",
+      "duracion_ms": 5101,
+      "detalle": "CIR-105 cirugia_general; paciente Óscar Velásquez"
+    },
+    {
+      "recorrido": 1,
+      "paso": 3,
+      "descripcion": "Preguntar al paciente por voz",
+      "resultado": "PASA",
+      "duracion_ms": 8209,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "recorrido": 1,
+      "paso": 4,
+      "descripcion": "Pedir un examen de laboratorio",
+      "resultado": "PASA",
+      "duracion_ms": 28336,
+      "detalle": "HTTP 200, agente laboratorio, 2 mensajes nuevos"
+    },
+    {
+      "recorrido": 1,
+      "paso": 5,
+      "descripcion": "Registrar el diagnóstico final con confirmación",
+      "resultado": "PASA",
+      "duracion_ms": 1559,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"invitado\"}"
+    },
+    {
+      "recorrido": 1,
+      "paso": 6,
+      "descripcion": "Ver la hoja de evaluación con el puntaje del proceso",
+      "resultado": "PASA",
+      "duracion_ms": 3,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»"
+    },
+    {
+      "recorrido": 1,
+      "paso": 7,
+      "descripcion": "«Probar otro caso»: otro paciente de la misma especialidad",
+      "resultado": "PASA",
+      "duracion_ms": 3527,
+      "detalle": "Óscar Velásquez → Diego Campos"
+    },
+    {
+      "recorrido": 1,
+      "paso": 8,
+      "descripcion": "«Cerrar simulador» vuelve a la portada",
+      "resultado": "PASA",
+      "duracion_ms": 3058,
+      "detalle": "/index.html"
+    },
+    {
+      "recorrido": 1,
+      "paso": 9,
+      "descripcion": "Sin errores de JavaScript en todo el recorrido",
+      "resultado": "PASA",
+      "duracion_ms": 0,
+      "detalle": ""
+    },
+    {
+      "recorrido": 2,
+      "paso": 1,
+      "descripcion": "Elegir especialidad en la portada (Pediatría)",
+      "resultado": "PASA",
+      "duracion_ms": 2981,
+      "detalle": "?especialidad=pediatria"
+    },
+    {
+      "recorrido": 2,
+      "paso": 2,
+      "descripcion": "Iniciar la simulación en el celular",
+      "resultado": "PASA",
+      "duracion_ms": 4188,
+      "detalle": "PED-105 pediatria; paciente Gabriel Rivas"
+    },
+    {
+      "recorrido": 2,
+      "paso": 3,
+      "descripcion": "Preguntar al paciente",
+      "resultado": "PASA",
+      "duracion_ms": 6555,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "recorrido": 2,
+      "paso": 4,
+      "descripcion": "Registrar el diagnóstico final",
+      "resultado": "PASA",
+      "duracion_ms": 1962,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"invitado\"}"
+    },
+    {
+      "recorrido": 2,
+      "paso": 5,
+      "descripcion": "Ver la hoja de evaluación",
+      "resultado": "PASA",
+      "duracion_ms": 2,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»"
+    },
+    {
+      "recorrido": 2,
+      "paso": 6,
+      "descripcion": "La página no se desborda a lo ancho",
+      "resultado": "PASA",
+      "duracion_ms": 2,
+      "detalle": "ancho del documento 390 px"
+    },
+    {
+      "recorrido": 3,
+      "paso": 1,
+      "descripcion": "Iniciar sesión desde la portada",
+      "resultado": "PASA",
+      "duracion_ms": 3097,
+      "detalle": "sesión iniciada: Alumno E2E"
+    },
+    {
+      "recorrido": 3,
+      "paso": 2,
+      "descripcion": "Abrir una consulta de Medicina interna con la sesión iniciada",
+      "resultado": "PASA",
+      "duracion_ms": 6711,
+      "detalle": "MED-107 medicina_interna; paciente Lucía Robles"
+    },
+    {
+      "recorrido": 3,
+      "paso": 3,
+      "descripcion": "Preguntar al paciente",
+      "resultado": "PASA",
+      "duracion_ms": 7669,
+      "detalle": "HTTP 200, agente paciente, 2 mensajes nuevos"
+    },
+    {
+      "recorrido": 3,
+      "paso": 4,
+      "descripcion": "Registrar el diagnóstico final",
+      "resultado": "PASA",
+      "duracion_ms": 1790,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"registro_pendiente\"}"
+    },
+    {
+      "recorrido": 3,
+      "paso": 5,
+      "descripcion": "Ver la hoja de evaluación",
+      "resultado": "PASA",
+      "duracion_ms": 3,
+      "detalle": "puntaje del proceso 16.67; diagnóstico «Diagnóstico del alumno E2E»"
+    },
+    {
+      "recorrido": 3,
+      "paso": 6,
+      "descripcion": "Cerrar sesión desde el menú del perfil",
+      "resultado": "PASA",
+      "duracion_ms": 9172,
+      "detalle": "la portada vuelve al modo invitado"
+    },
+    {
+      "recorrido": 4,
+      "paso": 1,
+      "descripcion": "El doctor inicia sesión",
+      "resultado": "PASA",
+      "duracion_ms": 2611,
+      "detalle": "sesión iniciada: Doctor E2E"
+    },
+    {
+      "recorrido": 4,
+      "paso": 2,
+      "descripcion": "El doctor crea un grupo en el Panel Doctor",
+      "resultado": "PASA",
+      "duracion_ms": 7517,
+      "detalle": "Grupo E2E 74ac2e"
+    },
+    {
+      "recorrido": 4,
+      "paso": 3,
+      "descripcion": "El doctor añade al alumno registrado",
+      "resultado": "PASA",
+      "duracion_ms": 1375,
+      "detalle": ""
+    },
+    {
+      "recorrido": 4,
+      "paso": 4,
+      "descripcion": "El doctor asigna el caso MED-008 al grupo",
+      "resultado": "PASA",
+      "duracion_ms": 1540,
+      "detalle": "HTTP 201"
+    },
+    {
+      "recorrido": 4,
+      "paso": 5,
+      "descripcion": "El alumno inicia sesión y ve la actividad en «Mis grupos»",
+      "resultado": "PASA",
+      "duracion_ms": 4708,
+      "detalle": "Grupo E2E 74ac2e"
+    },
+    {
+      "recorrido": 4,
+      "paso": 6,
+      "descripcion": "El alumno resuelve el caso asignado",
+      "resultado": "PASA",
+      "duracion_ms": 31730,
+      "detalle": "HTTP 200, registro {\"guardado\":false,\"motivo\":\"registro_pendiente\"}"
+    },
+    {
+      "recorrido": 4,
+      "paso": 7,
+      "descripcion": "El doctor ve la entrega en los resultados del grupo",
+      "resultado": "PASA",
+      "duracion_ms": 1736,
+      "detalle": "Actividad abierta · Una entrega por alumno Cerrar actividad Entregas 1/1 alumnos activos Acierto diagnóstico — 0/0 entre"
+    }
+  ],
+  "repeticiones": [
+    {
+      "recorridos": [
+        4
+      ],
+      "inicio": "2026-11-27T14:13:30.064Z",
+      "fin": "2026-11-27T14:14:03.821Z"
+    },
+    {
+      "recorridos": [
+        4
+      ],
+      "inicio": "2026-11-27T14:14:11.704Z",
+      "fin": "2026-11-27T14:15:05.586Z"
+    },
+    {
+      "recorridos": [
+        1,
+        2,
+        3
+      ],
+      "inicio": "2026-11-27T14:21:05.260Z",
+      "fin": "2026-11-27T14:22:52.052Z"
+    }
+  ]
+}

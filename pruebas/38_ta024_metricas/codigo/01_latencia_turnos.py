@@ -24,7 +24,7 @@ from collections import defaultdict
 
 import httpx
 
-from comun import DATASET, RESULTADOS, ahora, entorno, escribir_csv, escribir_json, fmt_ms, resumen
+from comun import DATASET, RESULTADOS, ahora, detalle_error, entorno, escribir_csv, escribir_json, fmt_ms, resumen
 
 
 def main():
@@ -60,11 +60,13 @@ def main():
             r = cliente.post("/api/ai/sessions", json={"case_id": caso})
             ms = (time.perf_counter() - t0) * 1000
             orden += 1
+            detalle, causa = detalle_error(r)
             filas.append({"etiqueta": args.etiqueta, "repeticion": rep, "orden": orden, "tipo": "inicio_sesion",
                           "case_id": caso, "escenario": "", "status": r.status_code, "latencia_ms": round(ms, 1),
-                          "agente": "", "proveedor": "", "bloqueado": "", "caracteres_respuesta": ""})
+                          "agente": "", "proveedor": "", "bloqueado": "", "caracteres_respuesta": "",
+                          "causa_error": causa, "detalle_error": detalle})
             if r.status_code != 200:
-                print(f"  {caso}: no se pudo abrir la consulta (HTTP {r.status_code})")
+                print(f"  {caso}: no se pudo abrir la consulta (HTTP {r.status_code}, {causa}): {detalle}")
                 continue
             datos = r.json()
             sid = datos["session"]["session_id"] if "session" in datos else datos["session_id"]
@@ -77,8 +79,10 @@ def main():
                     r = cliente.post(f"/api/ai/sessions/{sid}/message", json={"message": p["query"]},
                                      headers=cabeceras)
                     status = r.status_code
-                except httpx.TimeoutException:
-                    status, r = 0, None
+                    detalle, causa = detalle_error(r)
+                except httpx.HTTPError as exc:
+                    status, r = (0 if isinstance(exc, httpx.TimeoutException) else -1), None
+                    detalle, causa = detalle_error(excepcion=exc)
                 ms = (time.perf_counter() - t0) * 1000
                 cuerpo = r.json() if r is not None and status == 200 else {}
                 orden += 1
@@ -86,8 +90,9 @@ def main():
                               "case_id": caso, "escenario": p["scenario"], "status": status,
                               "latencia_ms": round(ms, 1), "agente": cuerpo.get("agent", ""),
                               "proveedor": cuerpo.get("provider") or "", "bloqueado": cuerpo.get("blocked", ""),
-                              "caracteres_respuesta": len(cuerpo.get("response") or "")})
-                print(f"  [{rep}] {p['test_id']:<28} {status} {ms:8.0f} ms  {cuerpo.get('agent', '')}")
+                              "caracteres_respuesta": len(cuerpo.get("response") or ""),
+                              "causa_error": causa, "detalle_error": detalle})
+                print(f"  [{rep}] {p['test_id']:<28} {status} {ms:8.0f} ms  {cuerpo.get('agent', '') or causa}")
 
     turnos = [f for f in filas if f["tipo"] == "turno"]
     ok = [f["latencia_ms"] for f in turnos if f["status"] == 200]
@@ -102,6 +107,9 @@ def main():
               "turnos_enviados": len(turnos), "turnos_ok": len(ok),
               "errores_por_status": {str(s): sum(f["status"] == s for f in turnos)
                                      for s in sorted({f["status"] for f in turnos}) if s != 200},
+              "errores_por_causa": {c: sum(f["causa_error"] == c for f in turnos)
+                                    for c in sorted({f["causa_error"] for f in turnos} - {""})},
+              "detalles_error": sorted({f["detalle_error"] for f in turnos if f["detalle_error"]}),
               "inicio_sesion_ms": resumen([f["latencia_ms"] for f in filas
                                            if f["tipo"] == "inicio_sesion" and f["status"] == 200]),
               "turno_ms": resumen(ok), "turno_sin_primero_ms": resumen(sin_primero),
@@ -112,6 +120,8 @@ def main():
     t = salida["turno_ms"]
     print(f"\nTurnos OK {len(ok)}/{len(turnos)} · p50 {fmt_ms(t.get('p50'))} ms · p90 {fmt_ms(t.get('p90'))} ms · "
           f"p95 {fmt_ms(t.get('p95'))} ms · p99 {fmt_ms(t.get('p99'))} ms")
+    if salida["errores_por_causa"]:
+        print("Errores por causa: " + ", ".join(f"{c} {n}" for c, n in salida["errores_por_causa"].items()))
     print(f"Guardado en {RESULTADOS}")
 
 
