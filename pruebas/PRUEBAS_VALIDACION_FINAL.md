@@ -15,8 +15,8 @@ Esta sección reúne las ocho baterías acordadas para validar la aplicación. C
 | [04 · Caja blanca](validacion_final/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.pdf) |
 | [05 · Integración](validacion_final/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/05_Prueba_integracion_Validacion_final.pdf) |
 | [06 · Agentes](validacion_final/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Validacion_final.pdf) |
-| [07 · Carga](validacion_final/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | PDF (se entrega aparte) |
-| [08 · Humo](validacion_final/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | PDF (se entrega aparte) |
+| [07 · Carga](validacion_final/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Validacion_final.pdf) |
+| [08 · Humo](validacion_final/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Validacion_final.pdf) |
 
 Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). La carpeta Evidencias de carga y humo (se entrega aparte) conserva salidas, gráficos, datos y capturas de esas ejecuciones.
 

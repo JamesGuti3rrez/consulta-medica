@@ -32,7 +32,7 @@ El 9 dic 2026 se aprobaron 11/11 comprobaciones: estado, OpenAPI, proyecci√≥n p√
 
 ## Informe y evidencia
 
-- Informe PDF (se entrega aparte)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Validacion_final.pdf)
 - Informe editable DOCX (se entrega aparte)
 - Resultado estructurado JSON (se entrega aparte)
 - Captura del primer turno (se entrega aparte)

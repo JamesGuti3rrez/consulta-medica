@@ -28,7 +28,7 @@ El 2 dic 2026 se registraron 225/225 turnos exitosos y cero errores observados e
 
 ## Informe y evidencia
 
-- Informe PDF (se entrega aparte)
+- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Validacion_final.pdf)
 - Informe editable DOCX (se entrega aparte)
 - Consolidado JSON (se entrega aparte)
 - Captura de terminal (se entrega aparte)
