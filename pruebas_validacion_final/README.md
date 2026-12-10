@@ -9,14 +9,14 @@ Esta sección reúne las ocho baterías acordadas para validar la aplicación. C
 
 | Batería | Enfoque | Código y evidencia | Informe |
 |:--|:--|:--|:--|
-| [01 · Funcional](validacion_final/01-funcional.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/01_Prueba_funcional_Validacion_final.pdf) |
-| [02 · Unitaria](validacion_final/02-unitaria.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/02_Prueba_unitaria_Validacion_final.pdf) |
-| [03 · Caja negra](validacion_final/03-caja-negra.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/03_Prueba_caja_negra_Validacion_final.pdf) |
-| [04 · Caja blanca](validacion_final/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.pdf) |
-| [05 · Integración](validacion_final/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/05_Prueba_integracion_Validacion_final.pdf) |
-| [06 · Agentes](validacion_final/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/06_Prueba_agentes_Validacion_final.pdf) |
-| [07 · Carga](validacion_final/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Validacion_final.pdf) |
-| [08 · Humo](validacion_final/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/08_Prueba_humo_Validacion_final.pdf) |
+| [01 · Funcional](01_funcional/01-funcional.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](01_funcional/01_Prueba_funcional_Validacion_final.pdf) |
+| [02 · Unitaria](02_unitaria/02-unitaria.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](02_unitaria/02_Prueba_unitaria_Validacion_final.pdf) |
+| [03 · Caja negra](03_caja_negra/03-caja-negra.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](03_caja_negra/03_Prueba_caja_negra_Validacion_final.pdf) |
+| [04 · Caja blanca](04_caja_blanca/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](04_caja_blanca/04_Prueba_caja_blanca_Validacion_final.pdf) |
+| [05 · Integración](05_integracion/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](05_integracion/05_Prueba_integracion_Validacion_final.pdf) |
+| [06 · Agentes](06_agentes/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](06_agentes/06_Prueba_agentes_Validacion_final.pdf) |
+| [07 · Carga](07_carga/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
+| [08 · Humo](08_humo/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](08_humo/08_Prueba_humo_Validacion_final.pdf) |
 
 Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). La carpeta Evidencias de carga y humo (se entrega aparte) conserva salidas, gráficos, datos y capturas de esas ejecuciones.
 
@@ -34,11 +34,11 @@ Las siguientes cifras son transcripciones de ejecuciones identificadas en sus ar
 
 La prueba de caja negra conserva una condición fallida en el resumen del 27 de noviembre; la evaluación agéntica conserva cinco resultados no aprobados. Consulta sus fichas y archivos de salida antes de interpretar los porcentajes.
 
-Los resultados repetibles más recientes están en [reporte de cobertura](42_cobertura/resultados/20261209_164541/matriz_modulos.json), [gráfico por módulo](42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png), [salida JUnit](42_cobertura/resultados/20261209_164541/junit.xml), [reporte de humo](48_humo/resultados/20261209T215022Z/resultado_humo.json) y [captura local](48_humo/resultados/20261209T215022Z/portada.png).
+Los resultados repetibles más recientes están en [reporte de cobertura](../pruebas/42_cobertura/resultados/20261209_164541/matriz_modulos.json), [gráfico por módulo](../pruebas/42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png), [salida JUnit](../pruebas/42_cobertura/resultados/20261209_164541/junit.xml), [reporte de humo](../pruebas/48_humo/resultados/20261209T215022Z/resultado_humo.json) y [captura local](../pruebas/48_humo/resultados/20261209T215022Z/portada.png).
 
 ### Cobertura del backend
 
-![Cobertura de líneas por módulo, ejecución del 9 de diciembre de 2026](42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png)
+![Cobertura de líneas por módulo, ejecución del 9 de diciembre de 2026](../pruebas/42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png)
 
 ### Vista rápida de carga
 
@@ -81,8 +81,8 @@ Las pruebas de caja negra, cobertura, agentes, E2E, carga y humo tienen arneses 
 | Ubicación | Contenido |
 |:--|:--|
 | [`backend/tests`](../backend/tests/) | Suites del backend agrupadas por módulo y propósito. |
-| [`pruebas/38_ta024_metricas`](38_ta024_metricas/) | Scripts de latencia, carga, voz, Lighthouse y generación de gráficos. |
-| [`pruebas/42`–`47`](.) | Cobertura, caja negra, agentes, consolidación por tipo y recorridos E2E. |
+| [`pruebas/38_ta024_metricas`](../pruebas/38_ta024_metricas/) | Scripts de latencia, carga, voz, Lighthouse y generación de gráficos. |
+| [`pruebas/42`–`47`](../pruebas/) | Cobertura, caja negra, agentes, consolidación por tipo y recorridos E2E. |
 | [`Entregables/Casos_de_Prueba_Seis_Baterias`](../Entregables/Casos_de_Prueba_Seis_Baterias/) | Informes de entrega y evidencia fechada de ejecución. |
 
-Para el inventario histórico de validaciones del Sprint 1, consulta el [README de pruebas](README.md). La batería E2E es evidencia complementaria del recorrido integrado de la aplicación y se documenta junto a caja negra y humo.
+Para el inventario histórico de validaciones del Sprint 1, consulta el [README de pruebas](../pruebas/README.md). La batería E2E es evidencia complementaria del recorrido integrado de la aplicación y se documenta junto a caja negra y humo.

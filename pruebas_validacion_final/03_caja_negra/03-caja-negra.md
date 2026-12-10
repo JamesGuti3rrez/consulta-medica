@@ -1,6 +1,6 @@
 # Prueba de caja negra
 
-> **03 · COMPORTAMIENTO OBSERVABLE** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
+> **03 · COMPORTAMIENTO OBSERVABLE** · [← Volver al catálogo de la validación final](../README.md)
 
 ## Propósito
 
@@ -29,10 +29,10 @@ El resumen del 27 nov 2026 registra 41 de 42 comprobaciones aprobadas. Revisa el
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/03_Prueba_caja_negra_Validacion_final.pdf)
+- [Informe PDF](03_Prueba_caja_negra_Validacion_final.pdf)
 - [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/03_Prueba_caja_negra_Validacion_final.docx)
-- [Código de escenarios](../43_caja_negra/caja_negra.cjs)
-- [Resumen por tipo](../46_pruebas_por_tipo/resultados/resumen_por_tipo.csv)
+- [Código de escenarios](../../pruebas/43_caja_negra/caja_negra.cjs)
+- [Resumen por tipo](../../pruebas/46_pruebas_por_tipo/resultados/resumen_por_tipo.csv)
 
 ## Requisitos y alcance
 
@@ -40,4 +40,4 @@ Requiere Playwright y una URL de destino. El arnés usa cuentas temporales de Su
 
 ---
 
-[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../README.md) · [Histórico de pruebas](../../pruebas/README.md)

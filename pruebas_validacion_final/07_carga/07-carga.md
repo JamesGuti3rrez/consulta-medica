@@ -1,6 +1,6 @@
 # Prueba de carga
 
-> **07 · RENDIMIENTO** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
+> **07 · RENDIMIENTO** · [← Volver al catálogo de la validación final](../README.md)
 
 ## Propósito
 
@@ -28,11 +28,11 @@ El 2 dic 2026 se registraron 225/225 turnos exitosos y cero errores observados e
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/07_Prueba_carga_Validacion_final.pdf)
+- [Informe PDF](07_Prueba_carga_Validacion_final.pdf)
 - Informe editable DOCX (se entrega aparte)
 - Consolidado JSON (se entrega aparte)
 - Captura de terminal (se entrega aparte)
-- [Código del arnés](../38_ta024_metricas/codigo/02_carga_concurrente.py)
+- [Código del arnés](../../pruebas/38_ta024_metricas/codigo/02_carga_concurrente.py)
 
 ## Alcance
 
@@ -40,4 +40,4 @@ La medición corresponde al entorno y configuración local registrados. No repre
 
 ---
 
-[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../README.md) · [Histórico de pruebas](../../pruebas/README.md)

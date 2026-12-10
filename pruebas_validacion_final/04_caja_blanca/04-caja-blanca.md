@@ -1,6 +1,6 @@
 # Prueba de caja blanca
 
-> **04 · ESTRUCTURA INTERNA** · [← Volver al catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md)
+> **04 · ESTRUCTURA INTERNA** · [← Volver al catálogo de la validación final](../README.md)
 
 ## Propósito
 
@@ -24,19 +24,19 @@ npm run test:coverage
 
 La corrida local del 9 dic 2026 ejecutó 907 pruebas: 901 aprobadas, 6 omitidas, 3 deseleccionadas y 0 fallas. La cobertura de líneas del backend fue 82.4 % (4,951 de 6,007 sentencias). Cada corrida crea una carpeta fechada con JSON de cobertura, HTML local, JUnit, salida de consola y matriz por módulo. El HTML queda disponible en la máquina que ejecuta las pruebas; se conservan en Git el JSON, JUnit, CSV, gráfico y consola. El reporte del 25 nov se mantiene como referencia histórica.
 
-![Cobertura por módulo, ejecución del 9 de diciembre de 2026](../42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png)
+![Cobertura por módulo, ejecución del 9 de diciembre de 2026](../../pruebas/42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png)
 
 ## Informe y evidencia
 
-- [Informe PDF](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.pdf)
+- [Informe PDF](04_Prueba_caja_blanca_Validacion_final.pdf)
 - [Informe editable DOCX](../../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/04_Prueba_caja_blanca_Validacion_final.docx)
-- [Transcripción de ejecución](../42_cobertura/ejecucion_20261125.txt)
-- [Matriz de módulos CSV](../42_cobertura/matriz_modulos.csv)
-- [Generador de matriz](../42_cobertura/matriz_modulos.py)
-- [Ejecutor de cobertura](../42_cobertura/correr_cobertura.py)
-- [Resumen JSON de la corrida actual](../42_cobertura/resultados/20261209_164541/matriz_modulos.json)
-- [Salida de pytest](../42_cobertura/resultados/20261209_164541/pytest.txt)
-- [JUnit de la corrida](../42_cobertura/resultados/20261209_164541/junit.xml)
+- [Transcripción de ejecución](../../pruebas/42_cobertura/ejecucion_20261125.txt)
+- [Matriz de módulos CSV](../../pruebas/42_cobertura/matriz_modulos.csv)
+- [Generador de matriz](../../pruebas/42_cobertura/matriz_modulos.py)
+- [Ejecutor de cobertura](../../pruebas/42_cobertura/correr_cobertura.py)
+- [Resumen JSON de la corrida actual](../../pruebas/42_cobertura/resultados/20261209_164541/matriz_modulos.json)
+- [Salida de pytest](../../pruebas/42_cobertura/resultados/20261209_164541/pytest.txt)
+- [JUnit de la corrida](../../pruebas/42_cobertura/resultados/20261209_164541/junit.xml)
 
 ## Alcance y mejora pendiente
 
@@ -44,4 +44,4 @@ El HTML y la cobertura se producen para todas las pruebas encontradas bajo backe
 
 ---
 
-[← Catálogo de la validación final](../PRUEBAS_VALIDACION_FINAL.md) · [Histórico de pruebas](../README.md)
+[← Catálogo de la validación final](../README.md) · [Histórico de pruebas](../../pruebas/README.md)

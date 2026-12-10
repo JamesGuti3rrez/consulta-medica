@@ -33,6 +33,8 @@ consulta-medica/
 ├── schemas/                    # Esquema oficial del caso clínico (caso.schema.json)
 ├── data/                       # Datasets y casos por etapa (raw, validated, curated, ...)
 ├── docs/                       # Documentación técnica y decisiones de arquitectura
+├── pruebas/                    # Evidencia de cada fase de prueba (comandos, salidas e intentos)
+├── pruebas_validacion_final/   # Validación final: una carpeta por prueba con su informe PDF y su ficha .md
 ├── package.json                # Comandos de desarrollo y construcción del frontend
 ├── package-lock.json           # Versiones bloqueadas de dependencias Node
 ├── .env.example                # Plantilla de variables de entorno
