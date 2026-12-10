@@ -1,0 +1,8 @@
+﻿tipo,clave,objetivos,herramienta,pruebas,pasan,fallan,bloqueadas,omitidas,pct_pasan_evaluadas,duracion_s,fecha,fuente
+Pruebas unitarias,unitarias,"OE1, OE2, OE3",pytest 8.3.4 y node --test,429,429,0,0,0,100.0,20.64,2026-11-27,"tests/unit, tests/test_ampliacion_casos.py, tests/test_case_catalog_api.py, tests/test_case_rules.py, tests/test_case_transform.py, tests/test_familias_sinteticas.py, tests/test_medqa_adapter.py, tests/test_quality_gates.py, tests/test_sources_fetch.py, frontend/tests/labios.test.mjs"
+Pruebas de integración,integracion,"OE2, OE3, OE5",pytest 8.3.4,216,216,0,0,0,100.0,62.65,2026-11-27,"tests/integration, tests/groups"
+Pruebas funcionales,funcionales,"OE1, OE3, OE5",pytest 8.3.4,325,325,0,0,0,100.0,1084.65,2026-11-27,"tests/sprint2, tests/security, recorrido de 43 casos, contraindicaciones y determinismo"
+Pruebas de caja negra,caja_negra,"OE2, OE4, OE5",Playwright 1.63.0 (Chromium) y API HTTP,42,41,1,0,0,97.6,249.15,2026-11-25,pruebas\43_caja_negra\resultados\20261125\resultados.json
+Pruebas end to end (E2E),e2e,OE4,Playwright 1.63.0 (Chromium),28,28,0,0,0,100.0,149.08,2026-11-27,pruebas\47_e2e\resultados\20261127\resultados.json
+Pruebas agénticas,agentica,OE2,LangSmith (evaluate) y Groq,100,95,5,0,0,95.0,133.83,2026-11-27,pruebas\44_experimento_agentes\resultados\20261127-0915
+Pruebas RAG,rag,OE2,"pytest, evals TA-023 y RAGAS 0.4.3",155,155,0,0,0,100.0,7.59,2026-11-24,backend/tests/rag; resultados/rag/remoto_*

@@ -89,4 +89,4 @@ persistencia de sesiones en Supabase (11) el motor clínico con la evaluación d
 
 ## Validación final (cierre del proyecto)
 
-Consulta el [índice y guía de pruebas de la validación final](PRUEBAS_VALIDACION_FINAL.md) para ver los ocho tipos, sus arneses, informes y evidencias.
+La validación final tiene su propia carpeta en la raíz del repositorio: consulta el [índice y guía de pruebas de la validación final](../pruebas_validacion_final/README.md) para ver los ocho tipos, sus arneses, informes y evidencias.
