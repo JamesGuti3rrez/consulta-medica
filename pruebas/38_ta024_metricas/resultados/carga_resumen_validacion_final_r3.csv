@@ -1,0 +1,5 @@
+﻿etiqueta,concurrencia,turnos_enviados,turnos_ok,errores,tasa_error,tasa_error_ic95_bajo,tasa_error_ic95_alto,duracion_s,throughput_turnos_s,throughput_turnos_min,lat_media_ms,lat_de_ms,lat_min_ms,lat_p50_ms,lat_p90_ms,lat_p95_ms,lat_p99_ms,lat_max_ms,status,errores_por_causa
+validacion_final_r3,1,5,5,0,0.0,0.0,0.43449149475208104,0.26,19.0928,1145.57,43.1,1.5,41.5,42.8,44.7,44.8,44.9,44.9,"{""200"": 5}",{}
+validacion_final_r3,2,10,10,0,0.0,0.0,0.2775401687666166,0.52,19.3415,1160.49,98.1,4.9,91.3,97.2,103.4,105.0,106.4,106.7,"{""200"": 10}",{}
+validacion_final_r3,4,20,20,0,0.0,0.0,0.16113012549493322,0.89,22.3928,1343.57,166.5,17.7,137.2,165.6,185.0,192.7,207.2,210.8,"{""200"": 20}",{}
+validacion_final_r3,8,40,40,0,0.0,0.0,0.08762453925039232,2.09,19.1388,1148.33,377.8,83.1,155.8,385.8,463.6,496.5,540.8,551.0,"{""200"": 40}",{}

@@ -1,0 +1,29 @@
+### Repetición 1 (etiqueta validacion_final_r1)
+c= 1: 5/5 OK en    0.3 s · 1014.01 turnos/min · p50 44 ms · p95 60 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 2: 10/10 OK en    0.5 s · 1193.07 turnos/min · p50 95 ms · p95 98 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 4: 20/20 OK en    0.9 s · 1267.26 turnos/min · p50 177 ms · p95 206 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 8: 40/40 OK en    2.0 s · 1198.94 turnos/min · p50 365 ms · p95 460 ms · errores 0 {}
+Guardado en C:\Users\Usuario\Documents\consulta-medica\pruebas\38_ta024_metricas\resultados
+
+### Repetición 2 (etiqueta validacion_final_r2)
+c= 1: 5/5 OK en    0.3 s · 1146.1 turnos/min · p50 43 ms · p95 45 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 2: 10/10 OK en    0.5 s · 1168.45 turnos/min · p50 95 ms · p95 104 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 4: 20/20 OK en    0.9 s · 1291.23 turnos/min · p50 173 ms · p95 195 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 8: 40/40 OK en    1.9 s · 1262.54 turnos/min · p50 351 ms · p95 434 ms · errores 0 {}
+Guardado en C:\Users\Usuario\Documents\consulta-medica\pruebas\38_ta024_metricas\resultados
+
+### Repetición 3 (etiqueta validacion_final_r3)
+c= 1: 5/5 OK en    0.3 s · 1145.57 turnos/min · p50 43 ms · p95 45 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 2: 10/10 OK en    0.5 s · 1160.49 turnos/min · p50 97 ms · p95 105 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 4: 20/20 OK en    0.9 s · 1343.57 turnos/min · p50 166 ms · p95 193 ms · errores 0 {}
+  esperando 5 s antes del siguiente nivel...
+c= 8: 40/40 OK en    2.1 s · 1148.33 turnos/min · p50 386 ms · p95 496 ms · errores 0 {}
+Guardado en C:\Users\Usuario\Documents\consulta-medica\pruebas\38_ta024_metricas\resultados

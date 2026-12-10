@@ -3,22 +3,29 @@
 > **Paciente Virtual Adaptativo · Validación final**
 > Catálogo de pruebas, ejecución y evidencia técnica
 
-Esta sección reúne las ocho baterías acordadas para validar la aplicación. Cada ficha explica el propósito de la prueba, apunta al código que la ejecuta y enlaza el informe detallado y las evidencias disponibles. Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
+Esta sección reúne las ocho baterías acordadas para validar la aplicación. Cada prueba tiene su propia carpeta con:
+
+- `README.md`: escenario, datos técnicos y salidas.
+- `codigo/`: el código de la prueba.
+- `resultados/`: los archivos de salida de la corrida.
+- El informe en PDF.
+
+Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
 
 ## Panel de pruebas
 
 | Batería | Enfoque | Código y evidencia | Informe |
 |:--|:--|:--|:--|
-| [01 · Funcional](01_funcional/01-funcional.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](01_funcional/01_Prueba_funcional_Validacion_final.pdf) |
-| [02 · Unitaria](02_unitaria/02-unitaria.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](02_unitaria/02_Prueba_unitaria_Validacion_final.pdf) |
-| [03 · Caja negra](03_caja_negra/03-caja-negra.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](03_caja_negra/03_Prueba_caja_negra_Validacion_final.pdf) |
-| [04 · Caja blanca](04_caja_blanca/04-caja-blanca.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](04_caja_blanca/04_Prueba_caja_blanca_Validacion_final.pdf) |
-| [05 · Integración](05_integracion/05-integracion.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](05_integracion/05_Prueba_integracion_Validacion_final.pdf) |
-| [06 · Agentes](06_agentes/06-agentes.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](06_agentes/06_Prueba_agentes_Validacion_final.pdf) |
-| [07 · Carga](07_carga/07-carga.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
-| [08 · Humo](08_humo/08-humo.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](08_humo/08_Prueba_humo_Validacion_final.pdf) |
+| [01 · Funcional](01_funcional/README.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](01_funcional/01_Prueba_funcional_Validacion_final.pdf) |
+| [02 · Unitaria](02_unitaria/README.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](02_unitaria/02_Prueba_unitaria_Validacion_final.pdf) |
+| [03 · Caja negra](03_caja_negra/README.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](03_caja_negra/03_Prueba_caja_negra_Validacion_final.pdf) |
+| [04 · Caja blanca](04_caja_blanca/README.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](04_caja_blanca/04_Prueba_caja_blanca_Validacion_final.pdf) |
+| [05 · Integración](05_integracion/README.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](05_integracion/05_Prueba_integracion_Validacion_final.pdf) |
+| [06 · Agentes](06_agentes/README.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](06_agentes/06_Prueba_agentes_Validacion_final.pdf) |
+| [07 · Carga](07_carga/README.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
+| [08 · Humo](08_humo/README.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](08_humo/08_Prueba_humo_Validacion_final.pdf) |
 
-Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). La carpeta Evidencias de carga y humo (se entrega aparte) conserva salidas, gráficos, datos y capturas de esas ejecuciones.
+Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). 
 
 ## Resultados destacados
 
@@ -29,6 +36,7 @@ Las siguientes cifras son transcripciones de ejecuciones identificadas en sus ar
 | Pruebas por tipo · 27 nov 2026 | Unitarias 429/429; integración 216/216; funcionales 325/325; caja negra 41/42; E2E 28/28; agentes 95/100. |
 | Humo · 2 dic 2026 | Rutas de API y recorrido de navegador aprobados en el perfil local registrado. |
 | Carga · 2 dic 2026 | 225/225 turnos HTTP exitosos en concurrencias 1, 2, 4 y 8; cero errores observados en esa corrida. |
+| Carga · 9 dic 2026 | Nueva corrida local con los mismos parámetros (3 repeticiones): 225/225 turnos exitosos, 0 errores. Archivos en `07_carga/resultados/`. |
 | Cobertura · 9 dic 2026 | 901 aprobadas, 6 omitidas, 3 deseleccionadas; 0 fallas. Cobertura de líneas: 82.4 %. |
 | Humo local · 9 dic 2026 | 11/11 comprobaciones aprobadas; perfil local/memoria, sin Groq ni Supabase. |
 
@@ -39,10 +47,6 @@ Los resultados repetibles más recientes están en [reporte de cobertura](../pru
 ### Cobertura del backend
 
 ![Cobertura de líneas por módulo, ejecución del 9 de diciembre de 2026](../pruebas/42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png)
-
-### Vista rápida de carga
-
-*Latencia por concurrencia medida en la ejecución de carga del 2 de diciembre de 2026 (figura incluida en las evidencias que se entregan aparte).*
 
 ### Vista rápida de humo
 

@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-09T22:13:41-05:00",
+  "base_url": "http://127.0.0.1:3100",
+  "servidor": {
+    "topology": "star",
+    "orchestration": "langgraph-stategraph",
+    "decision_router": "deterministic",
+    "disclosure_policy": "reveal-policy-minimum-privilege",
+    "llm_mode": "local-development",
+    "case_store": "local",
+    "synthetic_case_data": false,
+    "synthetic_exam_data": true,
+    "rag_connected": true,
+    "retrieval_mode": "embedded-lightrag",
+    "session_store": "memoria",
+    "langsmith_enabled": false,
+    "agents": [
+      "medico_asistente",
+      "paciente",
+      "laboratorio",
+      "radiologia",
+      "especialista"
+    ],
+    "gateway": [
+      {
+        "name": "local-development",
+        "model": "rules-only",
+        "available": true
+      }
+    ]
+  },
+  "entorno_cliente": {
+    "fecha": "2026-12-09T22:13:41-05:00",
+    "python": "3.14.4",
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "procesador": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "nucleos_logicos": 20
+  },
+  "turnos": 5,
+  "concurrencias": [
+    1,
+    2,
+    4,
+    8
+  ]
+}
