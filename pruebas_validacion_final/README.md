@@ -3,7 +3,7 @@
 > **Paciente Virtual Adaptativo · Validación final**
 > Catálogo de pruebas, ejecución y evidencia técnica
 
-Esta sección reúne las ocho baterías acordadas para validar la aplicación. Cada prueba tiene su propia carpeta con:
+Esta sección reúne las nueve baterías acordadas para validar la aplicación. Cada prueba tiene su propia carpeta con:
 
 - `README.md`: escenario, datos técnicos y salidas.
 - `codigo/`: el código de la prueba.
@@ -24,6 +24,7 @@ Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
 | [06 · Agentes](06_agentes/README.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](06_agentes/06_Prueba_agentes_Validacion_final.pdf) |
 | [07 · Carga](07_carga/README.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
 | [08 · Humo](08_humo/README.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](08_humo/08_Prueba_humo_Validacion_final.pdf) |
+| [09 · End to end](09_e2e/README.md) | Recorridos completos de invitado, alumno y doctor por la interfaz | Playwright (Chromium) contra el sitio publicado | [PDF](09_e2e/09_Prueba_e2e_Validacion_final.pdf) |
 
 Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). 
 
@@ -89,4 +90,4 @@ Las pruebas de caja negra, cobertura, agentes, E2E, carga y humo tienen arneses 
 | [`pruebas/42`–`47`](../pruebas/) | Cobertura, caja negra, agentes, consolidación por tipo y recorridos E2E. |
 | [`Entregables/Casos_de_Prueba_Seis_Baterias`](../Entregables/Casos_de_Prueba_Seis_Baterias/) | Informes de entrega y evidencia fechada de ejecución. |
 
-Para el inventario histórico de validaciones del Sprint 1, consulta el [README de pruebas](../pruebas/README.md). La batería E2E es evidencia complementaria del recorrido integrado de la aplicación y se documenta junto a caja negra y humo.
+Para el inventario histórico de validaciones del Sprint 1, consulta el [README de pruebas](../pruebas/README.md). La batería E2E tiene su propia carpeta ([09_e2e](09_e2e/README.md)).
