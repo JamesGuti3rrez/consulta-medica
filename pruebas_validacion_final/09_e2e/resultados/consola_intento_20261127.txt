@@ -1,0 +1,51 @@
+E2E contra https://consulta-medica-three.vercel.app
+
+== R1: Invitado en escritorio: de la portada al cierre del simulador
+PASA         R1.1  Elegir especialidad en la portada (Cirugía general)  (11473 ms)  ?especialidad=cirugia_general
+PASA         R1.2  Iniciar la simulación: el doctor presenta el caso  (6342 ms)  CIR-105 cirugia_general; paciente Óscar Velásquez
+PASA         R1.3  Preguntar al paciente por voz  (8096 ms)  HTTP 200, agente paciente, 2 mensajes nuevos
+PASA         R1.4  Pedir un examen de laboratorio  (28883 ms)  HTTP 200, agente laboratorio, 2 mensajes nuevos
+PASA         R1.5  Registrar el diagnóstico final con confirmación  (1756 ms)  HTTP 200, registro {"guardado":false,"motivo":"invitado"}
+PASA         R1.6  Ver la hoja de evaluación con el puntaje del proceso  (5 ms)  puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»
+PASA         R1.7  «Probar otro caso»: otro paciente de la misma especialidad  (3767 ms)  Óscar Velásquez → Héctor Espinoza
+PASA         R1.8  «Cerrar simulador» vuelve a la portada  (3027 ms)  /index.html
+PASA         R1.9  Sin errores de JavaScript en todo el recorrido  (0 ms)
+
+== R2: Invitado en celular (390 × 844)
+PASA         R2.1  Elegir especialidad en la portada (Pediatría)  (3165 ms)  ?especialidad=pediatria
+PASA         R2.2  Iniciar la simulación en el celular  (4249 ms)  PED-106 pediatria; paciente Isabela León
+PASA         R2.3  Preguntar al paciente  (6745 ms)  HTTP 200, agente paciente, 2 mensajes nuevos
+PASA         R2.4  Registrar el diagnóstico final  (1825 ms)  HTTP 200, registro {"guardado":false,"motivo":"invitado"}
+PASA         R2.5  Ver la hoja de evaluación  (2 ms)  puntaje del proceso 14.29; diagnóstico «Diagnóstico de la prueba end to end»
+PASA         R2.6  La página no se desborda a lo ancho  (2 ms)  ancho del documento 390 px
+
+== R3: Alumno con cuenta: iniciar sesión, consultar, cerrar y salir
+PASA         R3.1  Iniciar sesión desde la portada  (3340 ms)  sesión iniciada: Alumno E2E
+PASA         R3.2  Abrir una consulta de Medicina interna con la sesión iniciada  (6431 ms)  MED-101 medicina_interna; paciente Lucía Robles
+PASA         R3.3  Preguntar al paciente  (9084 ms)  HTTP 200, agente paciente, 2 mensajes nuevos
+PASA         R3.4  Registrar el diagnóstico final  (1758 ms)  HTTP 200, registro {"guardado":false,"motivo":"registro_pendiente"}
+PASA         R3.5  Ver la hoja de evaluación  (3 ms)  puntaje del proceso 16.67; diagnóstico «Diagnóstico del alumno E2E»
+PASA         R3.6  Cerrar sesión desde el menú del perfil  (9309 ms)  la portada vuelve al modo invitado
+
+== R4: Doctor y alumno: grupo, actividad asignada, entrega y resultados
+PASA         R4.1  El doctor inicia sesión  (2520 ms)  sesión iniciada: Doctor E2E
+PASA         R4.2  El doctor crea un grupo en el Panel Doctor  (5874 ms)  Grupo E2E 795737
+PASA         R4.3  El doctor añade al alumno registrado  (1384 ms)
+PASA         R4.4  El doctor asigna el caso MED-008 al grupo  (1535 ms)  HTTP 201
+PASA         R4.5  El alumno inicia sesión y ve la actividad en «Mis grupos»  (4777 ms)  Grupo E2E 795737
+FALLA        R4.6  El alumno resuelve el caso asignado  (31598 ms)  locator.click: Timeout 30000ms exceeded.
+NO EJECUTADO R4.7  El doctor ve la entrega en los resultados del grupo  (0 ms)
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.waitForResponse: Target page, context or browser has been closed
+    at C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\47_e2e\e2e.cjs:143:25
+    at async C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\47_e2e\e2e.cjs:325:7
+    at async recorrido (C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\47_e2e\e2e.cjs:120:19)
+    at async r4 (C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\47_e2e\e2e.cjs:291:3)
+    at async C:\Users\Sistemas\Desktop\consulta-medica-main\pruebas\47_e2e\e2e.cjs:351:13 {
+  log: []
+}
+
+Node.js v22.19.0
