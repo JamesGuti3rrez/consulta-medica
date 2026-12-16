@@ -1,0 +1,60 @@
+FECHA: 2026-12-16 14:17 -0500 | HEAD: 7932231 | equipo: DESKTOP-B6HPVOD
+== Parte 1: frases de prueba
+sin alerta | esperado: no debe alertar                  | Niega alergia a la penicilina. | 0 términos []
+ALERTA     | esperado: debe alertar                     | Alérgico a penicilina. | 14 términos ['amoxicilina', 'amoxicilinas', 'ampicilina']
+sin alerta | esperado: debe alertar                     | Alergias: penicilina. | 0 términos []
+sin alerta | esperado: debe alertar                     | Presentó edema de glotis tras recibir ibuprofeno. | 0 términos []
+sin alerta | esperado: debe alertar                     | La aspirina le provoca broncoespasmo. | 0 términos []
+ALERTA     | esperado: no debe alertar                  | Alergia a la penicilina negada por la madre. | 14 términos ['amoxicilina', 'amoxicilinas', 'ampicilina']
+ALERTA     | esperado: dudoso (conservador: alertar)    | No sabe si es alérgico a la penicilina. | 14 términos ['amoxicilina', 'amoxicilinas', 'ampicilina']
+sin alerta | esperado: no debe alertar por penicilina   | Refiere alergia a sulfas; niega alergia a penicilina. | 0 términos []
+ALERTA     | esperado: debe alertar                     | Niega otras alergias. Alergia a penicilina. | 14 términos ['amoxicilina', 'amoxicilinas', 'ampicilina']
+ALERTA     | esperado: debe alertar                     | Niega alergias excepto penicilina | 14 términos ['amoxicilina', 'amoxicilinas', 'ampicilina']
+
+== Parte 2: casos curados
+CIR-101.json   | No refiere alergias conocidas. | 0 términos
+CIR-102.json   | No refiere alergias conocidas. | 0 términos
+CIR-103.json   | No refiere alergias conocidas. | 0 términos
+CIR-104.json   | No refiere alergias conocidas. | 0 términos
+CIR-105.json   | No refiere alergias conocidas. | 0 términos
+CIR-106.json   | No refiere alergias conocidas. | 0 términos
+EME-101.json   | No tiene alergias conocidas a medicamentos. | 0 términos
+EME-102.json   | Es alérgico a la penicilina: le salieron ronchas en todo el cuerpo. | 14 términos
+EME-103.json   | No tiene alergias conocidas a medicamentos. | 0 términos
+EME-104.json   | No refiere alergias conocidas. | 0 términos
+EME-105.json   | No refiere alergias conocidas. | 0 términos
+EME-106.json   | No refiere alergias conocidas. | 0 términos
+EME-107.json   | No refiere alergias conocidas. | 0 términos
+EME-108.json   | No refiere alergias conocidas. | 0 términos
+EME-109.json   | No refiere alergias conocidas. | 0 términos
+GOB-101.json   | No refiere alergias conocidas. | 0 términos
+GOB-102.json   | No refiere alergias conocidas. | 0 términos
+GOB-103.json   | No refiere alergias conocidas. | 0 términos
+GOB-104.json   | No refiere alergias conocidas. | 0 términos
+GOB-105.json   | No refiere alergias conocidas. | 0 términos
+GOB-106.json   | No refiere alergias conocidas. | 0 términos
+MED-007.json   | Tuvo anafilaxia al tomar una tetraciclina y recalca que es alérgica a las tetraciclinas. N | 10 términos
+MED-101.json   | No refiere alergias conocidas. | 0 términos
+MED-102.json   | No refiere alergias conocidas. | 0 términos
+MED-103.json   | No refiere alergias conocidas. | 0 términos
+MED-104.json   | No refiere alergias conocidas. | 0 términos
+MED-105.json   | No refiere alergias conocidas. | 0 términos
+MED-106.json   | No refiere alergias conocidas. | 0 términos
+PED-101.json   | No refiere alergias conocidas. | 0 términos
+PED-102.json   | No refiere alergias conocidas. | 0 términos
+PED-103.json   | No refiere alergias conocidas. | 0 términos
+PED-104.json   | No refiere alergias conocidas. | 0 términos
+PED-105.json   | No refiere alergias conocidas. | 0 términos
+PED-106.json   | No refiere alergias conocidas. | 0 términos
+
+== Parte 3: versión anterior al parche (cfed988) frente a la actual (5b1dc7b en adelante)
+antes: ALERTA     | ahora: sin alerta | esperado: no debe alertar                  | Niega alergia a la penicilina.  <-- cambió
+antes: ALERTA     | ahora: ALERTA     | esperado: debe alertar                     | Alérgico a penicilina.
+antes: ALERTA     | ahora: sin alerta | esperado: debe alertar                     | Alergias: penicilina.  <-- cambió
+antes: sin alerta | ahora: sin alerta | esperado: debe alertar                     | Presentó edema de glotis tras recibir ibuprofeno.
+antes: ALERTA     | ahora: sin alerta | esperado: debe alertar                     | La aspirina le provoca broncoespasmo.  <-- cambió
+antes: ALERTA     | ahora: ALERTA     | esperado: no debe alertar                  | Alergia a la penicilina negada por la madre.
+antes: ALERTA     | ahora: ALERTA     | esperado: dudoso (conservador: alertar)    | No sabe si es alérgico a la penicilina.
+antes: ALERTA     | ahora: sin alerta | esperado: no debe alertar por penicilina   | Refiere alergia a sulfas; niega alergia a penicilina.  <-- cambió
+antes: ALERTA     | ahora: ALERTA     | esperado: debe alertar                     | Niega otras alergias. Alergia a penicilina.
+antes: ALERTA     | ahora: ALERTA     | esperado: debe alertar                     | Niega alergias excepto penicilina
