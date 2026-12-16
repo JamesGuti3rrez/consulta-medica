@@ -16,8 +16,9 @@ Se comprueba que las piezas trabajan juntas: rutas de la API, servicios, grupos 
 | Herramienta | pytest 8.3.4 con TestClient de FastAPI |
 | Suites | `backend/tests/integration` y `backend/tests/groups` |
 | Entorno | Local, con almacenes simulados |
-| Fecha de la corrida | 27/11/2026 |
-| Duración | 62,65 s |
+| Fecha de la corrida | 16/12/2026, 16:18–16:21 (hora de Perú), commit `aa4d695` |
+| Ejecutada por | Rodrigo Nicolás Flores Álvarez, en Windows 10 Pro (i5-10400, 23,8 GB de RAM), Python 3.13.7, Node 22.19.0 |
+| Duración | 62,95 s |
 
 **Cómo ejecutarla** (desde la raíz del repositorio):
 
@@ -29,19 +30,24 @@ backend/.venv/Scripts/python.exe pruebas/46_pruebas_por_tipo/correr_por_tipo.py 
 
 | Medida | Resultado |
 |:--|:--|
-| Pruebas ejecutadas | 216 |
-| Aprobadas | 216 (100 %) |
+| Pruebas ejecutadas | 217 |
+| Aprobadas | 217 (100 %) |
 | Fallidas | 0 |
 
 ### Archivos de resultado
 
-| Archivo | Origen en el repositorio |
+Corrida oficial del 16/12/2026 (commit `aa4d695`), en [`resultados/20261216/`](resultados/20261216/). 
+
+| Archivo | Contenido |
 |:--|:--|
-| [`integracion.csv`](resultados/integracion.csv) | `pruebas/46_pruebas_por_tipo/resultados/integracion.csv` |
-| [`integracion.json`](resultados/integracion.json) | `pruebas/46_pruebas_por_tipo/resultados/integracion.json` |
-| [`integracion_junit.xml`](resultados/integracion_junit.xml) | `pruebas/46_pruebas_por_tipo/resultados/integracion_junit.xml` |
-| [`integracion_pytest.txt`](resultados/integracion_pytest.txt) | `pruebas/46_pruebas_por_tipo/resultados/integracion_pytest.txt` |
-| [`resumen_por_tipo.csv`](resultados/resumen_por_tipo.csv) | `pruebas/46_pruebas_por_tipo/resultados/resumen_por_tipo.csv` |
+| [`integracion.csv`](resultados/20261216/integracion.csv) | Una fila por prueba: módulo, resultado y duración |
+| [`integracion.json`](resultados/20261216/integracion.json) | Lo mismo en JSON |
+| [`integracion_junit.xml`](resultados/20261216/integracion_junit.xml) | Salida JUnit de pytest |
+| [`integracion_pytest.txt`](resultados/20261216/integracion_pytest.txt) | Salida de consola de pytest |
+| [`consola_por_tipo.txt`](resultados/20261216/consola_por_tipo.txt) | Resumen del ejecutor por tipo |
+| [`ejecucion.txt`](resultados/20261216/ejecucion.txt) | Fecha, ejecutor, commit y equipo |
+
+Los archivos sueltos en `resultados/` son de la corrida anterior y se conservan como antecedente.
 
 ## Código de prueba
 
