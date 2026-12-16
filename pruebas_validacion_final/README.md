@@ -28,6 +28,8 @@ Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
 
 Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). 
 
+El [registro de defectos](registro_defectos/README.md) reúne los 51 defectos encontrados durante el proyecto, con su prueba de detección, severidad, estado, commit de corrección y tiempo hasta la corrección ([Excel](registro_defectos/registro_defectos.xlsx)).
+
 ## Resultados destacados
 
 Las siguientes cifras son transcripciones de ejecuciones identificadas en sus archivos, no garantías sobre futuras corridas:
