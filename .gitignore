@@ -15,6 +15,8 @@ node_modules/
 # Archivos temporales
 pdf-context.txt
 *.log
+# Registros que forman parte de la evidencia de las pruebas (citados por los informes)
+!pruebas_validacion_final/**/resultados/**/*.log
 
 # Python
 __pycache__/
@@ -33,11 +35,11 @@ frontend/public/assets/avatars/*.webp
 !frontend/public/assets/avatars/*-boca-*.webp
 !frontend/public/assets/avatars/*-cabeza.webp
 
-# Vínculo local con Vercel y variables que descarga su CLI
+# VÃ­nculo local con Vercel y variables que descarga su CLI
 .vercel
 .env.local
 
-# Archivos locales de la CLI de Supabase (proyecto enlazado, versión)
+# Archivos locales de la CLI de Supabase (proyecto enlazado, versiÃ³n)
 supabase/.temp/
 
 # Documentos del curso y entregables: se entregan aparte, no van al repositorio
@@ -47,13 +49,15 @@ Entregables/
 *.doc
 *.pdf
 *.xlsx
+# Excel que son evidencia de la validación final (registro de defectos, plan de pruebas ejecutado)
+!pruebas_validacion_final/**/*.xlsx
 *.xls
 *.pptx
 *.ppt
 # Archivos de bloqueo de Office (se crean al abrir un documento)
 ~$*
 
-# Archivos del sistema operativo y cachés de herramientas
+# Archivos del sistema operativo y cachÃ©s de herramientas
 Thumbs.db
 desktop.ini
 .DS_Store
@@ -63,7 +67,7 @@ desktop.ini
 
 # Fotos de evidencia de pruebas/: se guardan en el equipo, no en GitHub
 pruebas/**/*.png
-# Grabaciones crudas del video de demostración (fase 38): pesan varios MB y se regeneran con grabar_video.cjs.
+# Grabaciones crudas del video de demostraciÃ³n (fase 38): pesan varios MB y se regeneran con grabar_video.cjs.
 pruebas/**/*.webm
 pruebas/**/*.jpg
 pruebas/**/*.jpeg

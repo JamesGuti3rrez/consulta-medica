@@ -1,7 +1,9 @@
 """Ejecuta la suite del backend con cobertura y conserva una corrida fechada.
 
 Uso desde la raíz del repositorio: npm run test:coverage
-Requiere el extra dev de backend (pytest, pytest-cov y matplotlib).
+Requiere `npm install` (PGlite para tests/groups) y los extras dev,evals de backend:
+    npm install
+    npm run setup -- --extras dev,evals
 """
 from __future__ import annotations
 
@@ -30,7 +32,7 @@ def main() -> int:
     html = output / "html"
     command = [
         sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider",
-        "--tb=short", f"--basetemp={output / 'pytest-tmp'}",
+        "--tb=short", "-rs", f"--basetemp={output / 'pytest-tmp'}",
         f"--junitxml={junit}",
         "--cov=server", "--cov=case_preparation", "--cov=evals",
         "--cov-report=term-missing",

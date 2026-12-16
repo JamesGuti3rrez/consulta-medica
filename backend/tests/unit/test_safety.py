@@ -124,3 +124,29 @@ def test_allergy_after_adversative_connector_still_alerts():
     assert _codigos(caso, "Indico amoxicilina por siete días.") == []
     excepto = CaseWithAnamnesis(allergy_text="Niega alergias, excepto a la penicilina: tuvo urticaria.")
     assert _codigos(excepto, "Prescribo amoxicilina.") == ["known_allergy"]
+
+
+def test_allergy_written_as_label_or_as_reaction_alerts():
+    # Huecos del parche 5b1dc7b (DEF-041): los dos puntos cortaban «Alergias: penicilina» y
+    # «le provoca broncoespasmo» no se reconocía como reacción.
+    for texto, propuesta in (("Alergias: penicilina.", "Prescribo amoxicilina."),
+                             ("La aspirina le provoca broncoespasmo.", "Indico aspirina 100 mg."),
+                             ("Alérgico a la penicilina, tolera el paracetamol.", "Prescribo amoxicilina.")):
+        caso = CaseWithAnamnesis(allergy_text=texto)
+        assert _codigos(caso, propuesta) == ["known_allergy"], texto
+
+
+def test_negation_or_tolerance_reaches_only_its_drug():
+    negada = CaseWithAnamnesis(allergy_text="Alergia a la penicilina negada por la madre.")
+    assert _codigos(negada, "Prescribo amoxicilina.") == []
+    tolera = CaseWithAnamnesis(allergy_text="Alérgico a la penicilina, tolera el paracetamol.")
+    assert _codigos(tolera, "Indico paracetamol 1 g.") == []
+    sin_reaccion = CaseWithAnamnesis(allergy_text="Recibió aspirina sin reacción alguna; alergia a sulfas.")
+    assert _codigos(sin_reaccion, "Indico aspirina 100 mg.") == []
+    assert _codigos(sin_reaccion, "Indico cotrimoxazol por cinco días.") == ["known_allergy"]
+
+
+def test_reaction_to_nsaid_alerts_for_that_drug():
+    caso = CaseWithAnamnesis(allergy_text="Presentó edema de glotis tras recibir ibuprofeno.")
+    assert _codigos(caso, "Indico ibuprofeno 400 mg.") == ["known_allergy"]
+    assert _codigos(caso, "Indico paracetamol 1 g.") == []

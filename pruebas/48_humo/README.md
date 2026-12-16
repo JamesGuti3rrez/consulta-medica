@@ -27,6 +27,9 @@ npm run test:smoke
 ## Archivos
 
 - [`humo.cjs`](humo.cjs): código de la prueba
+- [`navegador_humo.cjs`](navegador_humo.cjs): recorrido en Chromium (consulta iniciada y primer turno)
+- [`evidencia_humo.py`](evidencia_humo.py): entorno, ejecución, consola en imagen y gráficos
 - [`resultados/20261209T215022Z/`](resultados/20261209T215022Z/): salida de la corrida (JSON, resumen y captura)
+- [`resultados/20261216T193246Z/`](resultados/20261216T193246Z/): corrida del 16/12/2026 (11/11); evidencia completa en [`pruebas_validacion_final/08_humo/resultados/20261216/`](../../pruebas_validacion_final/08_humo/resultados/20261216/)
 
 Ficha completa: [`pruebas_validacion_final/08_humo`](../../pruebas_validacion_final/08_humo/README.md).

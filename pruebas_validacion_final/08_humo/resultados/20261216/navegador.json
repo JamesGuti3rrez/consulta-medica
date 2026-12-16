@@ -1,0 +1,46 @@
+{
+  "fecha": "2026-12-16T19:33:05.046Z",
+  "base_url": "http://127.0.0.1:50368",
+  "caso": "CIR-005",
+  "pregunta": "¿Desde cuándo tiene esos síntomas?",
+  "perfil": {
+    "case_store": "local",
+    "session_store": "memoria",
+    "rag_backend": "local",
+    "llamadas_externas": false
+  },
+  "navegador": "Chromium 153.0.8010.12",
+  "pasos": [
+    {
+      "id": "NV-01",
+      "accion": "Chromium · abrir portada",
+      "resultado": "PASA",
+      "detalle": "HTTP 200; título: Consulta Médica Virtual | Simulador Clínico",
+      "duracion_ms": 1393
+    },
+    {
+      "id": "NV-02",
+      "accion": "Chromium · iniciar consulta CIR-005",
+      "resultado": "PASA",
+      "detalle": "POST /api/ai/sessions HTTP 200; estado «Tu turno»; ficha: Martín Rojas",
+      "duracion_ms": 4380
+    },
+    {
+      "id": "NV-03",
+      "accion": "Chromium · enviar un turno por el micrófono",
+      "resultado": "PASA",
+      "detalle": "POST /message HTTP 200; filas de chat 4→6",
+      "duracion_ms": 2332
+    },
+    {
+      "id": "NV-04",
+      "accion": "Sin errores de JavaScript",
+      "resultado": "PASA",
+      "detalle": "0 errores",
+      "duracion_ms": 0
+    }
+  ],
+  "aprobados": 4,
+  "fallidos": 0,
+  "errores_javascript": []
+}

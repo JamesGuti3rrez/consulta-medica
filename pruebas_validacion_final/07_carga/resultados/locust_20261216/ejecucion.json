@@ -1,0 +1,202 @@
+{
+  "prueba": "Carga con Locust · Paciente Virtual Adaptativo",
+  "fecha_inicio": "2026-12-16T14:23:03-05:00",
+  "fecha_fin": "2026-12-16T14:32:09-05:00",
+  "zona_horaria": "Hora est. Pacífico, Sudamérica",
+  "ejecutor": "Rodrigo Nicolás Flores Álvarez",
+  "equipo": {
+    "sistema": "Windows-10-10.0.19045-SP0",
+    "sistema_version": "10.0.19045",
+    "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "nucleos_logicos": 12,
+    "ram_gib": 23.84,
+    "maquina": "AMD64"
+  },
+  "versiones": {
+    "python": "3.13.7",
+    "locust": "2.48.0",
+    "uvicorn": "0.54.0",
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1"
+  },
+  "repositorio": {
+    "commit": "793223133c13d699e70ff3a3a6359643c47b5c53",
+    "rama": "main",
+    "cambios_sin_commit": true
+  },
+  "comando_orquestador": "python.exe pruebas_validacion_final/07_carga/locust/ejecutar_locust.py --env-file C:/Users/Sistemas/Desktop/consulta-medica-main/.env --salida pruebas_validacion_final/07_carga/resultados/locust_20261216",
+  "servidor": {
+    "comando": "-m uvicorn server.main:app --host 127.0.0.1 --port <puerto>",
+    "cwd": "backend",
+    "base_url": "http://127.0.0.1:<puerto>",
+    "perfil": {
+      "CASE_STORE": "local",
+      "SESSION_STORE": "memoria",
+      "RAG_BACKEND": "local",
+      "RAG_EMBEDDED": "false",
+      "RAG_SERVICE_URL": "",
+      "LANGSMITH_TRACING": "false",
+      "LANGSMITH_TRACING_V2": "false",
+      "LANGCHAIN_TRACING": "false",
+      "LANGCHAIN_TRACING_V2": "false",
+      "SUPABASE_URL": "",
+      "SUPABASE_PUBLISHABLE_KEY": "",
+      "SUPABASE_SECRET_KEY": "",
+      "HISTORIAL_ALUMNOS": "false",
+      "SYNTHETIC_CASE_DATA": "false",
+      "SYNTHETIC_EXAM_DATA": "false",
+      "TTS_PROVIDER": ""
+    },
+    "llm": {
+      "GROQ_MODEL": "openai/gpt-oss-20b",
+      "GROQ_BASE_URL": "https://api.groq.com/openai/v1",
+      "AI_LLM_TEMPERATURE": "0",
+      "AI_LLM_TIMEOUT_SECONDS": "30",
+      "AI_PROVIDER_COOLDOWN_SECONDS": "60"
+    },
+    "claves_groq_en_pool": 3
+  },
+  "escenario": {
+    "usuario": "EstudianteInvitado (locustfile.py)",
+    "turnos_por_consulta": 6,
+    "pausa_entre_turnos_s": [
+      3,
+      6
+    ],
+    "pausa_entre_niveles_s": 60.0
+  },
+  "niveles": [
+    {
+      "usuarios": 1,
+      "spawn_rate": 1,
+      "duracion": "90s",
+      "tope_turnos": 20,
+      "prefijo_csv": "nivel_01u",
+      "codigo_salida_locust": 0,
+      "segundos_reales": 90.9,
+      "comando": "C:\\Users\\Sistemas\\Desktop\\consulta-medica-main\\backend\\.venv\\Scripts\\python.exe -m locust -f pruebas_validacion_final\\07_carga\\locust\\locustfile.py --headless -u 1 -r 1 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_01u --csv-full-history --html pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_01u.html --only-summary --loglevel INFO"
+    },
+    {
+      "usuarios": 2,
+      "spawn_rate": 2,
+      "duracion": "90s",
+      "tope_turnos": 40,
+      "prefijo_csv": "nivel_02u",
+      "codigo_salida_locust": 0,
+      "segundos_reales": 90.9,
+      "comando": "C:\\Users\\Sistemas\\Desktop\\consulta-medica-main\\backend\\.venv\\Scripts\\python.exe -m locust -f pruebas_validacion_final\\07_carga\\locust\\locustfile.py --headless -u 2 -r 2 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_02u --csv-full-history --html pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_02u.html --only-summary --loglevel INFO"
+    },
+    {
+      "usuarios": 4,
+      "spawn_rate": 4,
+      "duracion": "90s",
+      "tope_turnos": 70,
+      "prefijo_csv": "nivel_04u",
+      "codigo_salida_locust": 1,
+      "segundos_reales": 90.9,
+      "comando": "C:\\Users\\Sistemas\\Desktop\\consulta-medica-main\\backend\\.venv\\Scripts\\python.exe -m locust -f pruebas_validacion_final\\07_carga\\locust\\locustfile.py --headless -u 4 -r 4 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_04u --csv-full-history --html pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_04u.html --only-summary --loglevel INFO"
+    },
+    {
+      "usuarios": 8,
+      "spawn_rate": 8,
+      "duracion": "90s",
+      "tope_turnos": 100,
+      "prefijo_csv": "nivel_08u",
+      "codigo_salida_locust": 1,
+      "segundos_reales": 90.9,
+      "comando": "C:\\Users\\Sistemas\\Desktop\\consulta-medica-main\\backend\\.venv\\Scripts\\python.exe -m locust -f pruebas_validacion_final\\07_carga\\locust\\locustfile.py --headless -u 8 -r 8 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_08u --csv-full-history --html pruebas_validacion_final\\07_carga\\resultados\\locust_20261216\\nivel_08u.html --only-summary --loglevel INFO"
+    }
+  ],
+  "estado_antes": {
+    "api_status": {
+      "caseConfigured": true,
+      "caseStore": "local",
+      "availableCases": 43,
+      "casesBySpecialty": {
+        "medicina_interna": 8,
+        "pediatria": 8,
+        "ginecologia_obstetricia": 8,
+        "cirugia_general": 8,
+        "emergencias": 11
+      }
+    },
+    "ai_status": {
+      "topology": "star",
+      "orchestration": "langgraph-stategraph",
+      "decision_router": "deterministic",
+      "disclosure_policy": "reveal-policy-minimum-privilege",
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "synthetic_case_data": false,
+      "synthetic_exam_data": false,
+      "rag_connected": false,
+      "retrieval_mode": "deterministic-case-fallback",
+      "session_store": "memoria",
+      "langsmith_enabled": false,
+      "agents": [
+        "medico_asistente",
+        "paciente",
+        "laboratorio",
+        "radiologia",
+        "especialista"
+      ],
+      "gateway": [
+        {
+          "name": "groq-1",
+          "model": "openai/gpt-oss-20b",
+          "available": true
+        },
+        {
+          "name": "groq-2",
+          "model": "openai/gpt-oss-20b",
+          "available": true
+        },
+        {
+          "name": "groq-3",
+          "model": "openai/gpt-oss-20b",
+          "available": true
+        }
+      ]
+    }
+  },
+  "estado_despues": {
+    "ai_status": {
+      "topology": "star",
+      "orchestration": "langgraph-stategraph",
+      "decision_router": "deterministic",
+      "disclosure_policy": "reveal-policy-minimum-privilege",
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "synthetic_case_data": false,
+      "synthetic_exam_data": false,
+      "rag_connected": false,
+      "retrieval_mode": "deterministic-case-fallback",
+      "session_store": "memoria",
+      "langsmith_enabled": false,
+      "agents": [
+        "medico_asistente",
+        "paciente",
+        "laboratorio",
+        "radiologia",
+        "especialista"
+      ],
+      "gateway": [
+        {
+          "name": "groq-1",
+          "model": "openai/gpt-oss-20b",
+          "available": false
+        },
+        {
+          "name": "groq-2",
+          "model": "openai/gpt-oss-20b",
+          "available": false
+        },
+        {
+          "name": "groq-3",
+          "model": "openai/gpt-oss-20b",
+          "available": false
+        }
+      ]
+    }
+  }
+}

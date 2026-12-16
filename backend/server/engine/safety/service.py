@@ -54,7 +54,17 @@ _NEGACION_ALERGIA = re.compile(
 # Conectores que abren una cláusula nueva: «No es alérgico a la penicilina, pero sí a las tetraciclinas».
 _CONECTOR_ADVERSATIVO = re.compile(r"\b(?:pero|aunque|sin embargo|excepto|salvo|a excepcion de)\b")
 # Palabras que muestran que la cláusula habla de una alergia o reacción y no de un fármaco que se tolera.
-_REACCION = re.compile(r"\b(?:alergi\w*|anafila\w*|reaccion\w*|urticaria|ronchas|hipersensib\w*|intoleran\w*)\b")
+_REACCION = re.compile(
+    r"\b(?:alergi\w*|anafila\w*|reaccion\w*|urticaria|ronchas|hipersensib\w*|intoleran\w*|broncoespasm\w*"
+    r"|angioedema|edema|exantema|rash|prurito|sarpullido|erupcion\w*|shock|le (?:provoca|produce|causa|dio|da))\b"
+)
+# Negación escrita después del fármaco: «Alergia a la penicilina negada por la madre», «… descartada».
+_NEGACION_POSTERIOR = re.compile(
+    r"\b(?:negad[ao]s?|descartad[ao]s?|no (?:confirmad|comprobad|demostrad)[ao]s?"
+    r"|no le (?:provoca|produce|causa|da|dio|ha dado)|sin (?:reaccion\w*|problemas))\b"
+)
+# Tolerancia escrita antes del fármaco: «tolera bien la aspirina». Solo alcanza al fármaco que sigue.
+_TOLERA = re.compile(r"\btolera\w*\b")
 
 
 def _clausulas(texto: str) -> list[tuple[str, bool]]:
@@ -65,7 +75,8 @@ def _clausulas(texto: str) -> list[tuple[str, bool]]:
     enumeración.
     """
     partes: list[tuple[str, bool]] = []
-    for oracion in re.split(r"[.;:!?\n]+", texto):
+    # Los dos puntos no cortan la cláusula: en «Alergias: penicilina» el rótulo es lo que indica la alergia.
+    for oracion in re.split(r"[.;!?\n]+", texto):
         trozos = _CONECTOR_ADVERSATIVO.split(normalize(oracion))
         partes.extend((trozo, i > 0) for i, trozo in enumerate(trozos) if trozo.strip())
     return partes
@@ -88,9 +99,16 @@ def _anamnesis_allergy_terms(on_request: list[dict]) -> set[str]:
             if not (tras_conector or _REACCION.search(clausula)):
                 continue
             text = f" {clausula} "
-            for term in lexicon:
-                index = text.find(f" {term} ")
-                if index >= 0 and not _NEGACION_ALERGIA.search(text[:index]):
+            # Posición de cada fármaco: la tolerancia previa y la negación posterior solo alcanzan el tramo
+            # entre ese fármaco y sus vecinos («Alérgico a la penicilina, tolera el paracetamol»).
+            hallados = sorted((i, i + len(term) + 1, term) for term in lexicon
+                              if (i := text.find(f" {term} ")) >= 0)
+            for n, (inicio, fin, term) in enumerate(hallados):
+                previo = hallados[n - 1][1] if n else 0
+                siguiente = hallados[n + 1][0] if n + 1 < len(hallados) else len(text)
+                if _NEGACION_ALERGIA.search(text[:inicio]) or _TOLERA.search(text[previo:inicio]):
+                    continue
+                if not _NEGACION_POSTERIOR.search(text[fin:siguiente]):
                     terms |= expandir(term, incluir_cabeza=True)
     return terms
 

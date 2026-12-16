@@ -16,6 +16,12 @@ CLASES: dict[str, frozenset[str]] = {
     "fibrinoliticos": frozenset({"alteplasa", "tenecteplasa", "reteplasa", "estreptoquinasa", "uroquinasa"}),
     "penicilinas": frozenset({"penicilina", "amoxicilina", "ampicilina", "piperacilina", "dicloxacilina",
                               "oxacilina", "bencilpenicilina"}),
+    # Clases agregadas el 16/12/2026 (DEF-041): frecuentes en alergias de la anamnesis de casos importados.
+    "aines": frozenset({"ibuprofeno", "naproxeno", "diclofenaco", "ketorolaco", "ketoprofeno", "indometacina",
+                        "meloxicam", "piroxicam", "celecoxib", "aspirina", "acido acetilsalicilico"}),
+    "cefalosporinas": frozenset({"cefalexina", "cefazolina", "cefuroxima", "ceftriaxona", "cefotaxima",
+                                 "ceftazidima", "cefepima", "cefadroxilo"}),
+    "sulfonamidas": frozenset({"sulfametoxazol", "cotrimoxazol", "trimetoprim sulfametoxazol", "sulfadiazina"}),
 }
 
 # Nombres equivalentes de un mismo fármaco o clase.
@@ -24,6 +30,9 @@ SINONIMOS: dict[str, frozenset[str]] = {
     "acido acetilsalicilico": frozenset({"aspirina"}),
     "fibrinoliticos": frozenset({"tromboliticos"}),
     "tromboliticos": frozenset({"fibrinoliticos"}),
+    "aines": frozenset({"antiinflamatorios no esteroideos", "antiinflamatorio no esteroideo"}),
+    "sulfonamidas": frozenset({"sulfas"}),
+    "sulfas": frozenset({"sulfonamidas"}),
 }
 
 # Un fármaco que da nombre a su clase: la alergia a «penicilina» abarca a todas las penicilinas.

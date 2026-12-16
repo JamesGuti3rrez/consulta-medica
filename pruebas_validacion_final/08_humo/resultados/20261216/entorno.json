@@ -1,0 +1,18 @@
+{
+  "servidor": "uvicorn server.main:app --host 127.0.0.1 --port <puerto libre> (cwd backend)",
+  "variables": {
+    "CASE_STORE": "local",
+    "SESSION_STORE": "memoria",
+    "RAG_BACKEND": "local",
+    "RAG_EMBEDDED": "false",
+    "RAG_SERVICE_URL": "",
+    "GROQ_API_KEYS": "",
+    "SUPABASE_URL": "",
+    "LANGSMITH_TRACING": "false",
+    "HISTORIAL_ALUMNOS": "false",
+    "SYNTHETIC_CASE_DATA": "false",
+    "SYNTHETIC_EXAM_DATA": "false"
+  },
+  "llamadas_externas": false,
+  "nota": "Perfil aislado que fijan humo.cjs y navegador_humo.cjs; los valores vacíos anulan el .env."
+}

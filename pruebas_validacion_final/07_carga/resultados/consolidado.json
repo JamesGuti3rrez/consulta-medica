@@ -1,0 +1,111 @@
+{
+  "fuente": [
+    "carga_resumen_validacion_final_r1.csv",
+    "carga_resumen_validacion_final_r2.csv",
+    "carga_resumen_validacion_final_r3.csv"
+  ],
+  "corrida": "09/12/2026 · arnés TA-024 (httpx + asyncio) · modelo sustituido por reglas",
+  "total": {
+    "turnos_enviados": 225,
+    "turnos_ok": 225,
+    "errores": 0,
+    "tasa_error_ic95": [
+      0.0,
+      0.0168
+    ]
+  },
+  "niveles": [
+    {
+      "concurrencia": 1,
+      "repeticiones": 3,
+      "turnos_enviados": 15,
+      "turnos_ok": 15,
+      "errores": 0,
+      "tasa_error_ic95": [
+        0.0,
+        0.2039
+      ],
+      "lat_p50_ms_rango": [
+        42.8,
+        44.5
+      ],
+      "lat_p95_ms_rango": [
+        44.7,
+        59.8
+      ],
+      "turnos_min_rango": [
+        1014.01,
+        1146.1
+      ]
+    },
+    {
+      "concurrencia": 2,
+      "repeticiones": 3,
+      "turnos_enviados": 30,
+      "turnos_ok": 30,
+      "errores": 0,
+      "tasa_error_ic95": [
+        0.0,
+        0.1135
+      ],
+      "lat_p50_ms_rango": [
+        94.8,
+        97.2
+      ],
+      "lat_p95_ms_rango": [
+        98.3,
+        105.0
+      ],
+      "turnos_min_rango": [
+        1160.49,
+        1193.07
+      ]
+    },
+    {
+      "concurrencia": 4,
+      "repeticiones": 3,
+      "turnos_enviados": 60,
+      "turnos_ok": 60,
+      "errores": 0,
+      "tasa_error_ic95": [
+        0.0,
+        0.0602
+      ],
+      "lat_p50_ms_rango": [
+        165.6,
+        177.1
+      ],
+      "lat_p95_ms_rango": [
+        192.7,
+        205.9
+      ],
+      "turnos_min_rango": [
+        1267.26,
+        1343.57
+      ]
+    },
+    {
+      "concurrencia": 8,
+      "repeticiones": 3,
+      "turnos_enviados": 120,
+      "turnos_ok": 120,
+      "errores": 0,
+      "tasa_error_ic95": [
+        0.0,
+        0.031
+      ],
+      "lat_p50_ms_rango": [
+        351.2,
+        385.8
+      ],
+      "lat_p95_ms_rango": [
+        433.6,
+        496.5
+      ],
+      "turnos_min_rango": [
+        1148.33,
+        1262.54
+      ]
+    }
+  ]
+}

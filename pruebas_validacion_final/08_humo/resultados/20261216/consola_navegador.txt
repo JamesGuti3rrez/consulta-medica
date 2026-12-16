@@ -1,0 +1,6 @@
+Recorrido de humo en Chromium · 20261216T193254Z
+PASA  NV-01 · Chromium · abrir portada · HTTP 200; título: Consulta Médica Virtual | Simulador Clínico · 1393 ms
+PASA  NV-02 · Chromium · iniciar consulta CIR-005 · POST /api/ai/sessions HTTP 200; estado «Tu turno»; ficha: Martín Rojas · 4380 ms
+PASA  NV-03 · Chromium · enviar un turno por el micrófono · POST /message HTTP 200; filas de chat 4→6 · 2332 ms
+PASA  NV-04 · Sin errores de JavaScript · 0 errores · 0 ms
+Resumen: 4/4 pasos aprobados; evidencia en pruebas_validacion_final\08_humo\resultados\20261216

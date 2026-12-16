@@ -1,0 +1,18 @@
+
+> consulta-medica@1.0.0 test:smoke
+> node pruebas/48_humo/humo.cjs
+
+Paciente Virtual Adaptativo · Prueba de humo · 20261216T193246Z
+Perfil aislado: catálogo local, sesiones en memoria, sin llamadas a Groq/Supabase.
+PASA  HM-00 · Backend local disponible en http://127.0.0.1:50342 · 2103.62 ms
+PASA  HM-01 · HTTP 200 · 8.03 ms
+PASA  HM-02 · HTTP 200 · 498.96 ms
+PASA  HM-03 · HTTP 200 · 30.91 ms
+PASA  HM-04 · HTTP 200 · 2.64 ms
+PASA  HM-05 · HTTP 200 · 41.23 ms
+PASA  HM-06 · HTTP 200 · 494.43 ms
+PASA  HM-07 · HTTP 200 · 13.23 ms
+PASA  HM-08 · HTTP 200 · 2.66 ms
+PASA  HM-09 · HTTP 200 · 34.91 ms
+PASA  HM-10 · Portada visible; título: Consulta Médica Virtual | Simulador Clínico; errores JS: 0 · 3794.65 ms
+Resumen: 11/11 aprobadas; evidencia en pruebas\48_humo\resultados\20261216T193246Z

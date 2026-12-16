@@ -51,7 +51,7 @@ if (task === 'setup') {
   run(venvPython, ['scripts/import_cases.py', ...process.argv.slice(3)]);
 } else if (task === 'test-cases') {
   if (!existsSync(venvPython)) {
-    console.error('Falta el entorno de Python. Ejecuta: npm run setup -- --extras dev');
+    console.error('Falta el entorno de Python. Ejecuta: npm install y luego npm run setup -- --extras dev,evals');
     process.exit(1);
   }
   run(venvPython, ['-m', 'pytest', '-q',
@@ -72,7 +72,7 @@ if (task === 'setup') {
   });
 } else if (task === 'coverage') {
   if (!existsSync(venvPython)) {
-    console.error('Falta el entorno de Python. Ejecuta: npm run setup -- --extras dev');
+    console.error('Falta el entorno de Python. Ejecuta: npm install y luego npm run setup -- --extras dev,evals');
     process.exit(1);
   }
   run(venvPython, ['../pruebas/42_cobertura/correr_cobertura.py'], {

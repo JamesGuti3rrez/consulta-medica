@@ -67,6 +67,22 @@ imagen original mientras el servidor está en marcha, vuelve a ejecutar `npm run
 La aplicación entrega las páginas desde `frontend/public/`; el backend de `backend/server/` atiende
 las rutas `/api`.
 
+## Pruebas del backend
+
+Desde la raíz de un clon limpio (no hace falta `.env` ni claves: las pruebas no llaman a Groq,
+Supabase ni LangSmith):
+
+```powershell
+npm install                              # Node 18+; instala PGlite, el PostgreSQL local de tests/groups
+npm run setup -- --extras dev,evals      # crea backend/.venv con pytest, pytest-cov y RAGAS
+npm run test:coverage                    # suite completa con cobertura; salida en pruebas/42_cobertura/resultados/
+```
+
+Los tres pasos son necesarios para la cifra completa. Sin `npm install`, las 15 pruebas de `tests/groups`
+que levantan PostgreSQL se omiten (`SKIPPED ... Requiere npm install`); sin el extra `evals`, se omiten 6
+pruebas de RAGAS (`could not import 'ragas'`). Las 3 pruebas marcadas `vivo` de `tests/security` se
+deseleccionan siempre: van contra el servidor publicado.
+
 ## Comandos del frontend
 
 | Comando | Qué hace |
@@ -100,3 +116,19 @@ ejecutar `npm run build:css` cuando cambien las clases Tailwind.
 Los profesores y administrativos pueden importar JSON o Excel, consultar el catálogo por especialidad
 y revisar las evidencias de Supabase pgvector en `/docente.html`.
 Activación, formatos y permisos: [guía del panel docente](docs/development/panel_docente.md).
+
+## Cliente Android
+
+El cliente Android (WebView) se desarrolló en otro equipo y su código no está en este repositorio.
+Reutiliza la misma interfaz web y la misma API; no contiene backend ni claves.
+
+## Licencias
+
+- Código: [MIT](LICENSE).
+- Datos de `data/`: [CC BY 4.0](data/LICENSE.md). Los casos derivados de MedQA conservan la licencia MIT
+  de su fuente.
+
+## Versión evaluada
+
+La versión evaluada en el examen final es la release etiquetada `v1.0.0`. Las cifras de las pruebas en el
+informe técnico corresponden a ese commit.

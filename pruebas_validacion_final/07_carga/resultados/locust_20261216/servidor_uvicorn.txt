@@ -1,0 +1,421 @@
+INFO:     Started server process [23880]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:58534 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58535 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58549 - "GET /api/ai/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58560 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58560 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58560 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58729 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59073 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59073 - "GET /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59073 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60048 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/5dd034a7-45ac-46ae-9b3c-a68484514bdd/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/f47a8053-c2d5-4627-8a15-c7f4066b4905/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/ae62a29a-48de-448b-acaa-1bf44f9a8c82/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/ae62a29a-48de-448b-acaa-1bf44f9a8c82/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "POST /api/ai/sessions/ae62a29a-48de-448b-acaa-1bf44f9a8c82/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60323 - "GET /api/ai/sessions/ae62a29a-48de-448b-acaa-1bf44f9a8c82/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64371 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64371 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64372 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64372 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64371 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64371 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "GET /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64536 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64536 - "GET /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64536 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64785 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "GET /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions/f41d2f6c-e36d-4ed6-9231-14ff678bde93/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "GET /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "POST /api/ai/sessions/15c3a9cf-48d4-4fb1-b649-5820c6048c89/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64433 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64952 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49461 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65291 - "GET /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49461 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49461 - "GET /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49575 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "GET /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/06960eb6-be70-4886-bc1b-181304e348f0/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "GET /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "POST /api/ai/sessions/5b826000-cdc1-472e-9ccf-57a61c2f358a/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49611 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/5b707685-ae42-4d8b-ad31-852d9dc86c8e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49722 - "POST /api/ai/sessions/f68d3bb6-313d-4476-854e-ac42c8cb30ac/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49565 - "POST /api/ai/sessions/5b707685-ae42-4d8b-ad31-852d9dc86c8e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49722 - "POST /api/ai/sessions/f68d3bb6-313d-4476-854e-ac42c8cb30ac/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49797 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49797 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49795 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49795 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49795 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49795 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49796 - "GET /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49794 - "GET /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "GET /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "GET /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49889 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49893 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49893 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "GET /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49824 - "POST /api/ai/sessions/12f0b179-0bc7-48e7-bb23-19c9785a2f21/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49893 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49893 - "GET /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49893 - "POST /api/ai/sessions/e373eda1-6184-479e-ba39-72f6aa995c49/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "GET /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "POST /api/ai/sessions/61a279ec-5fa9-4c79-837b-746a970b26b4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "GET /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /api/ai/sessions/47daf79b-6e09-407d-a48a-e5fca76e09d6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49902 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49911 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49911 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49912 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49912 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49913 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49913 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49915 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49921 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49924 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49915 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49921 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49924 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:49915 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:49915 - "GET /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "GET /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "GET /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49924 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49924 - "GET /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49915 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49915 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49942 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "GET /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions/b9dfb582-cf27-471d-8546-9cfc5aa40b9e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "GET /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/f3748dc0-463b-4bf1-ae3f-d5d6fd27f445/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "GET /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/9b1b539f-72bb-445a-b4ec-3bf1d95ad3e3/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "GET /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /api/ai/sessions/e96e9f07-92cd-434b-9d3b-88947ba5b951/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions/e34955e9-11d7-4803-8b4d-ba7b6445c7fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/1971713b-a86c-4963-958b-952a9204eca6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49946 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/28bba878-503d-460a-8920-488e95f760ff/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions/e34955e9-11d7-4803-8b4d-ba7b6445c7fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49933 - "POST /api/ai/sessions/1971713b-a86c-4963-958b-952a9204eca6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49980 - "POST /api/ai/sessions/59a48c78-d967-47ea-99b0-e6bbf7394e08/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49918 - "POST /api/ai/sessions/28bba878-503d-460a-8920-488e95f760ff/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "POST /api/ai/sessions/e34955e9-11d7-4803-8b4d-ba7b6445c7fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49945 - "GET /api/ai/sessions/e34955e9-11d7-4803-8b4d-ba7b6445c7fd/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50082 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50085 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50087 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50085 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50081 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50088 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50087 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50086 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50081 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50086 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50082 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50085 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50087 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50096 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50098 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50099 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50110 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50109 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50099 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "GET /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50083 - "GET /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50105 - "GET /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50099 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50099 - "GET /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "GET /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "GET /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50129 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50129 - "GET /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50130 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50130 - "GET /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50134 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50084 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50099 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50130 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 503 Service Unavailable
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50134 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50156 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "GET /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50154 - "POST /api/ai/sessions/890a8536-1f15-41ff-b38c-454f27dde6fd/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "POST /api/ai/sessions/90e09785-67f7-46e6-84ec-822027767802/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "POST /api/ai/sessions/25c14446-ba3d-4288-8f33-f903a3d13fe0/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "GET /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/56096de1-8a72-4166-b454-a66702c8e3b6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "GET /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50115 - "POST /api/ai/sessions/33c77841-a348-4b27-bfb2-9cac667ba795/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "GET /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50138 - "POST /api/ai/sessions/dc7babc3-c012-4c89-bc52-85a4918d8f59/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "GET /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions/6dc2eff3-3c32-4eaf-9d39-2b1646bbe302/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50158 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50158 - "GET /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50158 - "POST /api/ai/sessions/17e5cd1f-4f69-4b16-9094-71cc01901302/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50153 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50161 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50161 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50162 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50162 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50157 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50114 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50167 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50167 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50168 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50149 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50162 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50161 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50167 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50185 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50186 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50190 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50161 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50185 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50185 - "GET /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50167 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 503 Service Unavailable
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50186 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50186 - "GET /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50159 - "GET /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50233 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50233 - "GET /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50199 - "GET /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50202 - "GET /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50161 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50161 - "GET /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/events HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50185 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50186 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 503 Service Unavailable
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50254 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50254 - "GET /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50185 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50263 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50186 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 200 OK
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50272 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 503 Service Unavailable
+[llm] proveedor_no_disponible
+INFO:     127.0.0.1:50254 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 503 Service Unavailable
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "POST /api/ai/sessions/ae6ec8f0-73de-4c17-9e3e-4355fdded478/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50254 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "GET /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50283 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50159 - "POST /api/ai/sessions/80424711-8f62-40b6-a01e-7d9ea9e1ad3a/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "GET /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "POST /api/ai/sessions/abe10271-8d18-4cd0-b1f2-55d4ef16bfa7/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50202 - "GET /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50202 - "POST /api/ai/sessions/31ad7a3a-c150-43f2-8dce-c56531b4f0cf/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "GET /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/0ac86070-9206-4028-a0c2-45117819005f/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50254 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50254 - "GET /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50254 - "POST /api/ai/sessions/0bc68467-03cd-4f5c-9c34-f95cc2e95915/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "GET /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "POST /api/ai/sessions/25d39e58-d949-4f02-bc2f-d97d982a4f64/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50284 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "GET /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "POST /api/ai/sessions/fd9082e5-00fe-42bd-be8f-2d71fd943d1e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50289 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50289 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50285 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "POST /api/ai/sessions/43a08c3b-2058-414c-913f-ab3518f430a1/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50295 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50295 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "GET /api/caso HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50288 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/1818ccce-be9f-4613-a88c-3482cb85c3fd/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "GET /api/ai/sessions/1818ccce-be9f-4613-a88c-3482cb85c3fd/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50199 - "POST /api/ai/sessions/1818ccce-be9f-4613-a88c-3482cb85c3fd/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50289 - "POST /api/ai/sessions/ea6a4670-e039-4cf6-982d-0d9f9cde6768/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50289 - "GET /api/ai/sessions/ea6a4670-e039-4cf6-982d-0d9f9cde6768/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50289 - "POST /api/ai/sessions/ea6a4670-e039-4cf6-982d-0d9f9cde6768/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50300 - "POST /api/ai/sessions/6e11a32a-ab4b-4685-a183-50a2fa9f7503/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50300 - "GET /api/ai/sessions/6e11a32a-ab4b-4685-a183-50a2fa9f7503/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50300 - "POST /api/ai/sessions/6e11a32a-ab4b-4685-a183-50a2fa9f7503/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "POST /api/ai/sessions/9204040a-bf2b-4038-86c9-51bd584cc291/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "GET /api/ai/sessions/9204040a-bf2b-4038-86c9-51bd584cc291/events HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50291 - "POST /api/ai/sessions/9204040a-bf2b-4038-86c9-51bd584cc291/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50280 - "POST /api/ai/sessions/43a08c3b-2058-414c-913f-ab3518f430a1/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50314 - "GET /api/ai/status HTTP/1.1" 200 OK
