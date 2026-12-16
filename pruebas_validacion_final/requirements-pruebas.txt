@@ -1,0 +1,18 @@
+# Dependencias extra para ejecutar las pruebas de pruebas_validacion_final (además de backend/.venv).
+# Instalar con: backend/.venv/Scripts/python.exe -m pip install -r pruebas_validacion_final/requirements-pruebas.txt
+
+# 07_carga · prueba de carga con Locust (locustfile.py, ejecutar_locust.py, analizar_locust.py)
+locust>=2.48,<3
+matplotlib>=3.9,<4
+python-dotenv>=1.0
+
+# 01_funcional/ejecucion_excel_20261216 y 09_e2e/selenium_20261216 · Selenium con video (corrida del 16/12/2026)
+selenium==4.55.0
+imageio-ffmpeg==0.8.2
+websocket-client==1.9.2
+pillow==11.3.0
+psutil==7.2.2
+openpyxl==3.1.5
+requests==2.34.2
+locust==2.48.0
+python-dotenv==1.2.3

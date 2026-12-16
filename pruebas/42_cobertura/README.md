@@ -14,6 +14,8 @@ Se ejecutan todas las suites del backend midiendo qué líneas del código se re
 **Cómo ejecutarla** (desde la raíz del repositorio):
 
 ~~~powershell
+npm install                              # PGlite para tests/groups
+npm run setup -- --extras dev,evals      # entorno Python nuevo con pytest-cov y RAGAS
 npm run test:coverage
 ~~~
 

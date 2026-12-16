@@ -10,13 +10,17 @@ Desde la raíz del repositorio:
 
 ```bash
 cd backend
-node scripts/python.mjs setup --extras pipeline,dev
+node scripts/python.mjs setup --extras pipeline,dev,evals
 ```
 
 Eso crea el entorno virtual y instala `project.dependencies` junto con los extras opcionales definidos en `backend/pyproject.toml`:
 
 - `pipeline`: dependencias de validación y preparación de datos (`jsonschema`)
-- `dev`: dependencias de desarrollo y evidencia (`pytest`, `pygments`, `pillow`)
+- `dev`: dependencias de desarrollo y evidencia (`pytest`, `pytest-cov`, `pygments`, `pillow`)
+- `evals`: RAGAS y sus dependencias; sin este extra se omiten 6 pruebas de `tests/rag`
+
+Las pruebas de `tests/groups` necesitan además `npm install` en la raíz (PostgreSQL local con PGlite).
+Comandos completos para correr la suite: sección «Pruebas del backend» del [README](../../README.md).
 
 Si solo necesitas la base del servidor, basta con:
 

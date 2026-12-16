@@ -1,0 +1,51 @@
+[2026-12-16T19:32:55.812Z] servidor INFO:     Started server process [12236]
+[2026-12-16T19:32:55.813Z] servidor INFO:     Waiting for application startup.
+[2026-12-16T19:32:55.813Z] servidor INFO:     Application startup complete.
+[2026-12-16T19:32:55.813Z] servidor INFO:     Uvicorn running on http://127.0.0.1:50368 (Press CTRL+C to quit)
+[2026-12-16T19:32:56.804Z] servidor INFO:     127.0.0.1:50378 - "GET /api/status HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.951Z] servidor INFO:     127.0.0.1:50379 - "GET / HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.963Z] servidor INFO:     127.0.0.1:50379 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.968Z] servidor INFO:     127.0.0.1:50380 - "GET /css/styles.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.971Z] servidor INFO:     127.0.0.1:50382 - "GET /css/perfil.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.971Z] servidor INFO:     127.0.0.1:50381 - "GET /css/landing.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.972Z] servidor INFO:     127.0.0.1:50383 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.972Z] servidor INFO:     127.0.0.1:50384 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.975Z] servidor INFO:     127.0.0.1:50379 - "GET /js/auth.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.980Z] servidor INFO:     127.0.0.1:50380 - "GET /js/perfil.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:56.980Z] servidor INFO:     127.0.0.1:50382 - "GET /js/landing.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:57.192Z] servidor INFO:     127.0.0.1:50382 - "GET /api/config HTTP/1.1" 200 OK
+[2026-12-16T19:32:57.194Z] HTTP 200 GET /api/config
+[2026-12-16T19:32:58.344Z] servidor INFO:     127.0.0.1:50382 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.355Z] servidor INFO:     127.0.0.1:50382 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+[2026-12-16T19:32:58.360Z] servidor INFO:     127.0.0.1:50383 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.361Z] servidor INFO:     127.0.0.1:50380 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.395Z] servidor INFO:     127.0.0.1:50382 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+[2026-12-16T19:32:58.395Z] servidor INFO:     127.0.0.1:50379 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.396Z] servidor INFO:     127.0.0.1:50384 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+[2026-12-16T19:32:58.399Z] servidor INFO:     127.0.0.1:50384 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+[2026-12-16T19:32:58.399Z] servidor INFO:     127.0.0.1:50379 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+[2026-12-16T19:32:58.402Z] servidor INFO:     127.0.0.1:50384 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.403Z] servidor INFO:     127.0.0.1:50379 - "GET /js/labios.js HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.495Z] servidor INFO:     127.0.0.1:50384 - "GET /api/config HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.505Z] HTTP 200 GET /api/config
+[2026-12-16T19:32:58.507Z] servidor INFO:     127.0.0.1:50384 - "GET /api/voz/estado HTTP/1.1" 200 OK
+[2026-12-16T19:32:58.508Z] HTTP 200 GET /api/voz/estado
+[2026-12-16T19:32:59.026Z] servidor INFO:     127.0.0.1:50379 - "GET /api/status HTTP/1.1" 200 OK
+[2026-12-16T19:32:59.028Z] HTTP 200 GET /api/status
+[2026-12-16T19:32:59.733Z] servidor INFO:     127.0.0.1:50380 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:59.734Z] servidor INFO:     127.0.0.1:50384 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:59.734Z] servidor INFO:     127.0.0.1:50382 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:59.743Z] servidor INFO:     127.0.0.1:50383 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+[2026-12-16T19:32:59.744Z] servidor INFO:     127.0.0.1:50381 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.309Z] servidor INFO:     127.0.0.1:50379 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.311Z] HTTP 200 GET /api/caso
+[2026-12-16T19:33:00.318Z] servidor INFO:     127.0.0.1:50379 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.321Z] servidor INFO:     127.0.0.1:50380 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.322Z] servidor INFO:     127.0.0.1:50382 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.324Z] servidor INFO:     127.0.0.1:50381 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.324Z] servidor INFO:     127.0.0.1:50383 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.324Z] servidor INFO:     127.0.0.1:50384 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.371Z] servidor INFO:     127.0.0.1:50379 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+[2026-12-16T19:33:00.373Z] HTTP 200 POST /api/ai/sessions
+[2026-12-16T19:33:03.734Z] servidor INFO:     127.0.0.1:50379 - "POST /api/ai/sessions/8f0b604b-bbe9-42cb-8d6c-05e4bf331ad0/message HTTP/1.1" 200 OK
+[2026-12-16T19:33:03.735Z] HTTP 200 POST /api/ai/sessions/8f0b604b-bbe9-42cb-8d6c-05e4bf331ad0/message

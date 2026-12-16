@@ -55,3 +55,30 @@ def test_avatar_keeps_case_vitals_and_records_alerts_without_simulating_complica
     assert updated["gesture"] == "thinking"
     assert updated["alerts"] == [alert]
     assert updated["complications"] == []
+
+
+# Tabla completa de transiciones (grafo de estados de caja blanca, T01–T21): cada fase × cada intención.
+# El oráculo está escrito a mano, no derivado del código: A=anamnesis, E=exámenes, H=hipótesis, D=diagnóstico.
+_P, _A, _E, _H, _D, _C, _F = (SessionPhase.PRESENTACION, SessionPhase.ANAMNESIS, SessionPhase.EXAMENES,
+                              SessionPhase.HIPOTESIS, SessionPhase.DIAGNOSTICO, SessionPhase.CIERRE,
+                              SessionPhase.FINALIZADA)
+_DESTINO_ESPERADO = {
+    #                ask_patient ask_assistant examine lab radiology specialist hypothesis diagnosis treatment finish
+    _P: (_A, _A, _A, _E, _E, _E, _H, _D, _D, _C),
+    _A: (_A, _A, _A, _E, _E, _E, _H, _D, _D, _C),
+    _E: (_E, _E, _E, _E, _E, _E, _H, _D, _D, _C),
+    _H: (_H, _H, _H, _H, _H, _H, _H, _D, _D, _C),
+    _D: (_D, _D, _D, _D, _D, _D, _D, _D, _D, _C),
+    _C: (_C,) * 10,
+    _F: (_F,) * 10,
+}
+_INTENCIONES = (Intent.ASK_PATIENT, Intent.ASK_ASSISTANT, Intent.EXAMINE, Intent.REQUEST_LAB,
+                Intent.REQUEST_RADIOLOGY, Intent.REQUEST_SPECIALIST, Intent.PROPOSE_HYPOTHESIS,
+                Intent.PROPOSE_DIAGNOSIS, Intent.PROPOSE_TREATMENT, Intent.FINISH)
+
+
+@pytest.mark.parametrize("fase", list(_DESTINO_ESPERADO), ids=lambda fase: fase.value)
+@pytest.mark.parametrize("intencion", _INTENCIONES, ids=lambda intencion: intencion.value)
+def test_every_phase_and_intent_follows_the_state_graph(fase, intencion):
+    esperado = _DESTINO_ESPERADO[fase][_INTENCIONES.index(intencion)]
+    assert ClinicalStateMachine().advance(fase, intencion) == esperado

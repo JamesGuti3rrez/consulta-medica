@@ -92,3 +92,14 @@ def test_reporte_ajeno_e_inexistente():
     assert ajeno.status_code == 404
     assert (inexistente.status_code, inexistente.text) == (ajeno.status_code, ajeno.text)
     assert client.get(f"/api/ai/sessions/{sid}/report").status_code == 401
+
+
+def test_cerrar_desde_la_fase_de_hipotesis_finaliza_la_consulta():
+    # Grafo de estados de caja blanca, T25: HIPOTESIS --POST /finish--> FINALIZADA.
+    sid, headers = _guest()
+    respuesta = client.post(f"/api/ai/sessions/{sid}/message",
+                            json={"message": "Mi hipótesis diagnóstica es migraña."}, headers=headers)
+    assert respuesta.status_code == 200, respuesta.text
+    assert respuesta.json()["session"]["phase"] == "hipotesis"
+    finished = _finish(sid, headers)
+    assert finished["phase"] == "finalizada"

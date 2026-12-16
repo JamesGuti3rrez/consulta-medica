@@ -1,0 +1,25 @@
+INFO:     Started server process [24112]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:50342 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50353 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50354 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50353 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50354 - "GET /api/ai/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50353 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50354 - "GET /api/openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50353 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50354 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50353 - "GET /api/ai/sessions/dd5fc59c-7afc-436e-8599-a3208ed30ae7 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50354 - "POST /api/ai/sessions/dd5fc59c-7afc-436e-8599-a3208ed30ae7/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50355 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50355 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50356 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50358 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50357 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50359 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50360 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50355 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50358 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50356 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50356 - "GET /api/config HTTP/1.1" 200 OK

@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import replace
 import os
 from pathlib import Path
+import shutil
 import socket
 import subprocess
 import time
@@ -20,10 +21,18 @@ from server.main import app
 from server.orchestration.supabase_store import SupabaseSessionStore
 
 ROOT=Path(__file__).resolve().parents[3]
+PGLITE=ROOT/'node_modules'/'@electric-sql'/'pglite'
 
 
 @pytest.fixture(scope='module')
 def sql_server():
+    # Estas pruebas levantan PostgreSQL (PGlite) con Node; sin `npm install` en la raíz no hay motor.
+    # Se omiten con el motivo a la vista en lugar de contarse como errores de la suite.
+    if shutil.which('node') is None:
+        pytest.skip('Requiere Node.js 18+ en el PATH para levantar PostgreSQL de pruebas (pruebas/HU-014).')
+    if not PGLITE.is_dir():
+        pytest.skip('Requiere `npm install` en la raíz del repositorio (@electric-sql/pglite) '
+                    'para levantar PostgreSQL de pruebas (pruebas/HU-014).')
     with socket.socket() as sock:
         sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
     env={**os.environ,'HU014_SQL_PORT':str(port)}

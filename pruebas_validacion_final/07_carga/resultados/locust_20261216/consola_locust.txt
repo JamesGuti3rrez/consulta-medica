@@ -1,0 +1,140 @@
+Paciente Virtual Adaptativo · Prueba de carga con Locust · 2026-12-16T14:23:03-05:00
+Servidor local http://127.0.0.1:58534 · perfil {"CASE_STORE": "local", "SESSION_STORE": "memoria", "RAG_BACKEND": "local", "RAG_EMBEDDED": "false", "RAG_SERVICE_URL": "", "LANGSMITH_TRACING": "false", "LANGSMITH_TRACING_V2": "false", "LANGCHAIN_TRACING": "false", "LANGCHAIN_TRACING_V2": "false", "SUPABASE_URL": "", "SUPABASE_PUBLISHABLE_KEY": "", "SUPABASE_SECRET_KEY": "", "HISTORIAL_ALUMNOS": "false", "SYNTHETIC_CASE_DATA": "false", "SYNTHETIC_EXAM_DATA": "false", "TTS_PROVIDER": ""} · claves Groq: 3
+Servidor listo: llm_mode=groq-pool · retrieval=deterministic-case-fallback · casos=43
+
+=== Nivel 1 usuario(s) · 90s · tope 20 turnos ===
+$ C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Scripts\python.exe -m locust -f pruebas_validacion_final\07_carga\locust\locustfile.py --headless -u 1 -r 1 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_01u --csv-full-history --html pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_01u.html --only-summary --loglevel INFO
+[2026-12-16 14:23:07,353] DESKTOP-B6HPVOD/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-16 14:23:07,357] DESKTOP-B6HPVOD/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-16 14:23:07,358] DESKTOP-B6HPVOD/INFO/locust.runners: Ramping to 1 users at a rate of 1.00 per second
+[2026-12-16 14:23:07,358] DESKTOP-B6HPVOD/INFO/locust.runners: All users spawned: {"EstudianteInvitado": 1} (1 total users)
+[2026-12-16 14:24:36,846] DESKTOP-B6HPVOD/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-16 14:24:36,971] DESKTOP-B6HPVOD/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /api/ai/sessions                                                                   3     0(0.00%) |     12      10      13     13 |    0.03        0.00
+GET      /api/ai/sessions/[id]/events                                                       5     0(0.00%) |      2       2       2      2 |    0.06        0.00
+POST     /api/ai/sessions/[id]/finish                                                       2     0(0.00%) |     39      38      41     41 |    0.02        0.00
+POST     /api/ai/sessions/[id]/message                                                     15     0(0.00%) |    705      31    1252    880 |    0.17        0.00
+GET      /api/caso                                                                          3     0(0.00%) |    536     512     574    520 |    0.03        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        28     0(0.00%) |    440       2    1252    510 |    0.32        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /api/ai/sessions                                                                       13     13     13     13     13     13     13     13     13     13     13      3
+GET      /api/ai/sessions/[id]/events                                                            2      2      2      2      2      2      2      2      2      2      2      5
+POST     /api/ai/sessions/[id]/finish                                                           41     41     41     41     41     41     41     41     41     41     41      2
+POST     /api/ai/sessions/[id]/message                                                         880    930   1000   1000   1100   1252   1252   1252   1252   1252   1252     15
+GET      /api/caso                                                                             520    520    570    570    570    570    570    570    570    570    570      3
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            510    810    920    930   1000   1100   1252   1252   1252   1252   1252     28
+
+Pausa de 60 s para que se recupere la cuota del proveedor...
+
+=== Nivel 2 usuario(s) · 90s · tope 40 turnos ===
+$ C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Scripts\python.exe -m locust -f pruebas_validacion_final\07_carga\locust\locustfile.py --headless -u 2 -r 2 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_02u --csv-full-history --html pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_02u.html --only-summary --loglevel INFO
+[2026-12-16 14:25:38,305] DESKTOP-B6HPVOD/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-16 14:25:38,307] DESKTOP-B6HPVOD/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-16 14:25:38,308] DESKTOP-B6HPVOD/INFO/locust.runners: Ramping to 2 users at a rate of 2.00 per second
+[2026-12-16 14:25:38,308] DESKTOP-B6HPVOD/INFO/locust.runners: All users spawned: {"EstudianteInvitado": 2} (2 total users)
+[2026-12-16 14:27:07,758] DESKTOP-B6HPVOD/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-16 14:27:07,879] DESKTOP-B6HPVOD/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /api/ai/sessions                                                                   6     0(0.00%) |     21      15      37     18 |    0.07        0.00
+GET      /api/ai/sessions/[id]/events                                                       8     0(0.00%) |      2       2       3      3 |    0.09        0.00
+POST     /api/ai/sessions/[id]/finish                                                       4     0(0.00%) |     58      53      64     61 |    0.05        0.00
+POST     /api/ai/sessions/[id]/message                                                     28     0(0.00%) |    770      43    1965    910 |    0.32        0.00
+GET      /api/caso                                                                          6     0(0.00%) |    714     503    1042    670 |    0.07        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                        52     0(0.00%) |    504       2    1965    500 |    0.60        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /api/ai/sessions                                                                       18     18     24     24     37     37     37     37     37     37     37      6
+GET      /api/ai/sessions/[id]/events                                                            3      3      3      3      3      3      3      3      3      3      3      8
+POST     /api/ai/sessions/[id]/finish                                                           61     61     64     64     64     64     64     64     64     64     64      4
+POST     /api/ai/sessions/[id]/message                                                         910    960   1100   1100   1400   1500   1965   1965   1965   1965   1965     28
+GET      /api/caso                                                                             670    670    970    970   1000   1000   1000   1000   1000   1000   1000      6
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            500    900    960    960   1100   1400   1500   1965   1965   1965   1965     52
+
+Pausa de 60 s para que se recupere la cuota del proveedor...
+
+=== Nivel 4 usuario(s) · 90s · tope 70 turnos ===
+$ C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Scripts\python.exe -m locust -f pruebas_validacion_final\07_carga\locust\locustfile.py --headless -u 4 -r 4 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_04u --csv-full-history --html pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_04u.html --only-summary --loglevel INFO
+[2026-12-16 14:28:09,171] DESKTOP-B6HPVOD/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-16 14:28:09,172] DESKTOP-B6HPVOD/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-16 14:28:09,173] DESKTOP-B6HPVOD/INFO/locust.runners: Ramping to 4 users at a rate of 4.00 per second
+[2026-12-16 14:28:09,174] DESKTOP-B6HPVOD/INFO/locust.runners: All users spawned: {"EstudianteInvitado": 4} (4 total users)
+[2026-12-16 14:29:38,647] DESKTOP-B6HPVOD/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-16 14:29:38,778] DESKTOP-B6HPVOD/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /api/ai/sessions                                                                  12     0(0.00%) |     30      14      74     21 |    0.14        0.00
+GET      /api/ai/sessions/[id]/events                                                      17     0(0.00%) |      2       2       3      3 |    0.19        0.00
+POST     /api/ai/sessions/[id]/finish                                                       8     0(0.00%) |     57      40      66     62 |    0.09        0.00
+POST     /api/ai/sessions/[id]/message                                                     56     1(1.79%) |    802      34    4411    880 |    0.64        0.01
+GET      /api/caso                                                                         12     0(0.00%) |   1127     521    2098    880 |    0.14        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       105     1(0.95%) |    565       2    4411     86 |    1.19        0.01
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /api/ai/sessions                                                                       21     39     44     44     59     74     74     74     74     74     74     12
+GET      /api/ai/sessions/[id]/events                                                            3      3      3      3      3      3      3      3      3      3      3     17
+POST     /api/ai/sessions/[id]/finish                                                           62     64     64     64     66     66     66     66     66     66     66      8
+POST     /api/ai/sessions/[id]/message                                                         880    960   1000   1100   1300   1800   1900   4400   4400   4400   4400     56
+GET      /api/caso                                                                             880    910   2098   2098   2098   2098   2098   2098   2098   2098   2098     12
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                             86    880    940   1000   1300   1800   2100   2100   4400   4400   4400    105
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+1                  POST /api/ai/sessions/[id]/message: llm_no_disponible (HTTP 503)                                    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+Pausa de 60 s para que se recupere la cuota del proveedor...
+
+=== Nivel 8 usuario(s) · 90s · tope 100 turnos ===
+$ C:\Users\Sistemas\Desktop\consulta-medica-main\backend\.venv\Scripts\python.exe -m locust -f pruebas_validacion_final\07_carga\locust\locustfile.py --headless -u 8 -r 8 -t 90s -H http://127.0.0.1:<puerto> --csv pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_08u --csv-full-history --html pruebas_validacion_final\07_carga\resultados\locust_20261216\nivel_08u.html --only-summary --loglevel INFO
+[2026-12-16 14:30:40,167] DESKTOP-B6HPVOD/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-16 14:30:40,170] DESKTOP-B6HPVOD/INFO/locust.main: Run time limit set to 90 seconds
+[2026-12-16 14:30:40,171] DESKTOP-B6HPVOD/INFO/locust.runners: Ramping to 8 users at a rate of 8.00 per second
+[2026-12-16 14:30:40,172] DESKTOP-B6HPVOD/INFO/locust.runners: All users spawned: {"EstudianteInvitado": 8} (8 total users)
+[2026-12-16 14:32:09,605] DESKTOP-B6HPVOD/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-16 14:32:09,731] DESKTOP-B6HPVOD/INFO/locust.main: Shutting down (exit code 1)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+POST     /api/ai/sessions                                                                  24     0(0.00%) |     47       9     144     32 |    0.27        0.00
+GET      /api/ai/sessions/[id]/events                                                      36     0(0.00%) |      4       2      18      3 |    0.40        0.00
+POST     /api/ai/sessions/[id]/finish                                                      20     0(0.00%) |     67      31     182     58 |    0.22        0.00
+POST     /api/ai/sessions/[id]/message                                                    102   21(20.59%) |    844      28    2484    980 |    1.14        0.23
+GET      /api/caso                                                                         24     0(0.00%) |   1880     507    4290    930 |    0.27        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                       206   21(10.19%) |    650       2    4290    100 |    2.30        0.23
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+POST     /api/ai/sessions                                                                       32     50     69    100    100    130    140    140    140    140    140     24
+GET      /api/ai/sessions/[id]/events                                                            3      3      4      4      9     17     18     18     18     18     18     36
+POST     /api/ai/sessions/[id]/finish                                                           58     62     68     98    120    180    180    180    180    180    180     20
+POST     /api/ai/sessions/[id]/message                                                         980   1200   1300   1300   1500   1600   2200   2400   2484   2484   2484    102
+GET      /api/caso                                                                             930   1500   4000   4100   4200   4200   4290   4290   4290   4290   4290     24
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            100    880   1100   1200   1500   2200   4100   4200   4290   4290   4290    206
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+21                 POST /api/ai/sessions/[id]/message: llm_no_disponible (HTTP 503)                                    
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Evidencia en pruebas_validacion_final\07_carga\resultados\locust_20261216

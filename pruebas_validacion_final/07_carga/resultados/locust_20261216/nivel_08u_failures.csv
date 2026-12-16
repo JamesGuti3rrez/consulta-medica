@@ -1,0 +1,2 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/api/ai/sessions/[id]/message,CatchResponseError('llm_no_disponible (HTTP 503)'),21,2026-12-16T19:31:02Z,2026-12-16T19:31:49Z
