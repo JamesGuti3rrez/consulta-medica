@@ -1,0 +1,4 @@
+﻿== 2. Pruebas por tipo: unitarias e integracion (repetida 16:21:33 con backend\.venv enlazado) ==
+unitarias: 504/504 pasan, 0 fallan, 0 omitidas (20.41 s)
+integracion: 217/217 pasan, 0 fallan, 0 omitidas (62.95 s)
+codigo de salida: 0

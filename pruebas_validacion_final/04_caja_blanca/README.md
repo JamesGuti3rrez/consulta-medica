@@ -14,10 +14,11 @@ Se ejecutan todas las suites del backend midiendo qué líneas del código se re
 |:--|:--|
 | Tipo | Caja blanca (cobertura de código) |
 | Herramientas | pytest 8.3.4 con pytest-cov |
-| Alcance | Todo `backend/server` (6 007 sentencias) |
+| Alcance | Todo `backend/server` (6 026 sentencias) |
 | Entorno | Local |
-| Fecha de la corrida | 09/12/2026 |
-| Duración | 143 s |
+| Fecha de la corrida | 16/12/2026, 16:18–16:21 (hora de Perú), commit `aa4d695` |
+| Ejecutada por | Rodrigo Nicolás Flores Álvarez, en Windows 10 Pro (i5-10400, 23,8 GB de RAM), Python 3.13.7, Node 22.19.0 |
+| Duración | 156,11 s |
 
 **Cómo ejecutarla** (desde la raíz del repositorio):
 
@@ -31,22 +32,29 @@ npm run test:coverage
 
 | Medida | Resultado |
 |:--|:--|
-| Pruebas ejecutadas | 907 (901 aprobadas, 6 omitidas; 3 deseleccionadas) |
+| Pruebas ejecutadas | 983 (983 aprobadas, 0 omitidas; 3 deseleccionadas: las suites «vivo» que llaman al modelo real) |
 | Fallidas | 0 |
-| Cobertura de líneas | 82,4 % (4 951 de 6 007 sentencias) |
+| Cobertura de líneas | 84,2 % (5 072 de 6 026 sentencias) |
+| Transiciones del grafo de estados cubiertas | 29 de 29 |
 
-![Salida de la prueba](resultados/G13_cobertura_por_modulo.png)
+![Salida de la prueba](resultados/20261216/G13_cobertura_por_modulo.png)
 
 ### Archivos de resultado
 
-| Archivo | Origen en el repositorio |
+Corrida oficial del 16/12/2026 (commit `aa4d695`), en [`resultados/20261216/`](resultados/20261216/). La salida original del ejecutor queda en `pruebas/42_cobertura/resultados/20261216_161837/`.
+
+| Archivo | Contenido |
 |:--|:--|
-| [`G13_cobertura_por_modulo.png`](resultados/G13_cobertura_por_modulo.png) | `pruebas/42_cobertura/resultados/20261209_164541/G13_cobertura_por_modulo.png` |
-| [`cobertura.json`](resultados/cobertura.json) | `pruebas/42_cobertura/resultados/20261209_164541/cobertura.json` |
-| [`junit.xml`](resultados/junit.xml) | `pruebas/42_cobertura/resultados/20261209_164541/junit.xml` |
-| [`matriz_modulos.csv`](resultados/matriz_modulos.csv) | `pruebas/42_cobertura/resultados/20261209_164541/matriz_modulos.csv` |
-| [`matriz_modulos.json`](resultados/matriz_modulos.json) | `pruebas/42_cobertura/resultados/20261209_164541/matriz_modulos.json` |
-| [`pytest.txt`](resultados/pytest.txt) | `pruebas/42_cobertura/resultados/20261209_164541/pytest.txt` |
+| [`G13_cobertura_por_modulo.png`](resultados/20261216/G13_cobertura_por_modulo.png) | Gráfico de cobertura por módulo |
+| [`cobertura.json`](resultados/20261216/cobertura.json) | Informe de Coverage.py |
+| [`junit.xml`](resultados/20261216/junit.xml) | Salida JUnit de pytest |
+| [`matriz_modulos.csv`](resultados/20261216/matriz_modulos.csv) | Cobertura agrupada por módulo funcional |
+| [`matriz_modulos.json`](resultados/20261216/matriz_modulos.json) | Lo mismo en JSON |
+| [`pytest.txt`](resultados/20261216/pytest.txt) | Salida de consola de pytest |
+| [`consola_cobertura.txt`](resultados/20261216/consola_cobertura.txt) | Consola del ejecutor de cobertura |
+| [`ejecucion.txt`](resultados/20261216/ejecucion.txt) | Fecha, ejecutor, commit y equipo |
+
+Los archivos sueltos en `resultados/` son de la corrida anterior y se conservan como antecedente.
 
 ## Código de prueba
 
