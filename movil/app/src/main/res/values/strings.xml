@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Paciente Virtual</string>
+    <string name="cargando">Preparando la consulta…</string>
+    <string name="sin_conexion_titulo">No se pudo abrir el simulador</string>
+    <string name="sin_conexion_texto">Revisa tu conexión a internet. Si el servidor estaba inactivo, puede tardar hasta un minuto en despertar.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="elegir_archivo">Elegir archivo</string>
+    <string name="sin_app_externa">No hay una aplicación para abrir este enlace.</string>
+    <string name="microfono_denegado">Sin permiso de micrófono: puedes seguir la consulta escribiendo.</string>
+</resources>

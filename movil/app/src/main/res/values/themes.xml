@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Tema.PacienteVirtual" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/azul</item>
+        <item name="android:colorPrimaryDark">@color/azul</item>
+        <item name="android:colorAccent">@color/azul_claro</item>
+        <item name="android:statusBarColor">@color/azul</item>
+        <item name="android:windowBackground">@color/fondo</item>
+    </style>
+</resources>

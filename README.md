@@ -119,8 +119,18 @@ Activación, formatos y permisos: [guía del panel docente](docs/development/pan
 
 ## Cliente Android
 
-El cliente Android (WebView) se desarrolló en otro equipo y su código no está en este repositorio.
-Reutiliza la misma interfaz web y la misma API; no contiene backend ni claves.
+El cliente Android está en [`movil/`](movil/README.md): un WebView que abre el sitio publicado
+(por defecto, el despliegue de Render), con micrófono para la consulta por voz, selector de archivos para el
+Panel Doctor, botón Atrás dentro del sitio y aviso sin conexión. No contiene backend, claves ni casos.
+
+```powershell
+npm run android:build              # APK de depuración en movil/app/build/outputs/apk/debug/
+npm run android:test               # pruebas unitarias (sin dispositivo)
+npm run android:test:dispositivo   # pruebas en un teléfono o emulador conectado por adb
+```
+
+El código original del cliente quedó en otro equipo y no se recuperó; esta versión se reconstruyó el
+17/12/2026 a partir de lo documentado (manual de despliegue e informe técnico).
 
 ## Licencias
 

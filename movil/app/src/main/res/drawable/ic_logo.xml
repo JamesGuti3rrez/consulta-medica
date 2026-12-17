@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estetoscopio simplificado sobre círculo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="96dp"
+    android:viewportWidth="96" android:viewportHeight="96">
+    <path android:fillColor="#0E3A5B" android:pathData="M48,4a44,44 0,1 1,0 88a44,44 0,1 1,0 -88z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M30,24 L30,42 C30,54 40,60 48,60 C56,60 66,54 66,42 L66,24" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M48,60 L48,68 C48,76 56,80 62,76" />
+    <path android:fillColor="#7FC4F0" android:pathData="M66,70a6,6 0,1 1,0 12a6,6 0,1 1,0 -12z" />
+</vector>
