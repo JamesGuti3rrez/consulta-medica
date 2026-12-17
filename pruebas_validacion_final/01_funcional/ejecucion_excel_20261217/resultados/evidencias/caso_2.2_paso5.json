@@ -1,0 +1,33 @@
+{
+  "2": {
+    "agente": "laboratorio",
+    "respuesta": "Tiempo de sangrado normal, tiempo de protrombina normal, INR de 1,0 y recuento de plaquetas normal. Tiempo de tromboplastina parcial prolongado.",
+    "evidencias": [
+      "CIR-005.lab.coagulacion_preoperatoria",
+      "CIR-005.lab.coagulacion_posoperatoria"
+    ],
+    "sinteticos": []
+  },
+  "3": {
+    "agente": "laboratorio",
+    "respuesta": "¿Qué examen en concreto desea solicitar? Indíqueme su nombre, por ejemplo hemograma o pruebas de coagulación.",
+    "evidencias": [],
+    "sinteticos": []
+  },
+  "4": {
+    "agente": "laboratorio",
+    "respuesta": "Resultado sintético educativo, no observado en una persona real. Leucocitos: 7000 /uL (referencia educativa 4500–11000 /uL); Hemoglobina: 15 g/dL (referencia educativa 13–18 g/dL); Hematocrito: 45 % (referencia educativa 40–55 %).",
+    "evidencias": [
+      "CIR-005.sintetico.hemograma"
+    ],
+    "sinteticos": [
+      "CIR-005.sintetico.hemograma"
+    ]
+  },
+  "5": {
+    "agente": "radiologia",
+    "respuesta": "¿Qué estudio de imagen desea solicitar? Indíqueme cuál, por ejemplo una radiografía o una tomografía y de qué zona.",
+    "evidencias": [],
+    "sinteticos": []
+  }
+}

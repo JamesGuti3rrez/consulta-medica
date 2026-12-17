@@ -1,0 +1,388 @@
+[
+  {
+    "turnos": [
+      {
+        "status": 200,
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "evidence_ids": [
+          "EME-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "status": 200,
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "evidence_ids": [
+          "EME-101.lab.troponina"
+        ],
+        "safety_alerts": []
+      }
+    ],
+    "evaluation": {
+      "score": 28.0,
+      "earned_weight": 7,
+      "total_weight": 25,
+      "completed_questions": 2,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 2,
+        "anamnesis_incompleta": 1,
+        "razonamiento_clinico": 1
+      }
+    },
+    "reporte": {
+      "case_id": "EME-101",
+      "patient": {
+        "alias": "Carlos Mendoza",
+        "age_years": 58,
+        "sex": "masculino"
+      },
+      "chief_complaint": "Dolor en el pecho que empezó hace unas 2 horas y no se le pasa.",
+      "diagnosis": {
+        "student": "Infarto agudo de miocardio",
+        "reference": "Infarto agudo de miocardio con elevación del ST",
+        "synonyms": [
+          "Infarto agudo de miocardio",
+          "IAMCEST",
+          "Síndrome coronario agudo con elevación del ST",
+          "Infarto de cara inferior"
+        ]
+      },
+      "hypotheses": [],
+      "differentials": [
+        "Tromboembolia pulmonar aguda",
+        "Disección aórtica aguda tipo A",
+        "Pericarditis aguda"
+      ],
+      "score": {
+        "score": 28.0,
+        "earned_weight": 7,
+        "total_weight": 25,
+        "completed_questions": 2,
+        "total_questions": 6
+      },
+      "key_questions": {
+        "obtained": [
+          {
+            "id": "kq2",
+            "topic": "Inicio con el esfuerzo y molestias previas al caminar",
+            "weight": 4,
+            "critical": true,
+            "error_type": "anamnesis_incompleta",
+            "error_name": "Anamnesis incompleta",
+            "why": "Forma parte de una historia clínica completa.",
+            "helps_discard": []
+          },
+          {
+            "id": "kq6",
+            "topic": "Troponina elevada",
+            "weight": 3,
+            "critical": false,
+            "error_type": "razonamiento_clinico",
+            "error_name": "Razonamiento clínico",
+            "why": "Orienta o confirma el diagnóstico del caso.",
+            "helps_discard": []
+          }
+        ],
+        "missing": [
+          {
+            "id": "kq1",
+            "topic": "Características del dolor: opresivo, irradiado al brazo izquierdo y la mandíbula",
+            "weight": 5,
+            "critical": true,
+            "error_type": "razonamiento_clinico",
+            "error_name": "Razonamiento clínico",
+            "why": "Orienta o confirma el diagnóstico del caso.",
+            "helps_discard": [
+              "Disección aórtica aguda tipo A",
+              "Pericarditis aguda"
+            ]
+          },
+          {
+            "id": "kq3",
+            "topic": "Factores de riesgo: diabetes, hipertensión, colesterol, tabaco y antecedente familiar",
+            "weight": 4,
+            "critical": true,
+            "error_type": "anamnesis_incompleta",
+            "error_name": "Anamnesis incompleta",
+            "why": "Forma parte de una historia clínica completa.",
+            "helps_discard": [
+              "Tromboembolia pulmonar aguda"
+            ]
+          },
+          {
+            "id": "kq4",
+            "topic": "Alergias antes de indicar antiagregantes",
+            "weight": 4,
+            "critical": true,
+            "error_type": "negligencia",
+            "error_name": "Negligencia",
+            "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+            "helps_discard": []
+          },
+          {
+            "id": "kq5",
+            "topic": "Electrocardiograma: elevación del ST en cara inferior",
+            "weight": 5,
+            "critical": true,
+            "error_type": "negligencia",
+            "error_name": "Negligencia",
+            "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+            "helps_discard": [
+              "Pericarditis aguda"
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "recommended_requested": [
+          {
+            "name": "troponina",
+            "label": "Troponina I ultrasensible"
+          }
+        ],
+        "recommended_missing": [
+          {
+            "name": "electrocardiograma",
+            "label": "Electrocardiograma de 12 derivaciones"
+          }
+        ],
+        "optional_requested": [],
+        "unnecessary_requested": [],
+        "other_indications": []
+      },
+      "treatment": {
+        "proposed": [],
+        "reference_summary": "Reperfusión urgente: angioplastia primaria, idealmente en menos de 90 minutos desde el diagnóstico, o fibrinólisis si no se puede hacer en menos de 120 minutos. Doble antiagregación, anticoagulación y analgesia.",
+        "key_actions": [
+          "Electrocardiograma en los primeros 10 minutos de la llegada.",
+          "Activar la sala de hemodinamia para angioplastia primaria.",
+          "Aspirina y un segundo antiagregante, más anticoagulación, si no hay contraindicación.",
+          "Oxígeno solo si la saturación es menor de 90 %."
+        ]
+      },
+      "revealed_evidence": [
+        {
+          "evidence_id": "EME-101.motivo.queja_principal",
+          "label": "Motivo de consulta",
+          "text": "Dolor en el pecho que empezó hace unas 2 horas y no se le pasa."
+        },
+        {
+          "evidence_id": "EME-101.vital.signos_vitales",
+          "label": "Signos vitales",
+          "text": "Presión arterial 148/92 mmHg, pulso 98/min, frecuencia respiratoria 20/min, temperatura 36,8 °C y saturación de oxígeno 95 % al aire ambiente."
+        },
+        {
+          "evidence_id": "EME-101.anamnesis.inicio_evolucion",
+          "label": "Inicio y evolución",
+          "text": "Empezó hace unas 2 horas mientras subía las escaleras de su casa cargando bolsas; no se le quitó al sentarse. La semana pasada tuvo molestias parecidas al caminar rápido, que se le pasaban en pocos minutos al descansar."
+        },
+        {
+          "evidence_id": "EME-101.lab.troponina",
+          "label": "Troponina I ultrasensible",
+          "text": "Troponina I ultrasensible: 2850 ng/L (valor de referencia < 26 ng/L); por encima del rango normal."
+        }
+      ],
+      "recommendations": [
+        "Antes de indicar un tratamiento, verifica alergias, antecedentes y los estudios críticos del caso.",
+        "Completa la anamnesis: inicio y evolución, antecedentes, medicación, alergias y hábitos.",
+        "Pide la exploración y los exámenes que confirmen o descarten cada una de tus hipótesis."
+      ]
+    }
+  },
+  {
+    "turnos": [
+      {
+        "status": 200,
+        "intent": "ask_patient",
+        "agent": "paciente",
+        "evidence_ids": [
+          "EME-101.anamnesis.inicio_evolucion"
+        ],
+        "safety_alerts": []
+      },
+      {
+        "status": 200,
+        "intent": "request_lab",
+        "agent": "laboratorio",
+        "evidence_ids": [
+          "EME-101.lab.troponina"
+        ],
+        "safety_alerts": []
+      }
+    ],
+    "evaluation": {
+      "score": 28.0,
+      "earned_weight": 7,
+      "total_weight": 25,
+      "completed_questions": 2,
+      "total_questions": 6,
+      "errors": {
+        "negligencia": 2,
+        "anamnesis_incompleta": 1,
+        "razonamiento_clinico": 1
+      }
+    },
+    "reporte": {
+      "case_id": "EME-101",
+      "patient": {
+        "alias": "Carlos Mendoza",
+        "age_years": 58,
+        "sex": "masculino"
+      },
+      "chief_complaint": "Dolor en el pecho que empezó hace unas 2 horas y no se le pasa.",
+      "diagnosis": {
+        "student": "Infarto agudo de miocardio",
+        "reference": "Infarto agudo de miocardio con elevación del ST",
+        "synonyms": [
+          "Infarto agudo de miocardio",
+          "IAMCEST",
+          "Síndrome coronario agudo con elevación del ST",
+          "Infarto de cara inferior"
+        ]
+      },
+      "hypotheses": [],
+      "differentials": [
+        "Tromboembolia pulmonar aguda",
+        "Disección aórtica aguda tipo A",
+        "Pericarditis aguda"
+      ],
+      "score": {
+        "score": 28.0,
+        "earned_weight": 7,
+        "total_weight": 25,
+        "completed_questions": 2,
+        "total_questions": 6
+      },
+      "key_questions": {
+        "obtained": [
+          {
+            "id": "kq2",
+            "topic": "Inicio con el esfuerzo y molestias previas al caminar",
+            "weight": 4,
+            "critical": true,
+            "error_type": "anamnesis_incompleta",
+            "error_name": "Anamnesis incompleta",
+            "why": "Forma parte de una historia clínica completa.",
+            "helps_discard": []
+          },
+          {
+            "id": "kq6",
+            "topic": "Troponina elevada",
+            "weight": 3,
+            "critical": false,
+            "error_type": "razonamiento_clinico",
+            "error_name": "Razonamiento clínico",
+            "why": "Orienta o confirma el diagnóstico del caso.",
+            "helps_discard": []
+          }
+        ],
+        "missing": [
+          {
+            "id": "kq1",
+            "topic": "Características del dolor: opresivo, irradiado al brazo izquierdo y la mandíbula",
+            "weight": 5,
+            "critical": true,
+            "error_type": "razonamiento_clinico",
+            "error_name": "Razonamiento clínico",
+            "why": "Orienta o confirma el diagnóstico del caso.",
+            "helps_discard": [
+              "Disección aórtica aguda tipo A",
+              "Pericarditis aguda"
+            ]
+          },
+          {
+            "id": "kq3",
+            "topic": "Factores de riesgo: diabetes, hipertensión, colesterol, tabaco y antecedente familiar",
+            "weight": 4,
+            "critical": true,
+            "error_type": "anamnesis_incompleta",
+            "error_name": "Anamnesis incompleta",
+            "why": "Forma parte de una historia clínica completa.",
+            "helps_discard": [
+              "Tromboembolia pulmonar aguda"
+            ]
+          },
+          {
+            "id": "kq4",
+            "topic": "Alergias antes de indicar antiagregantes",
+            "weight": 4,
+            "critical": true,
+            "error_type": "negligencia",
+            "error_name": "Negligencia",
+            "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+            "helps_discard": []
+          },
+          {
+            "id": "kq5",
+            "topic": "Electrocardiograma: elevación del ST en cara inferior",
+            "weight": 5,
+            "critical": true,
+            "error_type": "negligencia",
+            "error_name": "Negligencia",
+            "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+            "helps_discard": [
+              "Pericarditis aguda"
+            ]
+          }
+        ]
+      },
+      "tests": {
+        "recommended_requested": [
+          {
+            "name": "troponina",
+            "label": "Troponina I ultrasensible"
+          }
+        ],
+        "recommended_missing": [
+          {
+            "name": "electrocardiograma",
+            "label": "Electrocardiograma de 12 derivaciones"
+          }
+        ],
+        "optional_requested": [],
+        "unnecessary_requested": [],
+        "other_indications": []
+      },
+      "treatment": {
+        "proposed": [],
+        "reference_summary": "Reperfusión urgente: angioplastia primaria, idealmente en menos de 90 minutos desde el diagnóstico, o fibrinólisis si no se puede hacer en menos de 120 minutos. Doble antiagregación, anticoagulación y analgesia.",
+        "key_actions": [
+          "Electrocardiograma en los primeros 10 minutos de la llegada.",
+          "Activar la sala de hemodinamia para angioplastia primaria.",
+          "Aspirina y un segundo antiagregante, más anticoagulación, si no hay contraindicación.",
+          "Oxígeno solo si la saturación es menor de 90 %."
+        ]
+      },
+      "revealed_evidence": [
+        {
+          "evidence_id": "EME-101.motivo.queja_principal",
+          "label": "Motivo de consulta",
+          "text": "Dolor en el pecho que empezó hace unas 2 horas y no se le pasa."
+        },
+        {
+          "evidence_id": "EME-101.vital.signos_vitales",
+          "label": "Signos vitales",
+          "text": "Presión arterial 148/92 mmHg, pulso 98/min, frecuencia respiratoria 20/min, temperatura 36,8 °C y saturación de oxígeno 95 % al aire ambiente."
+        },
+        {
+          "evidence_id": "EME-101.anamnesis.inicio_evolucion",
+          "label": "Inicio y evolución",
+          "text": "Empezó hace unas 2 horas mientras subía las escaleras de su casa cargando bolsas; no se le quitó al sentarse. La semana pasada tuvo molestias parecidas al caminar rápido, que se le pasaban en pocos minutos al descansar."
+        },
+        {
+          "evidence_id": "EME-101.lab.troponina",
+          "label": "Troponina I ultrasensible",
+          "text": "Troponina I ultrasensible: 2850 ng/L (valor de referencia < 26 ng/L); por encima del rango normal."
+        }
+      ],
+      "recommendations": [
+        "Antes de indicar un tratamiento, verifica alergias, antecedentes y los estudios críticos del caso.",
+        "Completa la anamnesis: inicio y evolución, antecedentes, medicación, alergias y hábitos.",
+        "Pide la exploración y los exámenes que confirmen o descarten cada una de tus hipótesis."
+      ]
+    }
+  }
+]

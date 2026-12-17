@@ -1,0 +1,175 @@
+{
+  "prueba": "E2E con Selenium (recorridos R1–R4)",
+  "inicio": "2026-12-17T09:38:36",
+  "fin": "2026-12-17T09:41:56",
+  "duracion_min": 3.3,
+  "ejecutado_por": "Rodrigo Nicolás Flores Álvarez",
+  "maquina": {
+    "sistema": "Microsoft Windows 10 Pro 10.0.19045",
+    "python": "3.13.7",
+    "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "ram_gb": 23.8,
+    "equipo": "DESKTOP-B6HPVOD"
+  },
+  "commit": "6114badda17edc2f5daf3facd9b1927e63b1922f",
+  "git": {
+    "commit": "6114badda17edc2f5daf3facd9b1927e63b1922f",
+    "archivos_versionados_modificados": [],
+    "archivos_sin_seguimiento": 4
+  },
+  "comando": "backend\\.venv\\Scripts\\python.exe pruebas_validacion_final\\09_e2e\\selenium_20261217\\codigo\\e2e_selenium.py --env C:/Users/Sistemas/Desktop/consulta-medica-main/.env",
+  "navegador": {
+    "navegador": "chrome",
+    "version_navegador": "158.0.8127.108",
+    "chromedriver": "158.0.8127.107",
+    "selenium": "4.55.0"
+  },
+  "servidores": {
+    "local": {
+      "nombre": "local",
+      "url": "http://127.0.0.1:53581",
+      "comando": "python -m uvicorn server.main:app (cwd backend/)",
+      "perfil": {
+        "CASE_STORE": "local",
+        "SESSION_STORE": "memoria",
+        "RAG_BACKEND": "local",
+        "RAG_EMBEDDED": "false",
+        "RAG_SERVICE_URL": "",
+        "LANGSMITH_TRACING": "false",
+        "LANGSMITH_TRACING_V2": "false",
+        "LANGCHAIN_TRACING": "false",
+        "LANGCHAIN_TRACING_V2": "false",
+        "HISTORIAL_ALUMNOS": "true",
+        "TTS_PROVIDER": "edge"
+      },
+      "del_env": {
+        "GROQ_MODEL": "openai/gpt-oss-20b",
+        "SYNTHETIC_CASE_DATA": "true",
+        "AI_LLM_TEMPERATURE": "0",
+        "AI_LLM_TIMEOUT_SECONDS": "30"
+      },
+      "claves_presentes": {
+        "SUPABASE_URL": true,
+        "SUPABASE_PUBLISHABLE_KEY": true,
+        "SUPABASE_SECRET_KEY": true,
+        "GROQ_API_KEYS": true
+      },
+      "claves_groq": 3
+    },
+    "grupos": {
+      "nombre": "grupos",
+      "url": "http://127.0.0.1:53588",
+      "comando": "python -m uvicorn server.main:app (cwd backend/)",
+      "perfil": {
+        "CASE_STORE": "local",
+        "SESSION_STORE": "supabase",
+        "RAG_BACKEND": "local",
+        "RAG_EMBEDDED": "false",
+        "RAG_SERVICE_URL": "",
+        "LANGSMITH_TRACING": "false",
+        "LANGSMITH_TRACING_V2": "false",
+        "LANGCHAIN_TRACING": "false",
+        "LANGCHAIN_TRACING_V2": "false",
+        "HISTORIAL_ALUMNOS": "true",
+        "TTS_PROVIDER": "edge"
+      },
+      "del_env": {
+        "GROQ_MODEL": "openai/gpt-oss-20b",
+        "SYNTHETIC_CASE_DATA": "true",
+        "AI_LLM_TEMPERATURE": "0",
+        "AI_LLM_TIMEOUT_SECONDS": "30"
+      },
+      "claves_presentes": {
+        "SUPABASE_URL": true,
+        "SUPABASE_PUBLISHABLE_KEY": true,
+        "SUPABASE_SECRET_KEY": true,
+        "GROQ_API_KEYS": true
+      },
+      "claves_groq": 3
+    }
+  },
+  "estado_ia": {
+    "local": {
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "session_store": "memoria",
+      "retrieval_mode": "deterministic-case-fallback",
+      "langsmith_enabled": false,
+      "synthetic_exam_data": true,
+      "synthetic_case_data": false
+    },
+    "grupos": {
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "session_store": "supabase",
+      "retrieval_mode": "deterministic-case-fallback",
+      "langsmith_enabled": false,
+      "synthetic_exam_data": true,
+      "synthetic_case_data": false
+    }
+  },
+  "groq": {
+    "turnos": 5,
+    "http_503": 0,
+    "http_429": 0
+  },
+  "modelo_real": true,
+  "motivo_sin_modelo": null,
+  "resumen": {
+    "PASA": 28,
+    "FALLA": 0,
+    "BLOQUEADO": 0,
+    "OBSERVADO": 0,
+    "total": 28
+  },
+  "limpieza_supabase": {
+    "cuentas_borradas": 3,
+    "cuentas_creadas": 3,
+    "sesiones_borradas": 1,
+    "sesiones_registradas": 1,
+    "errores": [],
+    "cuentas_que_siguen_existiendo": 0
+  },
+  "videos": [
+    {
+      "recorrido": "R1",
+      "archivo": "R1_invitado_escritorio.mp4",
+      "duracion_s": 35.0,
+      "tamano_mb": 1.75,
+      "codec": "h264",
+      "resolucion": "1920x1080"
+    },
+    {
+      "recorrido": "R2",
+      "archivo": "R2_invitado_celular.mp4",
+      "duracion_s": 24.5,
+      "tamano_mb": 0.55,
+      "codec": "h264",
+      "resolucion": "1920x1080"
+    },
+    {
+      "recorrido": "R3",
+      "archivo": "R3_alumno.mp4",
+      "duracion_s": 31.4,
+      "tamano_mb": 1.14,
+      "codec": "h264",
+      "resolucion": "1920x1080"
+    },
+    {
+      "recorrido": "R4",
+      "archivo": "R4_doctor_y_alumno.mp4",
+      "duracion_s": 61.4,
+      "tamano_mb": 1.91,
+      "codec": "h264",
+      "resolucion": "1920x1080"
+    },
+    {
+      "recorrido": "R1–R4 con portadas",
+      "archivo": "E2E_completo_20261217.mp4",
+      "duracion_s": 168.3,
+      "tamano_mb": 5.43,
+      "codec": "h264",
+      "resolucion": "1920x1080"
+    }
+  ]
+}

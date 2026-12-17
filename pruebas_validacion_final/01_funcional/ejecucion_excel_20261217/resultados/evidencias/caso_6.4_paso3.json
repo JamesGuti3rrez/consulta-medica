@@ -1,0 +1,236 @@
+[
+  {
+    "origen": "interfaz",
+    "ms": 861,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 2128,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 939,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 59,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 61,
+    "status": 200,
+    "agente": "radiologia"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 47,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 34,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 730,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 38,
+    "status": 200,
+    "agente": "radiologia"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 59,
+    "status": 200,
+    "agente": "especialista"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 77,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 71,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 853,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 52,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 1753.3,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 839,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 36,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "api",
+    "ms": 1220.2,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 803.2,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 1094.3,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 766.1,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 806.4,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 885.1,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 954,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 1449.4,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 1113.7,
+    "status": 200,
+    "agente": "medico_asistente"
+  },
+  {
+    "origen": "api",
+    "ms": 1712.7,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 83.3,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "api",
+    "ms": 744.2,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 88.2,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "interfaz",
+    "ms": 1127,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 884.9,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 801.2,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 63.4,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "api",
+    "ms": 1752.6,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 852.8,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 91.2,
+    "status": 200,
+    "agente": "laboratorio"
+  },
+  {
+    "origen": "api",
+    "ms": 1707.9,
+    "status": 200,
+    "agente": "paciente"
+  },
+  {
+    "origen": "api",
+    "ms": 82.8,
+    "status": 200,
+    "agente": "radiologia"
+  }
+]

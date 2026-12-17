@@ -1,0 +1,1698 @@
+--- 2026-12-17T09:54:07 servidor local en http://127.0.0.1:56430
+INFO:     Started server process [24096]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:56430 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56431 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56451 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56451 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56452 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56453 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56454 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56455 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56456 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56451 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56452 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56453 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56453 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56466 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56472 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56474 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56475 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56471 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56473 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56476 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56476 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56473 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56471 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56471 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "GET /privacidad.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56471 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56503 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56503 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56504 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56505 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56507 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56506 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56508 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56503 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56505 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56504 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56535 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56539 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56518 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56518 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56518 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56518 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56518 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56544 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56547 - "GET /api/docente/casos HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:56551 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56552 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56553 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56556 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56555 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56552 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56551 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56556 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56554 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56554 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56554 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56572 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /api/docente/casos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56554 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56574 - "GET /api/docente/casos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56579 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56580 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56581 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56582 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56579 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56584 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56583 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56580 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56582 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56579 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56579 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56579 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56579 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56666 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56667 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56666 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56668 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56670 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56669 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56671 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56667 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56666 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56668 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56668 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /simulacion.html?especialidad=medicina_interna HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56690 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56692 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56694 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56691 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56693 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56691 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56693 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56691 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56693 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56693 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56691 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56692 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56694 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56690 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56693 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56691 - "GET /api/caso?especialidad=medicina_interna HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56691 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56692 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56690 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56694 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56693 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56680 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56691 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F1051010>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100C690>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56694 - "POST /api/ai/sessions/6671d772-0c39-4c50-892d-964f2163b5b8/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56694 - "GET /api/voz?texto=Hace+cuatro+meses+que+el+cansancio+ha+ido+aumentando+lentamente.&personaje=patient&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56694 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56694 - "POST /api/ai/sessions/6671d772-0c39-4c50-892d-964f2163b5b8/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56724 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56727 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56728 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56729 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56730 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56723 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56724 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56727 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56741 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56745 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56739 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56742 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56743 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56744 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56745 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56743 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56741 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56741 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56744 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56739 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56743 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56745 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56742 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56741 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56742 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56744 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56745 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /api/caso?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56739 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56742 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56745 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56743 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56744 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56741 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56745 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212EF9BEAD0>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100CE10>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56739 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56742 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56755 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56756 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56757 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56759 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56760 - "GET /api/caso?caso=CIR-006 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56761 - "GET /api/caso?caso=CIR-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56762 - "GET /api/caso?caso=CIR-102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56765 - "GET /api/caso?caso=CIR-103 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56766 - "GET /api/caso?caso=CIR-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56767 - "GET /api/caso?caso=CIR-105 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56768 - "GET /api/caso?caso=CIR-106 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56769 - "GET /api/caso?caso=EME-001 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56770 - "GET /api/caso?caso=EME-002 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56771 - "GET /api/caso?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56772 - "GET /api/caso?caso=EME-102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56773 - "GET /api/caso?caso=EME-103 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56775 - "GET /api/caso?caso=EME-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56776 - "GET /api/caso?caso=EME-105 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56778 - "GET /api/caso?caso=EME-106 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56780 - "GET /api/caso?caso=EME-107 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56781 - "GET /api/caso?caso=EME-108 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56782 - "GET /api/caso?caso=EME-109 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56783 - "GET /api/caso?caso=GOB-003 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56784 - "GET /api/caso?caso=GOB-004 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56785 - "GET /api/caso?caso=GOB-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56786 - "GET /api/caso?caso=GOB-102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56787 - "GET /api/caso?caso=GOB-103 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56788 - "GET /api/caso?caso=GOB-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56789 - "GET /api/caso?caso=GOB-105 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56790 - "GET /api/caso?caso=GOB-106 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56791 - "GET /api/caso?caso=MED-007 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56792 - "GET /api/caso?caso=MED-008 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56793 - "GET /api/caso?caso=MED-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56794 - "GET /api/caso?caso=MED-102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56795 - "GET /api/caso?caso=MED-103 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56797 - "GET /api/caso?caso=MED-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56798 - "GET /api/caso?caso=MED-105 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56799 - "GET /api/caso?caso=MED-106 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56800 - "GET /api/caso?caso=PED-009 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56801 - "GET /api/caso?caso=PED-010 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56802 - "GET /api/caso?caso=PED-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56803 - "GET /api/caso?caso=PED-102 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "GET /api/caso?caso=PED-103 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56805 - "GET /api/caso?caso=PED-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56806 - "GET /api/caso?caso=PED-105 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56807 - "GET /api/caso?caso=PED-106 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56808 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56824 - "GET /simulacion.html?caso=MED-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56824 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56825 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56826 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56827 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56829 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56829 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56828 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56829 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56841 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56842 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56844 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56845 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56840 - "GET /api/caso?caso=MED-104 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56840 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56841 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56845 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56842 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56844 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56840 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "POST /api/ai/sessions/7010f935-b929-43ce-8ae1-b56ca5e5d43e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56843 - "GET /api/voz?texto=La+tos+empez%C3%B3+hace+4+d%C3%ADas+y+en+los+%C3%BAltimos+2+d%C3%ADas+se+a%C3%B1adi%C3%B3+fiebre+y+mayor+dificultad+para+respirar.&personaje=patient&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56856 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA210>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BBD90>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100CF50>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56856 - "POST /api/ai/sessions/7010f935-b929-43ce-8ae1-b56ca5e5d43e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56856 - "GET /api/voz?texto=Presi%C3%B3n+arterial+116%2F70%E2%80%AFmil%C3%ADmetros+de+mercurio%3B+pulso+106%E2%80%AF%2Fmin%3B+frecuencia+respiratoria+25%E2%80%AF%2Fmin%3B+temperatura+38+coma+8%E2%80%AFgrados%3B+saturaci%C3%B3n+93%E2%80%AF%25+al+aire+ambiente.&personaje=doctor&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56873 - "POST /api/ai/sessions/7010f935-b929-43ce-8ae1-b56ca5e5d43e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56873 - "GET /api/voz?texto=Leucocitos+15700%2F%C2%B5L+con+neutrofilia.&personaje=laboratorio&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "POST /api/ai/sessions/7010f935-b929-43ce-8ae1-b56ca5e5d43e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56881 - "GET /api/voz?texto=Consolidaci%C3%B3n+en+el+l%C3%B3bulo+inferior+derecho%3B+sin+cavidades+apicales.&personaje=radiologia&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56898 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56898 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56899 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56901 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56900 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56902 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56903 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56902 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56902 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56903 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56902 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56913 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56913 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56913 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56913 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56918 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56919 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56916 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56918 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56913 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56914 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100D450>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E210>
+Exception in callback _ProactorBaseWritePipeTransport._loop_writing()
+handle: <Handle _ProactorBaseWritePipeTransport._loop_writing()>
+Traceback (most recent call last):
+  File "C:\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\proactor_events.py", line 382, in _loop_writing
+    assert f is self._write_fut
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E850>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56917 - "POST /api/ai/sessions/a30d6186-78a5-484b-b44a-7f2c86e4ac01/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56917 - "GET /api/voz?texto=Tiempo+de+sangrado+normal%2C+tiempo+de+protrombina+normal%2C+INR+de+1+coma+0+y+recuento+de+plaquetas+normal%2C+Tiempo+de+tromboplastina+parcial+prolongado.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56929 - "POST /api/ai/sessions/a30d6186-78a5-484b-b44a-7f2c86e4ac01/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56929 - "GET /api/voz?texto=%C2%BFQu%C3%A9+examen+en+concreto+desea+solicitar%3F+Ind%C3%ADqueme+su+nombre%2C+por+ejemplo+hemograma+o+pruebas+de+coagulaci%C3%B3n.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56935 - "POST /api/ai/sessions/a30d6186-78a5-484b-b44a-7f2c86e4ac01/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56940 - "POST /api/ai/sessions/a30d6186-78a5-484b-b44a-7f2c86e4ac01/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56955 - "GET /simulacion.html?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56955 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56956 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BB890>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56957 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56958 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56960 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56960 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56959 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56960 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56975 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56972 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56974 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56973 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56970 - "GET /api/caso?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56970 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56975 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56972 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56973 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56974 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56971 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BBB10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA210>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000212F100DF90>
+transport: <_ProactorSocketTransport closing fd=548 write=<_OverlappedFuture finished result=60>>
+Traceback (most recent call last):
+  File "C:\r\cm\backend\.venv\Lib\site-packages\edge_tts\communicate.py", line 555, in __stream
+    yield {"type": "audio", "data": data}
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\asyncio\sslproto.py", line 697, in _write_appdata
+    self._do_write()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\sslproto.py", line 712, in _do_write
+    del self._write_backlog[0]
+        ~~~~~~~~~~~~~~~~~~~^^^
+IndexError: deque index out of range
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E850>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:56970 - "POST /api/ai/sessions/2baeec0e-49da-46aa-b867-e911def61d0e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56970 - "GET /api/voz?texto=No+hay+una+interconsulta+disponible+en+este+caso%2C+Puede+continuar+con+la+historia%2C+la+exploraci%C3%B3n+y+los+ex%C3%A1menes+disponibles.&personaje=especialista&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56985 - "POST /api/ai/sessions/2baeec0e-49da-46aa-b867-e911def61d0e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56985 - "GET /api/voz?texto=Troponina+I+ultrasensible%3A+2850+ng%2FL+%28valor+de+referencia+%3C+26+ng%2FL%29%3B+por+encima+del+rango+normal.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56990 - "POST /api/ai/sessions/2baeec0e-49da-46aa-b867-e911def61d0e/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56990 - "GET /api/voz?texto=Troponina+I+ultrasensible%3A+2850+ng%2FL+%28valor+de+referencia+%3C+26+ng%2FL%29%3B+por+encima+del+rango+normal.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57009 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57009 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57010 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57011 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57012 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57014 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57013 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57028 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57025 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57027 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57026 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57024 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57024 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57027 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57025 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57025 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57026 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57028 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57029 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57024 - "POST /api/ai/sessions/191e5713-2fbb-426f-acb9-b4bb76812448/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57024 - "GET /api/voz?texto=El+dolor+empez%C3%B3+antes+de+la+cirug%C3%ADa%2C+pero+no+recuerdo+la+hora+exacta.&personaje=patient&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57039 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E710>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100F890>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57024 - "POST /api/ai/sessions/191e5713-2fbb-426f-acb9-b4bb76812448/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57024 - "GET /api/voz?texto=No+hay+hallazgos+de+exploraci%C3%B3n+f%C3%ADsica+registrados+para+este+paciente.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57045 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57046 - "POST /api/ai/sessions/7e73f0ac-4d02-4607-8dec-d0807f33d5af/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57070 - "GET /simulacion.html?caso=MED-008 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57070 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57071 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57073 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57071 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57073 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57070 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /api/caso?caso=MED-008 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57073 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57072 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57074 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57071 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57070 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57075 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57073 - "POST /api/ai/sessions/34204640-2a32-4849-a7ed-b33158fd35f1/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57073 - "GET /api/voz?texto=Resultado+sint%C3%A9tico+educativo%2C+no+observado+en+una+persona+real%2C+Leucocitos%3A+7500+%2FuL+%28referencia+educativa+4500%E2%80%9311000+%2FuL%29%3B+Hemoglobina%3A+15.2+g%2FdL+%28referencia+educativa+13%E2%80%9318+g%2FdL%29%3B+Hematocrito%3A+45.8+por+ciento+%28referencia+educativa+40%E2%80%9355+por+ciento%29.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57102 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] Se ha forzado la interrupción de una conexión existente por el host remoto
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BBD90>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100F110>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100FED0>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100FD90>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57102 - "POST /api/ai/sessions/34204640-2a32-4849-a7ed-b33158fd35f1/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57102 - "GET /api/voz?texto=Resultado+sint%C3%A9tico+educativo%2C+no+observado+en+una+persona+real%2C+Leucocitos%3A+7500+%2FuL+%28referencia+educativa+4500%E2%80%9311000+%2FuL%29%3B+Hemoglobina%3A+15.2+g%2FdL+%28referencia+educativa+13%E2%80%9318+g%2FdL%29%3B+Hematocrito%3A+45.8+por+ciento+%28referencia+educativa+40%E2%80%9355+por+ciento%29.&personaje=laboratorio&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57109 - "POST /api/ai/sessions/34204640-2a32-4849-a7ed-b33158fd35f1/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57125 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57125 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57126 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57127 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57128 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57129 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57130 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57125 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57127 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57126 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /simulacion.html?caso=MED-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57147 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57149 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57150 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57152 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57151 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57151 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57140 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57150 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57149 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57147 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57150 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57152 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /api/caso?caso=MED-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57147 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57152 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57140 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57150 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57147 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57149 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57151 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57152 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57167 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57165 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57166 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 304 Not Modified
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57166 - "POST /api/ai/sessions/5bcca24a-2bc1-42c0-aae8-5db9b4b40a54/finish HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA210>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100F750>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57175 - "POST /api/ai/sessions/5bcca24a-2bc1-42c0-aae8-5db9b4b40a54/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57166 - "GET /api/caso?especialidad=medicina_interna&excluir=MED-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57166 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57178 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57180 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57179 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57182 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57166 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57181 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA5D0>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E850>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100E350>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57178 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57179 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57188 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57189 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57190 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 304 Not Modified
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57190 - "POST /api/ai/sessions/2f7caf12-b719-4204-aafd-08c2995c2e1a/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57194 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+[autorizacion] 404 POST /api/ai/sessions/37ab4866-e10b-475e-9321-307928d18308/finish usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57200 - "POST /api/ai/sessions/37ab4866-e10b-475e-9321-307928d18308/finish HTTP/1.1" 404 Not Found
+[autorizacion] 401 POST /api/ai/sessions/37ab4866-e10b-475e-9321-307928d18308/finish anonimo motivo=sin_credencial
+INFO:     127.0.0.1:57202 - "POST /api/ai/sessions/37ab4866-e10b-475e-9321-307928d18308/finish HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57204 - "GET /api/ai/sessions/37ab4866-e10b-475e-9321-307928d18308 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57211 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57214 - "GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report HTTP/1.1" 409 Conflict
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57217 - "POST /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57221 - "GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report HTTP/1.1" 200 OK
+[autorizacion] 404 GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57224 - "GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report HTTP/1.1" 404 Not Found
+[autorizacion] 401 GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report anonimo motivo=sin_credencial
+INFO:     127.0.0.1:57226 - "GET /api/ai/sessions/0683005a-c730-463a-ad4a-e83a602ac29e/report HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57227 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57228 - "POST /api/ai/sessions/976dc867-fe20-42fc-af4e-a038d8c64dd4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57229 - "GET /api/ai/sessions/976dc867-fe20-42fc-af4e-a038d8c64dd4/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57230 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57231 - "POST /api/ai/sessions/9e3c76a9-7336-4358-93c8-073466ab19d8/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57232 - "GET /api/ai/sessions/9e3c76a9-7336-4358-93c8-073466ab19d8/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57233 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57234 - "POST /api/ai/sessions/6f072cdb-af9f-4807-b61e-deebdbe9a431/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57235 - "GET /api/ai/sessions/6f072cdb-af9f-4807-b61e-deebdbe9a431/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57236 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57237 - "POST /api/ai/sessions/5f5ea663-402b-48ea-b5db-4fb63920bac6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57238 - "GET /api/ai/sessions/5f5ea663-402b-48ea-b5db-4fb63920bac6/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57239 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57240 - "POST /api/ai/sessions/54f928ba-5138-46b9-a9c4-c42ba292ce4d/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57241 - "GET /api/ai/sessions/54f928ba-5138-46b9-a9c4-c42ba292ce4d/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57242 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57243 - "POST /api/ai/sessions/d583f937-56d0-48ef-b5ff-a4e627c084c4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57244 - "GET /api/ai/sessions/d583f937-56d0-48ef-b5ff-a4e627c084c4/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57245 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57246 - "POST /api/ai/sessions/535331fb-83f6-4d46-b889-3aa750d4a459/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57247 - "GET /api/ai/sessions/535331fb-83f6-4d46-b889-3aa750d4a459/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57248 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57249 - "POST /api/ai/sessions/1f2ef325-4fb3-4531-b88e-20f583435c64/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57250 - "GET /api/ai/sessions/1f2ef325-4fb3-4531-b88e-20f583435c64/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57251 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57252 - "POST /api/ai/sessions/9fb273fa-3a94-4697-9558-118732ff4b9d/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57253 - "GET /api/ai/sessions/9fb273fa-3a94-4697-9558-118732ff4b9d/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57254 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57255 - "POST /api/ai/sessions/4e536285-0b56-463a-92d8-cb073d31de8c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57256 - "GET /api/ai/sessions/4e536285-0b56-463a-92d8-cb073d31de8c/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57257 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57258 - "POST /api/ai/sessions/3a87777c-fa9f-4704-b4d0-c951ebafc4e9/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57259 - "GET /api/ai/sessions/3a87777c-fa9f-4704-b4d0-c951ebafc4e9/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57260 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57261 - "POST /api/ai/sessions/a56ef45a-ebc5-463a-807e-4dba12d62f4e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57262 - "GET /api/ai/sessions/a56ef45a-ebc5-463a-807e-4dba12d62f4e/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57263 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57264 - "POST /api/ai/sessions/2fe867d5-b09b-4e03-9a16-f7ed9fe973f9/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57265 - "GET /api/ai/sessions/2fe867d5-b09b-4e03-9a16-f7ed9fe973f9/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57266 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57267 - "POST /api/ai/sessions/f2a22ce0-9dbd-47e1-9b36-8ca247d148a4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57268 - "GET /api/ai/sessions/f2a22ce0-9dbd-47e1-9b36-8ca247d148a4/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57269 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57270 - "POST /api/ai/sessions/a6288714-a805-487d-a13e-54b9ddc5ac2b/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57271 - "GET /api/ai/sessions/a6288714-a805-487d-a13e-54b9ddc5ac2b/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57272 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57273 - "POST /api/ai/sessions/c2ae7b76-8f4c-4519-930a-cdea31e03c51/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57274 - "GET /api/ai/sessions/c2ae7b76-8f4c-4519-930a-cdea31e03c51/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57275 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57276 - "POST /api/ai/sessions/0aff3338-6073-48d4-ac34-80ea1cd15a40/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57277 - "GET /api/ai/sessions/0aff3338-6073-48d4-ac34-80ea1cd15a40/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57278 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57279 - "POST /api/ai/sessions/95b3cef6-3239-489d-966b-8a2d1c373623/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57280 - "GET /api/ai/sessions/95b3cef6-3239-489d-966b-8a2d1c373623/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57281 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57282 - "POST /api/ai/sessions/48208d8f-192d-4384-8e56-347650b595dc/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57283 - "GET /api/ai/sessions/48208d8f-192d-4384-8e56-347650b595dc/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57284 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57286 - "POST /api/ai/sessions/3d252398-afdc-44ac-8f56-c903c98d67af/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57287 - "GET /api/ai/sessions/3d252398-afdc-44ac-8f56-c903c98d67af/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57288 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57289 - "POST /api/ai/sessions/6a48c901-3a6a-4ab1-8b3e-0bdf26cb0cb5/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57290 - "GET /api/ai/sessions/6a48c901-3a6a-4ab1-8b3e-0bdf26cb0cb5/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57291 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57292 - "POST /api/ai/sessions/094d7af9-6b1a-4d55-82ad-f200fd31a818/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57293 - "GET /api/ai/sessions/094d7af9-6b1a-4d55-82ad-f200fd31a818/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57294 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57295 - "POST /api/ai/sessions/df7e437e-8faa-42d4-8b19-05b926bf78d9/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57296 - "GET /api/ai/sessions/df7e437e-8faa-42d4-8b19-05b926bf78d9/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57297 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57298 - "POST /api/ai/sessions/022385ac-9fa2-40a3-a5fa-1ec78f661e8c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57299 - "GET /api/ai/sessions/022385ac-9fa2-40a3-a5fa-1ec78f661e8c/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57300 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57301 - "POST /api/ai/sessions/74375d81-0375-435e-b0e1-77d993b48833/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57302 - "GET /api/ai/sessions/74375d81-0375-435e-b0e1-77d993b48833/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57303 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57304 - "POST /api/ai/sessions/37414b8b-ceab-423a-b146-a55208aabec8/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57305 - "GET /api/ai/sessions/37414b8b-ceab-423a-b146-a55208aabec8/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57306 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57307 - "POST /api/ai/sessions/aed0ea0b-45b5-4976-9398-3a658c24731c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57308 - "GET /api/ai/sessions/aed0ea0b-45b5-4976-9398-3a658c24731c/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57309 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57310 - "POST /api/ai/sessions/795419a3-c240-42cd-a0fa-7594801c5ffe/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57311 - "GET /api/ai/sessions/795419a3-c240-42cd-a0fa-7594801c5ffe/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57312 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57313 - "POST /api/ai/sessions/831c87e9-c7f5-4071-8e78-370da715a396/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57314 - "GET /api/ai/sessions/831c87e9-c7f5-4071-8e78-370da715a396/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57316 - "POST /api/ai/sessions/b7acde4c-89a1-452a-a2ac-bfc2650db4d5/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57317 - "GET /api/ai/sessions/b7acde4c-89a1-452a-a2ac-bfc2650db4d5/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57318 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57319 - "POST /api/ai/sessions/4b8a9845-8e35-43ad-89cf-f6e2ae1ecfc4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57320 - "GET /api/ai/sessions/4b8a9845-8e35-43ad-89cf-f6e2ae1ecfc4/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57321 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57322 - "POST /api/ai/sessions/d3ecc134-1b4b-44cd-a16a-2d20af443912/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57323 - "GET /api/ai/sessions/d3ecc134-1b4b-44cd-a16a-2d20af443912/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57324 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57325 - "POST /api/ai/sessions/1758d408-649b-4571-9a93-8ceaccfaaadd/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57326 - "GET /api/ai/sessions/1758d408-649b-4571-9a93-8ceaccfaaadd/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57327 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57328 - "POST /api/ai/sessions/46e2460c-7ffc-4df1-ae7e-84fbcac9d38c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57329 - "GET /api/ai/sessions/46e2460c-7ffc-4df1-ae7e-84fbcac9d38c/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57330 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57331 - "POST /api/ai/sessions/167c5d0c-fa93-464c-a1cb-37509e797939/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57332 - "GET /api/ai/sessions/167c5d0c-fa93-464c-a1cb-37509e797939/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57333 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57334 - "POST /api/ai/sessions/ab602be1-0353-4f1c-b382-1c86ef25dd4a/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57335 - "GET /api/ai/sessions/ab602be1-0353-4f1c-b382-1c86ef25dd4a/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57336 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57337 - "POST /api/ai/sessions/c23b1fc6-a47a-4ce5-a445-b7177b891086/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57338 - "GET /api/ai/sessions/c23b1fc6-a47a-4ce5-a445-b7177b891086/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57339 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57340 - "POST /api/ai/sessions/8619af35-3f1b-4c11-91d6-7df0e50b39ef/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57341 - "GET /api/ai/sessions/8619af35-3f1b-4c11-91d6-7df0e50b39ef/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57342 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57343 - "POST /api/ai/sessions/3d15c6b5-bdb0-46a8-9060-1f9bc96de4a3/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57344 - "GET /api/ai/sessions/3d15c6b5-bdb0-46a8-9060-1f9bc96de4a3/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57345 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57346 - "POST /api/ai/sessions/410663a8-11ab-4892-8bf3-56e68db8d472/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57347 - "GET /api/ai/sessions/410663a8-11ab-4892-8bf3-56e68db8d472/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57348 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57349 - "POST /api/ai/sessions/d53a8725-4a61-45ac-b9f7-75a7dc20bc73/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57350 - "GET /api/ai/sessions/d53a8725-4a61-45ac-b9f7-75a7dc20bc73/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57351 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57352 - "POST /api/ai/sessions/369bffb0-4f32-430a-8e07-c68ab2ce0a1e/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57353 - "GET /api/ai/sessions/369bffb0-4f32-430a-8e07-c68ab2ce0a1e/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57354 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57355 - "POST /api/ai/sessions/ed40f230-4b0c-4879-baa0-987e0b8c13df/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57356 - "GET /api/ai/sessions/ed40f230-4b0c-4879-baa0-987e0b8c13df/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57369 - "GET /simulacion.html?especialidad=pediatria HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57369 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57371 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57372 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57373 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57375 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57375 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57374 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57386 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57389 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57388 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57391 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57386 - "GET /api/caso?especialidad=pediatria HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57388 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57386 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57385 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57391 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57389 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57391 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57388 - "POST /api/ai/sessions/bcfdccaf-f4cd-45d5-97c9-194db836c43e/finish HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212EF9BFB10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA210>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57388 - "GET /api/caso?especialidad=pediatria&excluir=PED-009 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57402 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57388 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57390 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57400 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57399 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57401 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57401 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57413 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57414 - "POST /api/ai/sessions/01e3614b-386b-42b0-ab5c-80f3bbfaf622/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57415 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F100F750>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BA5D0>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DCF50>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57416 - "POST /api/ai/sessions/b2706e90-9498-4e43-b948-e7e7ef57bc59/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57417 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57418 - "POST /api/ai/sessions/e36e4177-3955-463d-891e-4cacd52f3cb6/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57431 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57431 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57432 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57433 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57434 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57435 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57436 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57432 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57431 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57433 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57433 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "GET /simulacion.html?especialidad=ginecologia_obstetricia HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57456 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57455 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57454 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57454 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57457 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57457 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57455 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57456 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "GET /api/caso?especialidad=ginecologia_obstetricia HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57456 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57453 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57444 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57454 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57455 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "POST /api/ai/sessions/467107f1-415d-49b1-8ce1-18a95f7fd445/finish HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DDBD0>
+INFO:     127.0.0.1:57456 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 304 Not Modified
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57472 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57469 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57471 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57470 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57470 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57457 - "GET /api/caso?especialidad=ginecologia_obstetricia&excluir=GOB-003 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57457 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57472 - "POST /api/ai/sessions/0de98d82-59ee-4720-9988-59f8e83c0f5c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57472 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57472 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57456 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57483 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57484 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57481 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57482 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57472 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57456 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57484 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /index.html HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BBD90>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DD6D0>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DDF90>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57502 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57505 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57506 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57507 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57508 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57502 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57501 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57505 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57516 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57523 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57525 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57522 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57522 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57522 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57522 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57523 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57525 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57522 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57516 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57516 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57516 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /simulacion.html?especialidad=medicina_interna HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57525 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57524 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57522 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57516 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57521 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57522 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57521 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57525 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "GET /api/caso?especialidad=medicina_interna HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57522 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57521 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57525 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57524 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57516 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57522 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57523 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57521 - "POST /api/ai/sessions/64fb7957-f796-4655-88d5-abcea13fa6f2/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57521 - "GET /simulacion.html?especialidad=pediatria HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212EFC23D90>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DCE10>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DE210>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57521 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57552 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57553 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57554 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57554 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57553 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57556 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57552 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57554 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /api/caso?especialidad=pediatria HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57554 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57521 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57556 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57553 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57552 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57556 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:57555 - "POST /api/ai/sessions/19433649-5f96-422a-8dbe-a53699801f43/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57554 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212EF9BFB10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DE850>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DF610>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DFB10>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57566 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57568 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57569 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57567 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57554 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57555 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57555 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57577 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57580 - "POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/message HTTP/1.1" 200 OK
+[autorizacion] 404 GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5 usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57585 - "GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5 HTTP/1.1" 404 Not Found
+[autorizacion] 404 POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/message usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57587 - "POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/message HTTP/1.1" 404 Not Found
+[autorizacion] 404 GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/events usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57589 - "GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/events HTTP/1.1" 404 Not Found
+[autorizacion] 404 POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/finish usuario=742c5642-0af7-4ea7-be01-dd3c69dcd2a8 motivo=ajena
+INFO:     127.0.0.1:57591 - "POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/finish HTTP/1.1" 404 Not Found
+[autorizacion] 401 GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5 anonimo motivo=sin_credencial
+INFO:     127.0.0.1:57593 - "GET /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5 HTTP/1.1" 401 Unauthorized
+[autorizacion] 401 POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/message anonimo motivo=sin_credencial
+INFO:     127.0.0.1:57594 - "POST /api/ai/sessions/6c81ff64-2735-4252-909a-2cf884167db5/message HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:57595 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57596 - "POST /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57599 - "POST /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57600 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+[autorizacion] 404 GET /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956 capacidad=_sO4sh…uaX8 motivo=ajena
+INFO:     127.0.0.1:57601 - "GET /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956 HTTP/1.1" 404 Not Found
+[autorizacion] 404 GET /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956 capacidad=IfPlj9…CWEA motivo=ajena
+INFO:     127.0.0.1:57602 - "GET /api/ai/sessions/85633163-5218-46be-a11b-0bb09178d956 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57604 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57605 - "POST /api/ai/sessions/79f8ae5c-3665-4eb8-a2ff-20e9ccf71706/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57607 - "POST /api/ai/sessions/79f8ae5c-3665-4eb8-a2ff-20e9ccf71706/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57609 - "POST /api/ai/sessions/79f8ae5c-3665-4eb8-a2ff-20e9ccf71706/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57611 - "POST /api/ai/sessions/79f8ae5c-3665-4eb8-a2ff-20e9ccf71706/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57614 - "POST /api/docente/consistencia HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57617 - "POST /api/docente/consistencia HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57620 - "POST /api/docente/consistencia HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57628 - "POST /api/docente/consistencia HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:57647 - "GET /simulacion.html?caso=MED-007 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57647 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57648 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57651 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57647 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57648 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57651 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /api/caso?caso=MED-007 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57652 - "GET /assets/avatars/paciente-mujer-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57648 - "GET /assets/avatars/paciente-mujer-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57647 - "GET /assets/avatars/paciente-mujer-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57651 - "GET /assets/avatars/paciente-mujer-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57649 - "GET /assets/avatars/paciente-mujer-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57650 - "GET /assets/avatars/paciente-mujer-boca-O.webp HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F10BBB10>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DF250>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F11DC550>
+Fatal error on SSL protocol
+protocol: <asyncio.sslproto.SSLProtocol object at 0x00000212F11DE5D0>
+transport: <_ProactorSocketTransport closing fd=1324>
+Traceback (most recent call last):
+  File "C:\r\cm\backend\.venv\Lib\site-packages\edge_tts\communicate.py", line 555, in __stream
+    yield {"type": "audio", "data": data}
+GeneratorExit
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\asyncio\sslproto.py", line 697, in _write_appdata
+    self._do_write()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Python313\Lib\asyncio\sslproto.py", line 712, in _do_write
+    del self._write_backlog[0]
+        ~~~~~~~~~~~~~~~~~~~^^^
+IndexError: deque index out of range
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:57647 - "POST /api/ai/sessions/d54adac8-7ae8-4a37-aacd-110d81350ee4/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57647 - "GET /api/voz?texto=No+hay+evidencia+adicional+autorizada+para+esta+solicitud.&personaje=doctor&sexo=femenino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57676 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57677 - "POST /api/ai/sessions/fddecce4-9754-4221-b82c-4df638ceb704/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57682 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57683 - "POST /api/ai/sessions/f8bf8418-2841-4eaa-9d8c-3baa05db9e2b/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57687 - "POST /api/ai/sessions/d54adac8-7ae8-4a37-aacd-110d81350ee4/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57691 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57692 - "POST /api/ai/sessions/16c26e70-6aee-4c99-b6eb-f32edc1a629c/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57695 - "POST /api/ai/sessions/16c26e70-6aee-4c99-b6eb-f32edc1a629c/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57696 - "POST /api/ai/sessions/16c26e70-6aee-4c99-b6eb-f32edc1a629c/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57697 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57698 - "POST /api/ai/sessions/67becf97-67fa-4718-b424-b9a6b4d97457/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57700 - "POST /api/ai/sessions/67becf97-67fa-4718-b424-b9a6b4d97457/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57701 - "POST /api/ai/sessions/67becf97-67fa-4718-b424-b9a6b4d97457/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57702 - "GET /api/caso?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57703 - "GET /api/caso?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57704 - "GET /api/caso?caso=EME-101 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57714 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57714 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57715 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57717 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57716 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57718 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57719 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57714 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57715 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57716 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57716 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57728 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57728 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57789 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57788 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57787 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57787 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57787 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /api/docente/casos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57798 - "GET /api/docente/plantilla?formato=json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57803 - "GET /api/docente/plantilla?formato=xlsx HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "POST /api/docente/importaciones/validar?archivo=caso_invalido.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "POST /api/docente/importaciones/validar?archivo=plantilla_casos.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57787 - "POST /api/docente/importaciones/validar?archivo=plantilla_casos.xlsx HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58096 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58105 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58096 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58096 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58100 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58095 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58097 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58098 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /api/voz-fallo-provocado?texto=Evoluci%C3%B3n+quir%C3%BArgica%3A+Durante+la+intervenci%C3%B3n+present%C3%B3+un+sangrado+masivo+y+persistente+que+requiri%C3%B3+transfusi%C3%B3n+de+sangre.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58097 - "GET /api/voz?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58099 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58134 - "GET /api/voz-fallo-provocado?texto=No+hay+alergias+documentadas+en+la+ficha.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58135 - "GET /api/voz?texto=Evoluci%C3%B3n+quir%C3%BArgica%3A+Durante+la+intervenci%C3%B3n+present%C3%B3+un+sangrado+masivo+y+persistente+que+requiri%C3%B3+transfusi%C3%B3n+de+sangre.&personaje=doctor&sexo=masculino&intento=2 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58139 - "GET /api/voz-fallo-provocado?texto=No+hay+alergias+documentadas+en+la+ficha.&personaje=doctor&sexo=masculino&intento=2 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58139 - "GET /api/voz-fallo-provocado?texto=No+hay+alergias+documentadas+en+la+ficha.&personaje=doctor&sexo=masculino&intento=3 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58138 - "GET /api/voz?texto=Doctor%2C+puede+comenzar+con+el+interrogatorio.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58138 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58138 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58139 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58142 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58144 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58143 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58145 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58144 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58145 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58143 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58142 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58142 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58142 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58143 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58144 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58142 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58143 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58145 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58139 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58138 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58143 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58138 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58144 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58139 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58145 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58142 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58143 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58143 - "GET /api/voz-fallo-provocado?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58142 - "GET /api/voz-fallo-provocado?texto=Evoluci%C3%B3n+quir%C3%BArgica%3A+Durante+la+intervenci%C3%B3n+present%C3%B3+un+sangrado+masivo+y+persistente+que+requiri%C3%B3+transfusi%C3%B3n+de+sangre.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58142 - "GET /api/voz-fallo-provocado?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino&intento=2 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58142 - "GET /api/voz-fallo-provocado?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino&intento=3 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58147 - "GET /api/voz-fallo-provocado?texto=No+hay+alergias+documentadas+en+la+ficha.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58152 - "GET /api/voz-fallo-provocado?texto=Doctor%2C+puede+comenzar+con+el+interrogatorio.&personaje=doctor&sexo=masculino HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58168 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58168 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58169 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58171 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58173 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58175 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58175 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58174 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58184 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58187 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58183 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58188 - "GET /api/voz?texto=Evoluci%C3%B3n+quir%C3%BArgica%3A+Durante+la+intervenci%C3%B3n+present%C3%B3+un+sangrado+masivo+y+persistente+que+requiri%C3%B3+transfusi%C3%B3n+de+sangre.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58189 - "GET /api/voz?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58186 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58205 - "POST /api/ai/sessions/8e186707-3445-49e2-af75-439d1301948b/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58205 - "GET /api/voz?texto=El+dolor+empez%C3%B3+antes+de+la+cirug%C3%ADa%2C+pero+no+recuerdo+la+hora+exacta.&personaje=patient&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /simulacion.html?caso=CIR-005 HTTP/1.1" 200 OK
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212F2987B10>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x00000212D83F9090>
+Unclosed connection
+client_connection: Connection<ConnectionKey(host='speech.platform.bing.com', port=443, is_ssl=True, ssl=<ssl.SSLContext object at 0x00000212EFD3F7F0>, proxy=None, proxy_auth=None, proxy_headers_hash=None, server_hostname=None)>
+INFO:     127.0.0.1:58236 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58239 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58239 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /api/caso?caso=CIR-005 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58242 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58239 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58240 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58237 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /api/voz?texto=Evoluci%C3%B3n+quir%C3%BArgica%3A+Durante+la+intervenci%C3%B3n+present%C3%B3+un+sangrado+masivo+y+persistente+que+requiri%C3%B3+transfusi%C3%B3n+de+sangre.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58236 - "GET /api/voz?texto=Mart%C3%ADn+Rojas%2C+de+28+a%C3%B1os%2C+sexo+masculino%2C+Motivo+de+consulta%3A+Ingres%C3%B3+por+dolor+abdominal+intenso%3B+se+diagnostic%C3%B3+apendicitis+y+se+le+realiz%C3%B3+una+apendicectom%C3%ADa+de+urgencia.&personaje=doctor&sexo=masculino HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58241 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58282 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58283 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58284 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58285 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58286 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58287 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58282 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58283 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58285 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58297 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58297 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58297 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58297 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58302 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58303 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58306 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58305 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58305 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58305 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58303 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58304 - "GET /grupos.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58303 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58313 - "GET /js/grupos-alumno.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58305 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58304 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58315 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58303 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58314 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58314 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58314 - "GET /privacidad.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58314 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58332 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58332 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58333 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58334 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58336 - "GET /assets/consulta-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58337 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58332 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58333 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58335 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58337 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58333 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58332 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58332 - "GET /assets/consulta-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58362 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58362 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58363 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58367 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58366 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58364 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58362 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58363 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58365 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58362 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58363 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58367 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58365 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58365 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58365 - "GET /assets/consulta-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58387 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58387 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58388 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58389 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58391 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58392 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58390 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58389 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58390 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58391 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58392 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58392 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58428 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58428 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58429 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58431 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58430 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58432 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58433 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58431 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58433 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58430 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58432 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58432 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58432 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58442 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58443 - "POST /api/ai/sessions/7521bcfc-a452-4d0d-8b36-4889f5c069bc/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58446 - "POST /api/ai/sessions/7521bcfc-a452-4d0d-8b36-4889f5c069bc/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58448 - "POST /api/ai/sessions/7521bcfc-a452-4d0d-8b36-4889f5c069bc/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58449 - "POST /api/ai/sessions/7521bcfc-a452-4d0d-8b36-4889f5c069bc/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58451 - "POST /api/ai/sessions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58452 - "POST /api/ai/sessions/036f2672-77dd-4ae6-b262-5de6e0e60871/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58454 - "POST /api/ai/sessions/036f2672-77dd-4ae6-b262-5de6e0e60871/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58455 - "POST /api/ai/sessions/036f2672-77dd-4ae6-b262-5de6e0e60871/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58459 - "POST /api/ai/sessions/036f2672-77dd-4ae6-b262-5de6e0e60871/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58470 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58470 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58472 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58473 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58475 - "GET /assets/consulta-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58474 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58476 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58470 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58475 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58473 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /grupos.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/grupos-alumno.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /privacidad.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58487 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /assets/consulta-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /docente.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /grupos.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/grupos-alumno.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /privacidad.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /assets/consulta-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /docente.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /grupos.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/grupos-alumno.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /privacidad.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /assets/avatars/doctor-800.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58491 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58488 - "GET /docente.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /grupos.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/grupos-alumno.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /privacidad.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /simulacion.html?especialidad=emergencias HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58490 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58489 - "GET /docente.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /grupos.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58487 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58489 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58491 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58488 - "GET /js/grupos-alumno.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58490 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58484 - "GET /privacidad.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58484 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58579 - "GET /api/ai/status HTTP/1.1" 200 OK

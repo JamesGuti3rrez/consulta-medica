@@ -1,0 +1,179 @@
+--- 2026-12-17T09:54:09 servidor grupos en http://127.0.0.1:56435
+INFO:     Started server process [21512]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:56435 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56441 - "GET /api/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57854 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57855 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57857 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57854 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /docente.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57856 - "GET /css/docente.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /css/grupos.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57858 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57858 - "GET /js/docente.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /js/grupos-doctor.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57858 - "GET /assets/docente-icons.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57858 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /docente.html?seccion=grupos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57853 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57856 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57857 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57856 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57853 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57855 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57873 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57857 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57856 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57857 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57857 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57857 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/docente/casos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "POST /api/grupos/doctor HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57857 - "GET /api/docente/casos HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57857 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "POST /api/grupos/doctor HTTP/1.1" 409 Conflict
+INFO:     127.0.0.1:57856 - "POST /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181/miembros HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "POST /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181/miembros HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "POST /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181/actividades HTTP/1.1" 201 Created
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57950 - "GET /index.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57950 - "GET /css/tailwind-portada.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57951 - "GET /css/styles.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57952 - "GET /css/landing.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57953 - "GET /css/perfil.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /assets/consulta-1600.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57955 - "GET /vendor/supabase.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57950 - "GET /js/auth.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57952 - "GET /js/landing.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /js/perfil.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57954 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57856 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /simulacion.html?actividad=ec58118f-c779-4006-99fc-2ad884992871 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /css/simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57975 - "GET /css/tailwind-simulacion.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57980 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57981 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57982 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57979 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57966 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57979 - "GET /js/labios.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /js/simulacion.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57975 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "GET /api/grupos/actividades/ec58118f-c779-4006-99fc-2ad884992871 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57982 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57980 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57982 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57975 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57981 - "POST /api/grupos/actividades/ec58118f-c779-4006-99fc-2ad884992871/iniciar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57981 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57975 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57982 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57979 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57980 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57966 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57981 - "GET /simulacion.html?actividad=ec58118f-c779-4006-99fc-2ad884992871 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57981 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57979 - "GET /css/simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58006 - "GET /assets/avatars/doctor-1280.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58005 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58004 - "GET /css/tailwind-simulacion.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58007 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58005 - "GET /js/labios.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58004 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58006 - "GET /js/simulacion.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58007 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58007 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58007 - "GET /api/voz/estado HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58006 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58007 - "GET /api/grupos/actividades/ec58118f-c779-4006-99fc-2ad884992871 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58004 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58007 - "GET /assets/avatars/doctor-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58005 - "GET /assets/avatars/doctor-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57979 - "GET /assets/avatars/doctor-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57981 - "GET /assets/avatars/doctor-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58006 - "GET /assets/avatars/doctor-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58004 - "POST /api/grupos/actividades/ec58118f-c779-4006-99fc-2ad884992871/iniciar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58007 - "GET /assets/avatars/paciente-hombre-boca-O.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57979 - "GET /assets/avatars/paciente-hombre-boca-A.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58006 - "GET /assets/avatars/paciente-hombre-cabeza.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58005 - "GET /assets/avatars/paciente-hombre-boca-E.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57981 - "GET /assets/avatars/paciente-hombre-boca-pequena.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58004 - "GET /assets/avatars/paciente-hombre-1280.webp HTTP/1.1" 304 Not Modified
+[diagnosticos] Falta la tabla diagnosticos_finales (migración 0007). La consulta se cierra sin registro por intentos.
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:58006 - "POST /api/ai/sessions/e3677907-a868-455b-88d9-d8205b2b2d8b/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58029 - "POST /api/grupos/actividades/ec58118f-c779-4006-99fc-2ad884992871/iniciar HTTP/1.1" 200 OK
+[diagnosticos] Falta la tabla diagnosticos_finales (migración 0007). La consulta se cierra sin registro por intentos.
+[intentos] Supabase respondió HTTP 404 en intentos: {"code":"PGRST205","details":null,"hint":null,"message":"Could not find the table 'public.intentos' in the schema cache"}
+INFO:     127.0.0.1:58034 - "POST /api/ai/sessions/16e9537b-fe62-4282-8ba2-a62d5d19697a/finish HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58043 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58053 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58054 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58057 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58058 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58054 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58055 - "GET /index.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58054 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /assets/consulta-1600.webp HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58057 - "GET /css/perfil.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /css/tailwind-portada.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58058 - "GET /css/landing.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58058 - "GET /js/landing.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /js/perfil.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58056 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58058 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58058 - "GET /docente.html HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58056 - "GET /css/docente.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /css/grupos.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58058 - "GET /css/styles.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /js/auth.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58054 - "GET /js/docente.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58057 - "GET /vendor/supabase.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58055 - "GET /api/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58054 - "GET /assets/docente-icons.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /js/grupos-doctor.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58057 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58053 - "GET /api/docente/sesion HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58072 - "GET /api/grupos/doctor HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58075 - "GET /api/grupos/doctor/d7caf545-486c-4c75-9024-4e0cf3996181 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58080 - "GET /api/grupos/doctor HTTP/1.1" 403 Forbidden
+INFO:     127.0.0.1:58580 - "GET /api/ai/status HTTP/1.1" 200 OK

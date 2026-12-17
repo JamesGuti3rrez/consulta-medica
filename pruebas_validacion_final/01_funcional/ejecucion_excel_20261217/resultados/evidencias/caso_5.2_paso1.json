@@ -1,0 +1,52 @@
+{
+  "id": "ec58118f-c779-4006-99fc-2ad884992871",
+  "activa": true,
+  "titulo": "Control anual en consulta",
+  "case_id": "MED-008",
+  "grupo_id": "d7caf545-486c-4c75-9024-4e0cf3996181",
+  "creado_en": "2026-12-17T15:00:39.735968+00:00",
+  "resultados": [
+    {
+      "alumno_id": "addce108-fe33-41ac-a2ed-0c0da41f33c7",
+      "nombre": "Alumna Uno",
+      "email": "selenium-c7bd2bbf21a0@example.com",
+      "miembro_activo": true,
+      "estado": "finalizada",
+      "iniciado_en": "2026-12-17T15:00:48.982925+00:00",
+      "finalizado_en": "2026-12-17T15:01:02.521895+00:00",
+      "duracion_segundos": 13,
+      "diagnostico": "Carcinoma basocelular",
+      "acierto": null,
+      "puntaje_diagnostico": null,
+      "motivo": null,
+      "puntaje_proceso": 0.0
+    },
+    {
+      "alumno_id": "742c5642-0af7-4ea7-be01-dd3c69dcd2a8",
+      "nombre": "Alumno Dos",
+      "email": "selenium-cce7e46c915b@example.com",
+      "miembro_activo": true,
+      "estado": "finalizada",
+      "iniciado_en": "2026-12-17T15:01:08.255322+00:00",
+      "finalizado_en": "2026-12-17T15:01:13.372951+00:00",
+      "duracion_segundos": 5,
+      "diagnostico": "Queratosis actínica",
+      "acierto": null,
+      "puntaje_diagnostico": null,
+      "motivo": null,
+      "puntaje_proceso": 0.0
+    }
+  ],
+  "resumen": {
+    "asignados": 2,
+    "iniciados": 2,
+    "finalizados": 2,
+    "pendientes_revision": 0,
+    "aciertos": 0,
+    "entregas_evaluadas": 0,
+    "tasa_acierto": null,
+    "tiempo_promedio_segundos": 9,
+    "puntaje_diagnostico_promedio": null,
+    "puntaje_proceso_promedio": 0.0
+  }
+}

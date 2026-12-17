@@ -16,15 +16,15 @@ Los archivos de resultados conservan la fecha de la corrida a la que pertenecen.
 
 | Batería | Enfoque | Código y evidencia | Informe |
 |:--|:--|:--|:--|
-| [01 · Funcional](01_funcional/README.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación | [PDF](01_funcional/01_Prueba_funcional_Validacion_final.pdf) |
+| [01 · Funcional](01_funcional/README.md) | Criterios y recorridos clínicos | Motor clínico y suites de aceptación; casos del Excel con Selenium y el modelo real ([17/12](01_funcional/ejecucion_excel_20261217/README.md)) | [PDF](01_funcional/01_Prueba_funcional_Validacion_final.pdf) |
 | [02 · Unitaria](02_unitaria/README.md) | Funciones y reglas aisladas | pytest y pruebas frontend | [PDF](02_unitaria/02_Prueba_unitaria_Validacion_final.pdf) |
 | [03 · Caja negra](03_caja_negra/README.md) | Comportamiento observable desde UI y API | Playwright y escenarios HTTP | [PDF](03_caja_negra/03_Prueba_caja_negra_Validacion_final.pdf) |
 | [04 · Caja blanca](04_caja_blanca/README.md) | Estructura interna y cobertura | pytest-cov y mapa de módulos | [PDF](04_caja_blanca/04_Prueba_caja_blanca_Validacion_final.pdf) |
 | [05 · Integración](05_integracion/README.md) | Comunicación entre API, servicios y persistencia | API con almacenes de prueba | [PDF](05_integracion/05_Prueba_integracion_Validacion_final.pdf) |
 | [06 · Agentes](06_agentes/README.md) | Enrutamiento, evidencia, seguridad y calidad de respuestas | Evaluación agéntica con Groq/LangSmith | [PDF](06_agentes/06_Prueba_agentes_Validacion_final.pdf) |
-| [07 · Carga](07_carga/README.md) | Latencia, caudal y errores bajo concurrencia | Arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
+| [07 · Carga](07_carga/README.md) | Latencia, caudal y errores bajo concurrencia | Locust contra el backend local con Groq (16/12) y arnés TA-024 | [PDF](07_carga/07_Prueba_carga_Validacion_final.pdf) |
 | [08 · Humo](08_humo/README.md) | Disponibilidad del recorrido esencial tras el arranque | API y navegador Chromium | [PDF](08_humo/08_Prueba_humo_Validacion_final.pdf) |
-| [09 · End to end](09_e2e/README.md) | Recorridos completos de invitado, alumno y doctor por la interfaz | Playwright (Chromium) contra el sitio publicado | [PDF](09_e2e/09_Prueba_e2e_Validacion_final.pdf) |
+| [09 · End to end](09_e2e/README.md) | Recorridos completos de invitado, alumno y doctor por la interfaz | Playwright (Chromium) contra el sitio publicado; Selenium con video y el modelo real ([17/12](09_e2e/selenium_20261217/README.md)) | [PDF](09_e2e/09_Prueba_e2e_Validacion_final.pdf) |
 
 Las versiones editables en Word están en [Documentos Individuales](../Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/). 
 

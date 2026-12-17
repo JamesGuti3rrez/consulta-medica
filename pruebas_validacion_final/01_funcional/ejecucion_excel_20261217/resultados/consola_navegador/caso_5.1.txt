@@ -1,0 +1,2 @@
+--- profesor
+SEVERE http://127.0.0.1:56435/api/grupos/doctor - Failed to load resource: the server responded with a status of 409 (Conflict)

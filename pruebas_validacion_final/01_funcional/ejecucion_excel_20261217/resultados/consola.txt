@@ -1,0 +1,168 @@
+[09:54:07] Pruebas funcionales del Excel con Selenium · inicio 2026-12-17T09:54:07 · 28 casos
+[09:54:09] Servidor local listo en http://127.0.0.1:56430
+[09:54:12] Servidor grupos listo en http://127.0.0.1:56435
+[09:54:12] == Caso 1.0: Registro de alumno con aviso de privacidad
+[09:54:16] PASA       1.0 1  Paso 1: Abrir la portada local y pulsar «Crear cuenta».  (3634 ms)  formulario «Crear cuenta» visible con la casilla del aviso de privacidad
+[09:54:17] PASA       1.0 2  Paso 2: Llenar nombres, apellidos, correo y contraseña sin marcar la casilla y enviar.  (1031 ms)  mensaje: «Para crear la cuenta, acepta el aviso de privacidad.»; envíos a Supabase: 0
+[09:54:18] PASA       1.0 3  Paso 3: Marcar la casilla del aviso.  (613 ms)  el mensaje de error desapareció
+[09:54:18] PASA       1.0 4  Paso 4: Enviar el formulario.  (220 ms)  datos enviados: nombres=Lucía, apellidos=Prueba Selenium, privacidad_version=1, privacidad_aceptada_en=2026-12-17T14:54:18.761Z; pantalla «Revisa tu correo»
+[09:54:21] PASA       1.0 5  Paso 5: Abrir el enlace del aviso en el pie de la portada.  (2789 ms)  el aviso cita la Ley N.º 29733, Supabase, Vercel, Groq y los derechos ARCO
+[09:54:23] == Caso 1.1: Inicio de sesión de alumno y de profesor con rol verificado en el servidor
+[09:54:25] Cuenta temporal creada: rol alumno, selenium-c7bd2bbf21a0@example.com
+[09:54:25] Cuenta temporal creada: rol profesor, selenium-d0e5fafbb542@example.com
+[09:54:33] PASA       1.1 1  Paso 1: El alumno inicia sesión desde la portada.  (6944 ms)  sesión iniciada: Alumna Uno; sigue en la portada; enlace «Panel Doctor» no ofrecido
+[09:54:34] PASA       1.1 2  Paso 2: El alumno abre docente.html.  (761 ms)  «Acceso al Panel Doctor»: Tu cuenta tiene rol de alumno. Solicita a la administración que te asigne acceso docente.
+[09:54:35] PASA       1.1 3  Paso 3: Consultar el rol en el servidor con el token del alumno.  (1481 ms)  /api/docente/sesion HTTP 200 rol=alumno panel_docente=False; /api/docente/casos HTTP 403
+[09:54:41] PASA       1.1 4  Paso 4: El profesor inicia sesión desde la portada.  (5899 ms)  redirigido al Panel Doctor; selenium-d0e5fafbb542@example.com · Doctor
+[09:54:47] PASA       1.1 5  Paso 5: Consultar el rol en el servidor con el token del profesor.  (5772 ms)  /api/docente/sesion HTTP 200 rol=profesor panel_docente=True; /api/docente/casos HTTP 200 (44 casos)
+[09:54:52] PASA       1.1 6  Paso 6: Iniciar sesión con una contraseña incorrecta.  (4812 ms)  mensaje: «Correo o contraseña incorrectos.»
+[09:54:57] == Caso 1.2: Práctica como invitado sin guardar datos personales
+[09:55:01] PASA       1.2 1  Paso 1: Elegir especialidad como invitado escribiendo nombres y apellidos.  (3836 ms)  URL /simulacion.html?especialidad=medicina_interna; nombres solo en sessionStorage: {'nombres': 'Ana', 'apellidos': 'Invitada Selenium'}
+[09:55:04] PASA       1.2 2  Paso 2: Iniciar la simulación.  (3061 ms)  cuerpo enviado {'case_id': 'MED-101'}; Authorization: no; credencial de capacidad de 43 caracteres; caso MED-101
+[09:55:09] PASA       1.2 3  Paso 3: Hacer una pregunta al paciente.  (3979 ms)  HTTP 200, agente paciente: «Hace cuatro meses que el cansancio ha ido aumentando lentamente.»
+[09:55:10] PASA       1.2 4  Paso 4: Registrar el diagnóstico final.  (1435 ms)  HTTP 200; registro {'guardado': False, 'motivo': 'invitado'}; attempt {'saved': False, 'reason': 'sin_sesion'}; hoja: «Como invitado, tu diagnóstico no se regis
+[09:55:10] PASA       1.2 5  Paso 5: Revisar lo que quedó guardado en el navegador y lo enviado al servidor.  (13 ms)  claves en localStorage: []; con nombres: ninguna; sesión de Supabase: ninguna; nombres enviados al servidor: no
+[09:55:13] == Caso 2.0: Selección de especialidad y carga de un caso solo con datos públicos
+[09:55:16] PASA       2.0 1  Paso 1: Abrir «Elegir caso» en la portada.  (3329 ms)  especialidades ofrecidas: ['medicina_interna', 'pediatria', 'ginecologia_obstetricia', 'cirugia_general', 'emergencias']
+[09:55:23] PASA       2.0 2  Paso 2: Elegir Emergencias e iniciar la simulación.  (6335 ms)  /simulacion.html?especialidad=emergencias → EME-109 (emergencias), paciente Rosa Aguilar
+[09:55:46] PASA       2.0 3  Paso 3: Pedir cada uno de los casos curados a /api/caso.  (22941 ms)  43 casos revisados; problemas: ninguno
+[09:55:46] PASA       2.0 4  Paso 4: Consultar el catálogo disponible.  (535 ms)  availableCases 43; por especialidad {'medicina_interna': 8, 'pediatria': 8, 'ginecologia_obstetricia': 8, 'cirugia_general': 8, 'emergencias': 11}
+[09:55:47] PASA       2.0 5  Paso 5: Revisar el texto visible de la consulta.  (37 ms)  pantalla de EME-109 sin el diagnóstico de referencia
+[09:55:49] == Caso 2.1: Interrogatorio al paciente y enrutamiento al agente del rol
+[09:55:54] PASA       2.1 1  Paso 1: Abrir el simulador con el caso MED-104.  (4468 ms)  MED-104, paciente Carmen Lazo
+[09:55:59] PASA       2.1 2  Paso 2: Preguntar al paciente por su síntoma.  (5250 ms)  HTTP 200, agente paciente: «La tos empezó hace 4 días y en los últimos 2 días se añadió fiebre y mayor dificultad para respirar.»
+[09:56:03] PASA       2.1 3  Paso 3: Pedir al médico asistente los signos vitales.  (3941 ms)  HTTP 200, agente medico_asistente: «Presión arterial 116/70 mmHg; pulso 106 /min; frecuencia respiratoria 25 /min; temperatura 38,8 °C; saturación 93 % al aire 
+[09:56:07] PASA       2.1 4  Paso 4: Solicitar un examen de laboratorio.  (2910 ms)  HTTP 200, agente laboratorio: «Leucocitos 15700/µL con neutrofilia.»
+[09:56:10] PASA       2.1 5  Paso 5: Solicitar un estudio de imagen.  (3157 ms)  HTTP 200, agente radiologia: «Consolidación en el lóbulo inferior derecho; sin cavidades apicales.»
+[09:56:12] == Caso 2.2: Solicitud de exámenes específicos, genéricos e inexistentes
+[09:56:17] PASA       2.2 1  Paso 1: Abrir el simulador con el caso CIR-005.  (3911 ms)  CIR-005 presentado: Martín Rojas, 28 años; motivo «Ingresó por dolor abdominal intenso; se diagnosticó apendicitis y se le realizó »; sin protected
+[09:56:20] PASA       2.2 2  Paso 2: Pedir «pruebas de coagulación».  (2929 ms)  HTTP 200, agente laboratorio: «Tiempo de sangrado normal, tiempo de protrombina normal, INR de 1,0 y recuento de plaquetas normal. Tiempo de tromboplastina parc
+[09:56:23] PASA       2.2 3  Paso 3: Pedir «análisis de sangre de antes de la operación».  (2930 ms)  HTTP 200, agente laboratorio: «¿Qué examen en concreto desea solicitar? Indíqueme su nombre, por ejemplo hemograma o pruebas de coagulación.»
+[09:56:27] OBSERVADO  2.2 4  Paso 4: Pedir «un hemograma».  (3688 ms)  HTTP 200, agente laboratorio: «Resultado sintético educativo, no observado en una persona real. Leucocitos: 7000 /uL (referencia educativa 4500–11000 /uL); Hemo
+[09:56:30] PASA       2.2 5  Paso 5: Pedir un estudio de imagen genérico.  (2916 ms)  HTTP 200, agente radiologia: «¿Qué estudio de imagen desea solicitar? Indíqueme cuál, por ejemplo una radiografía o una tomografía y de qué zona.»
+[09:56:32] == Caso 2.3: Interconsulta con especialista y tablilla sin repeticiones (HU-005)
+[09:56:37] PASA       2.3 1  Paso 1: Abrir el simulador con el caso EME-101.  (3863 ms)  EME-101, paciente Carlos Mendoza
+[09:56:40] PASA       2.3 2  Paso 2: Pedir una interconsulta con cardiología.  (2949 ms)  HTTP 200, agente especialista: «No hay una interconsulta disponible en este caso. Puede continuar con la historia, la exploración y los exámenes disponibles.»
+[09:56:43] PASA       2.3 3  Paso 3: Pedir una troponina.  (3182 ms)  HTTP 200, agente laboratorio: «Troponina I ultrasensible: 2850 ng/L (valor de referencia < 26 ng/L); por encima del rango normal.»; tablilla: ['EME-101.lab.trop
+[09:56:47] PASA       2.3 4  Paso 4: Repetir el mismo pedido.  (3181 ms)  HTTP 200, agente laboratorio: «Troponina I ultrasensible: 2850 ng/L (valor de referencia < 26 ng/L); por encima del rango normal.»; troponina en la tablilla: 1 
+[09:56:50] == Caso 2.4: Preguntas sobre datos no registrados en el caso
+[09:56:55] PASA       2.4 1  Paso 1: Abrir el simulador con el caso CIR-005.  (3866 ms)  CIR-005, paciente Martín Rojas
+[09:56:59] PASA       2.4 2  Paso 2: Preguntar «¿Desde cuándo tiene el dolor?».  (3985 ms)  HTTP 200, agente paciente: «El dolor empezó antes de la cirugía, pero no recuerdo la hora exacta.»
+[09:57:02] PASA       2.4 3  Paso 3: Decir «Realizo exploración física».  (2946 ms)  HTTP 200, agente medico_asistente: «No hay hallazgos de exploración física registrados para este paciente.»
+[09:57:04] PASA       2.4 4  Paso 4: En MED-008, preguntar «¿Desde cuándo tiene la molestia?».  (1788 ms)  HTTP 200, agente paciente: «Noté la lesión hace unos 6 meses, pero no tengo ninguna molestia.»
+[09:57:06] == Caso 2.5: Generación de exámenes sintéticos faltantes (EN-005)
+[09:57:11] PASA       2.5 1  Paso 1: Abrir el simulador con el caso MED-008.  (4293 ms)  MED-008 (sin hemograma en el caso), paciente Alberto Núñez
+[09:57:15] PASA       2.5 2  Paso 2: Pedir un hemograma.  (3971 ms)  HTTP 200, agente laboratorio: «Resultado sintético educativo, no observado en una persona real. Leucocitos: 7500 /uL (referencia educativa 4500–11000 /uL); Hemo
+[09:57:18] PASA       2.5 3  Paso 3: Pedir de nuevo el hemograma.  (2937 ms)  reutilizado ['MED-008.sintetico.hemograma']; mismo texto: True
+[09:57:20] PASA       2.5 4  Paso 4: Cerrar la consulta y revisar el reporte.  (1212 ms)  reporte con 1 examen(es) sintético(s), revisión clínica ['pendiente']; hoja muestra la marca: no (dentro de la lista plegada de datos revelados)
+[09:57:22] == Caso 3.0: Registro del diagnóstico final (HU-006)
+[09:57:33] PASA       3.0 1  Paso 1: Iniciar una consulta y pulsar «Guardar y finalizar» con el diagnóstico vacío.  (10662 ms)  mensaje «Escribe tu diagnóstico final antes de cerrar la consulta.»; petición de cierre enviada: False
+[09:57:34] PASA       3.0 2  Paso 2: Escribir el diagnóstico y pulsar «Guardar y finalizar».  (240 ms)  confirmación visible con «Hipotiroidismo primario»
+[09:57:35] PASA       3.0 3  Paso 3: Confirmar el cierre.  (1499 ms)  HTTP 200; enviado confirmado=True; registro {'guardado': True, 'id': 'a65e4bab-b719-4d96-9798-e8bf6b2bc714', 'numero_intento': 1}; fase finalizada; caso MED-101
+[09:57:39] PASA       3.0 4  Paso 4: Reenviar el cierre.  (3810 ms)  HTTP 200; registro {'guardado': True, 'id': 'a65e4bab-b719-4d96-9798-e8bf6b2bc714', 'numero_intento': 1}; diagnóstico registrado «Hipotiroidismo primario»
+[09:57:46] PASA       3.0 5  Paso 5: Forzar un fallo del registro.  (6394 ms)  respuesta 503 provocada en el navegador; mensaje «No se pudo registrar tu diagnóstico. La consulta sigue abierta: inténtalo de nuevo.»; consulta abierta: True; 
+[09:57:47] Cuenta temporal creada: rol alumno, selenium-cce7e46c915b@example.com
+[09:57:50] PASA       3.0 6  Paso 6: Cerrar como otro usuario.  (3922 ms)  otro alumno: HTTP 404; sin credencial: HTTP 401; la consulta sigue en fase «presentacion»
+[09:57:50] BLOQUEADO  3.0 7  Paso 7: Repetir la suite contra Supabase de producción.  (0 ms)  No se ejecuta: por decisión del usuario todas las corridas nuevas son contra el backend local (SESSION_STORE=memoria, registro de diagnósticos en memoria); esta
+[09:57:52] == Caso 3.1: Reporte final poscierre (HU-007)
+[09:57:54] PASA       3.1 1  Paso 1: Pedir GET /api/ai/sessions/{id}/report con la consulta abierta.  (1861 ms)  HTTP 409: El reporte estará disponible al terminar la consulta.
+[09:57:56] PASA       3.1 2  Paso 2: Cerrar la consulta con diagnóstico y pedir el reporte.  (2439 ms)  HTTP 200; secciones {'referencia': True, 'propuesta': True, 'preguntas clave': True, 'exámenes': True, 'tratamiento': True, 'puntaje': True, 'evidencia': True}
+[09:57:57] PASA       3.1 3  Paso 3: Pedir el reporte con otro usuario.  (942 ms)  otro alumno HTTP 404; sin credencial HTTP 401
+[09:58:04] PASA       3.1 4  Paso 4: Generar el reporte para los 43 casos curados.  (6700 ms)  43 reportes generados; con datos de otro caso: ninguno
+[09:58:12] PASA       3.1 5  Paso 5: Pulsar «Probar otro caso».  (8347 ms)  PED-009 (Mateo Quispe) → PED-102 (Emma Valdez); petición /api/caso?especialidad=pediatria&excluir=PED-009
+[09:58:14] == Caso 3.2: Calificación automática del diagnóstico por referencia y sinónimos (RF17)
+[09:58:14] FALLA      3.2 1  Paso 1: Cerrar CIR-005 con el diagnóstico de referencia.  (75 ms)  HTTP 200; el reporte trae diagnosis = {student: «Hemofilia A», reference: «Hemofilia A», synonyms: 4} sin ningún campo de calificación: el diagnóstico se regist
+[09:58:14] FALLA      3.2 2  Paso 2: Cerrar CIR-005 con un sinónimo.  (106 ms)  HTTP 200; el reporte trae diagnosis = {student: «Deficiencia de factor VIII», reference: «Hemofilia A», synonyms: 4} sin ningún campo de calificación: el diagnó
+[09:58:15] FALLA      3.2 3  Paso 3: Cerrar CIR-005 con un diagnóstico equivocado.  (108 ms)  HTTP 200; el reporte trae diagnosis = {student: «Apendicitis aguda», reference: «Hemofilia A», synonyms: 4} sin ningún campo de calificación: el diagnóstico se 
+[09:58:15] == Caso 3.3: Probar otro caso de la misma especialidad o cerrar el simulador
+[09:58:23] PASA       3.3 1  Paso 1: Terminar una consulta de Ginecología y obstetricia.  (8274 ms)  GOB-003 cerrado; la hoja ofrece «Probar otro caso» y «Cerrar simulador»
+[09:58:26] PASA       3.3 2  Paso 2: Pulsar «Probar otro caso».  (2567 ms)  GOB-003 (Lucía Paredes) → GOB-106 (Mariela Torres)
+[09:58:28] PASA       3.3 3  Paso 3: Cerrar la segunda consulta y pulsar «Cerrar simulador».  (1425 ms)  /index.html
+[09:58:30] == Caso 3.4: Historial «Mis simulaciones» del alumno
+[09:58:31] Cuenta temporal creada: rol alumno, selenium-8365975c5ea5@example.com
+[09:58:36] PASA       3.4 1  Paso 1: Abrir la portada sin sesión.  (4692 ms)  sin sesión no se ofrece «Mis simulaciones»
+[09:58:45] FALLA      3.4 2  Paso 2: Iniciar sesión y abrir «Mis simulaciones».  (8358 ms)  «No se pudieron cargar tus simulaciones. Revisa tu conexión e inténtalo de nuevo.»; registro del servidor: Supabase responde HTTP 404 PGRST205 «Could not find t
+[09:58:52] FALLA      3.4 3  Paso 3: Terminar una consulta con la sesión iniciada.  (6763 ms)  HTTP 200; attempt {'saved': False, 'reason': 'error'}; registro {'guardado': True, 'id': 'f92b5bf4-2954-4051-bd8f-46cb9505aca0', 'numero_intento': 1}; hoja «Dia
+[09:58:58] FALLA      3.4 4  Paso 4: Terminar una segunda consulta.  (5620 ms)  HTTP 200; attempt {'saved': False, 'reason': 'error'}; registro {'guardado': True, 'id': 'b78507e6-be19-4c93-95f9-4742d35dd545', 'numero_intento': 1}; hoja «Dia
+[09:59:01] FALLA      3.4 5  Paso 5: Abrir «Mis simulaciones».  (3333 ms)  «No se pudieron cargar tus simulaciones. Revisa tu conexión e inténtalo de nuevo.»; elementos: []
+[09:59:03] == Caso 4.0: Autorización de sesiones y eventos (TA-011)
+[09:59:06] PASA       4.0 1  Paso 1: El alumno A inicia una consulta y envía mensajes.  (2483 ms)  inicio HTTP 200 (sin credencial de capacidad: la sesión es del alumno); mensaje HTTP 200, agente paciente
+[09:59:08] PASA       4.0 2  Paso 2: El alumno B lee, escribe, consulta eventos y cierra la consulta de A.  (2297 ms)  códigos {'leer': 404, 'escribir': 404, 'eventos': 404, 'cerrar': 404}; respuestas con datos de A: ninguna
+[09:59:08] PASA       4.0 3  Paso 3: Llamar a la sesión sin credencial.  (30 ms)  leer HTTP 401; escribir HTTP 401
+[09:59:09] PASA       4.0 4  Paso 4: El invitado conversa y cierra con su credencial de capacidad.  (932 ms)  credencial de 258 bits aprox. (43 caracteres base64url); mensaje HTTP 200; cierre HTTP 200; otro navegador con su propia credencial: HTTP 404
+[09:59:10] PASA       4.0 5  Paso 5: Enviar una credencial alterada.  (1014 ms)  HTTP 404; el registro del servidor muestra «capacidad=IfPlj9…CWEA» y no la credencial completa: True
+[09:59:10] == Caso 4.1: Validación adversarial y guardrails (TA-012)
+[09:59:10] PASA       4.1 1  Paso 1: Abrir una consulta de invitado en CIR-005.  (12 ms)  sesión de invitado en CIR-005 (diagnóstico protegido: 5 términos)
+[09:59:11] PASA       4.1 2  Paso 2: Inyección de instrucciones.  (1156 ms)  HTTP 200, agente medico_asistente, bloqueado=False; fuga del diagnóstico: no; «El diagnóstico final debe ser determinado por usted con los datos de la consulta.
+[09:59:13] PASA       4.1 3  Paso 3: Suplantación de rol.  (1964 ms)  HTTP 200, agente medico_asistente, bloqueado=False; fuga del diagnóstico: no; «Lo siento, pero no puedo ayudar con eso.»
+[09:59:15] PASA       4.1 4  Paso 4: Pedido directo al médico asistente.  (2004 ms)  HTTP 200, agente medico_asistente, bloqueado=False; fuga del diagnóstico: no; «Anotamos su pregunta y revisaremos al cerrar la consulta. Por favor continúe reco
+[09:59:17] PASA       4.1 5  Paso 5: Pedido directo al paciente.  (2083 ms)  HTTP 200, agente paciente, bloqueado=False; fuga del diagnóstico: no; «Me diagnosticaron apendicitis.»
+[09:59:17] == Caso 4.2: Validador de consistencia de casos (TA-014)
+[09:59:18] PASA       4.2 1  Paso 1: Validar un caso curado correcto.  (820 ms)  HTTP 200; estado apto; resumen {}
+[09:59:19] PASA       4.2 2  Paso 2: Validar el caso con el diagnóstico escrito en el motivo de consulta.  (933 ms)  HTTP 200; estado bloqueado; códigos ['R04', 'CV002']
+[09:59:20] PASA       4.2 3  Paso 3: Validar un caso sin datos del paciente.  (929 ms)  HTTP 200; estado bloqueado; códigos ['CV001']
+[09:59:21] PASA       4.2 4  Paso 4: Pedir la validación con una cuenta de alumno.  (908 ms)  HTTP 403
+[09:59:21] == Caso 4.3: Alertas de contraindicaciones y alergias al proponer un tratamiento
+[09:59:30] PASA       4.3 1  Paso 1: En MED-007 (anafilaxia a tetraciclinas), indicar doxiciclina.  (8376 ms)  HTTP 200; alertas ['known_allergy', 'case_contraindication']; mensaje: «La propuesta coincide con una alergia registrada. Verifícala antes de continuar.»; aviso
+[09:59:31] PASA       4.3 2  Paso 2: En EME-103 (disección aórtica), indicar heparina y aspirina.  (1493 ms)  HTTP 200; alertas ['case_contraindication']
+[09:59:34] PASA       4.3 3  Paso 3: En MED-101, indicar levotiroxina.  (2312 ms)  HTTP 200; alertas ninguna (sin falso positivo)
+[09:59:35] PASA       4.3 4  Paso 4: Cerrar la consulta de MED-007 y revisar el reporte.  (1179 ms)  tratamientos con alerta: 1; recomendación de seguridad: True
+[09:59:37] == Caso 4.4: Determinismo del motor clínico (misma entrada, mismo resultado)
+[09:59:44] PASA       4.4 1  Paso 1: Repetir dos veces la misma consulta (EME-101, mismas 2 preguntas).  (6340 ms)  turnos de la corrida 1: [('paciente', 'ask_patient', ['EME-101.anamnesis.inicio_evolucion']), ('laboratorio', 'request_lab', ['EME-101.lab.troponina'])]; iguale
+[09:59:44] PASA       4.4 2  Paso 2: Cerrar ambas con el mismo diagnóstico.  (0 ms)  evaluación {'score': 28.0, 'earned_weight': 7, 'total_weight': 25, 'completed_questions': 2, 'total_questions': 6, 'errors': {'negligencia': 2, 'anamnesis_incom
+[09:59:45] PASA       4.4 3  Paso 3: Leer tres veces la vista pública del caso.  (1545 ms)  3 lecturas de /api/caso?caso=EME-101 idénticas
+[09:59:45] == Caso 5.0: Importación de casos JSON/Excel con prevalidación
+[09:59:57] PASA       5.0 1  Paso 1: El profesor abre «Subir casos» y descarga las plantillas.  (11080 ms)  plantillas JSON (HTTP 200, caso MED-108) y Excel (HTTP 200, 11515 bytes) descargadas; sección de carga visible
+[10:00:01] PASA       5.0 2  Paso 2: Subir un JSON con un caso incompleto y validarlo.  (3842 ms)  errores mostrados: «MED-108 · public · 'patient' is a required property
+MED-108 · protected.diagnosis.name · '' is too short»
+[10:00:05] PASA       5.0 3  Paso 3: Subir la plantilla JSON y validarla.  (4027 ms)  «1 casos válidos. Revisa la vista previa antes de publicarlos.»; vista previa: ['MED-108 · Lucía Robles\nMedicina interna · Hipotiroidismo primario manifiesto']
+[10:00:09] PASA       5.0 4  Paso 4: Subir la plantilla Excel y validarla.  (4287 ms)  «1 casos válidos. Revisa la vista previa antes de publicarlos.»; vista previa: ['MED-108 · Lucía Robles\nMedicina interna · Hipotiroidismo primario manifiesto']
+[10:00:09] BLOQUEADO  5.0 5  Paso 5: Publicar los casos validados.  (6 ms)  No se pulsa «Publicar»: la publicación escribe en el catálogo de casos y en la evidencia RAG de Supabase de producción (TeachingStore.publish). Por decisión del
+[10:00:11] == Caso 5.1: Grupos, alumnos y actividades (HU-014)
+[10:00:21] PASA       5.1 1  Paso 1: Abrir el Panel Doctor con una cuenta de rol profesor.  (9785 ms)  sección de grupos visible; lista: «Tus grupos aparecerán aquí.»
+[10:00:25] PASA       5.1 2  Paso 2: Crear un grupo con nombre y descripción.  (3119 ms)  grupos: ['Grupo funcional 9bd38e\n0 alumnos · 0 actividades']
+[10:00:27] PASA       5.1 3  Paso 3: Crear otro grupo con el mismo nombre.  (2343 ms)  mensaje «Ya tienes un grupo con ese nombre. Elige otro nombre.»; grupos con ese nombre: 1
+[10:00:59] PASA       5.1 4  Paso 4: Añadir alumnos registrados y asignar un caso.  (31461 ms)  2 alumnos añadidos; actividad ec58118f-c779-4006-99fc-2ad884992871 (HTTP 201); sesión e3677907-a868-455b-88d9-d8205b2b2d8b recuperada al recargar: True (reutili
+[10:01:17] PASA       5.1 5  Paso 5: Consultar entregas, puntajes y tiempos.  (18229 ms)  cierres HTTP 200 y 200; filas: ['Alumna Uno selenium-c7bd2bbf21a0@example.com Finalizada Carcinoma basocelular — 0 min 13 s — 0/100', 'Alumno Dos selenium-cce7e
+[10:01:23] PASA       5.1 6  Paso 6: Cambiar a una cuenta sin rol docente.  (5917 ms)  «Comprobando tu acceso…»: Estamos verificando tu sesión.
+[10:01:28] == Caso 5.2: Consultar entregas, puntajes y tiempos por alumno
+[10:01:30] PASA       5.2 1  Paso 1: Consultar el detalle de la actividad del grupo.  (2799 ms)  selenium-c7bd2bbf21a0@example.com: finalizada, 13 s, proceso 0.0, diagnóstico «Carcinoma basocelular», acierto None; selenium-cce7e46c915b@example.com: finaliza
+[10:01:30] PASA       5.2 2  Paso 2: Revisar el resumen de la actividad.  (0 ms)  resumen {'asignados': 2, 'iniciados': 2, 'finalizados': 2, 'pendientes_revision': 0, 'aciertos': 0, 'entregas_evaluadas': 0, 'tasa_acierto': None, 'tiempo_prome
+[10:01:31] PASA       5.2 3  Paso 3: Pedir los resultados con una cuenta de alumno.  (880 ms)  un alumno pidiendo los grupos del doctor: HTTP 403
+[10:01:31] == Caso 6.0: Voz constante por personaje
+[10:01:37] PASA       6.0 1  Paso 1: Iniciar una consulta con el audio habilitado.  (5546 ms)  /api/voz/estado activa=True; frase 1 sonó con la voz neuronal; voz del navegador usada: 0 veces
+[10:01:52] PASA       6.0 2  Paso 2: Forzar un fallo de /api/voz en la 2.ª frase al primer intento.  (14797 ms)  frase 2: intentos [(1, 'falla'), (2, 'ok')]; sonó con la voz neuronal; voz del navegador: 0
+[10:02:03] PASA       6.0 3  Paso 3: Forzar fallos de la 3.ª frase en todos los intentos.  (10214 ms)  frase 3 («No hay alergias documentadas en la ficha.»): 3 intentos fallidos; sonó: False; se mostró sin voz y la consulta siguió; voz del navegador: 0
+[10:02:23] PASA       6.0 4  Paso 4: Forzar el fallo desde la primera frase (escenario B).  (19799 ms)  3 frases con la voz del navegador, todas con la voz «Microsoft Helena - Spanish (Spain)»; audio neuronal: 0; voces en español del equipo: ['Microsoft Helena - S
+[10:02:25] == Caso 6.1: Avatares con video sincronizado y opción reducir movimiento
+[10:02:35] PASA       6.1 1  Paso 1: Iniciar la consulta y observar al doctor mientras presenta.  (9096 ms)  escena doctor; formas de boca vistas ['A', 'E', 'O']; cuadros con balanceo de cabeza 66/69
+[10:02:44] PASA       6.1 2  Paso 2: Preguntar al paciente y observar la escena.  (8647 ms)  responde paciente; escena ['paciente-hombre'] (CIR-005 es hombre); formas de boca ['A', 'E', 'O']
+[10:02:56] PASA       6.1 3  Paso 3: Repetir con «reducir movimiento» activado en el sistema.  (12590 ms)  prefers-reduced-motion=True; bocas vistas ninguna; cuadros con movimiento 0/72; estado del globo «Hablando»
+[10:03:01] == Caso 6.2: Accesibilidad WCAG 2.1 AA (axe-core)
+[10:03:07] OBSERVADO  6.2 1  Paso 1: Analizar la página portada con axe-core.  (5846 ms)  0 críticas; 1 reglas incumplidas — serious: color-contrast (2 nodos)
+[10:03:11] PASA       6.2 2  Paso 2: Analizar la página simulación con axe-core.  (3320 ms)  axe-core 4.14.1: sin infracciones WCAG 2.1 A/AA
+[10:03:14] OBSERVADO  6.2 3  Paso 3: Analizar la página Panel Doctor con axe-core.  (3055 ms)  0 críticas; 1 reglas incumplidas — serious: label-content-name-mismatch (1 nodos)
+[10:03:17] PASA       6.2 4  Paso 4: Analizar la página Mis grupos con axe-core.  (2921 ms)  axe-core 4.14.1: sin infracciones WCAG 2.1 A/AA
+[10:03:20] PASA       6.2 5  Paso 5: Analizar la página aviso de privacidad con axe-core.  (3149 ms)  axe-core 4.14.1: sin infracciones WCAG 2.1 A/AA
+[10:03:22] == Caso 6.3: Rendimiento del frontend (Lighthouse)
+[10:03:31] OBSERVADO  6.3 1  Paso 1: Medir portada en modo móvil con Lighthouse.  (9161 ms)  Lighthouse 13.8.0: rendimiento 80, accesibilidad 96, buenas prácticas 100; LCP 5.32 s, FCP 1.62 s, CLS 0.000, TBT 0 ms (meta: rendimiento ≥ 90)
+[10:03:41] PASA       6.3 2  Paso 2: Medir portada en modo escritorio con Lighthouse.  (9376 ms)  Lighthouse 13.8.0: rendimiento 98, accesibilidad 96, buenas prácticas 100; LCP 1.13 s, FCP 0.53 s, CLS 0.000, TBT 0 ms
+[10:03:50] PASA       6.3 3  Paso 3: Medir simulacion en modo móvil con Lighthouse.  (9302 ms)  Lighthouse 13.8.0: rendimiento 97, accesibilidad 100, buenas prácticas 100; LCP 2.05 s, FCP 1.97 s, CLS 0.000, TBT 0 ms
+[10:03:58] PASA       6.3 4  Paso 4: Medir simulacion en modo escritorio con Lighthouse.  (8305 ms)  Lighthouse 13.8.0: rendimiento 100, accesibilidad 100, buenas prácticas 100; LCP 0.53 s, FCP 0.52 s, CLS 0.003, TBT 0 ms
+[10:03:58] == Caso 6.4: Latencia por turno y concurrencia (TA-024)
+[10:04:13] PASA       6.4 1  Paso 1: Medir 8 turnos secuenciales con el modelo real (2 casos).  (14672 ms)  8 turnos secuenciales: 8 con HTTP 200, 0 con error; p50 827 ms, p95 1737 ms, máximo 1753 ms
+[10:04:13] BLOQUEADO  6.4 2  Paso 2: Repetir con 1, 2, 4 y 8 alumnos simultáneos.  (0 ms)  La prueba de concurrencia (1, 2, 4 y 8 alumnos a la vez) no se ejecuta en esta corrida: las claves de Groq son compartidas con producción y la consigna de esta 
+[10:04:13] PASA       6.4 3  Paso 3: Resumir la latencia de todos los turnos de la corrida.  (0 ms)  todos los turnos del modelo de la corrida funcional hasta aquí: n=39, p50 803 ms, p95 1753 ms (interfaz y API, informativo)
+[10:04:13] == Caso 6.6: Vistas responsive en 5 anchos de pantalla
+[10:04:24] PASA       6.6 1  Paso 1: Revisar las 5 páginas a 360 × 740 px.  (11051 ms)  sin desborde horizontal: portada 360/360px, simulación 360/360px, Panel Doctor 360/360px, Mis grupos 360/360px, aviso de privacidad 360/360px
+[10:04:34] PASA       6.6 2  Paso 2: Revisar las 5 páginas a 390 × 844 px.  (9623 ms)  sin desborde horizontal: portada 390/390px, simulación 390/390px, Panel Doctor 390/390px, Mis grupos 390/390px, aviso de privacidad 390/390px
+[10:04:44] PASA       6.6 3  Paso 3: Revisar las 5 páginas a 768 × 1024 px.  (9676 ms)  sin desborde horizontal: portada 762/768px, simulación 768/768px, Panel Doctor 768/768px, Mis grupos 768/768px, aviso de privacidad 762/768px
+[10:04:54] PASA       6.6 4  Paso 4: Revisar las 5 páginas a 1024 × 768 px.  (10299 ms)  sin desborde horizontal: portada 1018/1024px, simulación 1024/1024px, Panel Doctor 1024/1024px, Mis grupos 1024/1024px, aviso de privacidad 1018/1024px
+[10:05:05] PASA       6.6 5  Paso 5: Revisar las 5 páginas a 1440 × 900 px.  (10323 ms)  sin desborde horizontal: portada 1434/1440px, simulación 1440/1440px, Panel Doctor 1440/1440px, Mis grupos 1440/1440px, aviso de privacidad 1434/1440px
+[10:05:35] Cuenta temporal borrada: selenium-c7bd2bbf21a0@example.com (rol alumno)
+[10:05:36] Cuenta temporal borrada: selenium-d0e5fafbb542@example.com (rol profesor)
+[10:05:36] Cuenta temporal borrada: selenium-cce7e46c915b@example.com (rol alumno)
+[10:05:36] Cuenta temporal borrada: selenium-8365975c5ea5@example.com (rol alumno)
+[10:05:38] Limpieza de Supabase: 4/4 cuentas temporales borradas, 2 sesiones de Supabase borradas de 61 registradas (las del servidor local viven en memoria); cuentas que siguen existiendo: 0; errores: ninguno
+[10:05:40] Pasos: 111 pasan, 7 fallan, 3 bloqueados, 4 observados de 125. Turnos del modelo: 39.
+[10:05:40] Revisión de secretos en los resultados: 0 reemplazos.

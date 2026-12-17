@@ -1,0 +1,145 @@
+{
+  "case_id": "MED-102",
+  "finished_at": "2026-12-17T14:57:55.187805+00:00",
+  "patient": {
+    "alias": "Adriana Valdivia",
+    "age_years": 35,
+    "sex": "femenino"
+  },
+  "chief_complaint": "Llevo varias semanas con cansancio que limita mi rendimiento habitual.",
+  "diagnosis": {
+    "student": "Anemia ferropénica",
+    "reference": "Anemia ferropénica",
+    "synonyms": [
+      "Anemia por deficiencia de hierro",
+      "Anemia por déficit de hierro",
+      "Anemia microcítica por déficit de hierro"
+    ]
+  },
+  "hypotheses": [],
+  "differentials": [
+    "Hipotiroidismo primario manifiesto",
+    "Diabetes mellitus tipo 2"
+  ],
+  "score": {
+    "score": 0.0,
+    "earned_weight": 0,
+    "total_weight": 24,
+    "completed_questions": 0,
+    "total_questions": 6
+  },
+  "key_questions": {
+    "obtained": [],
+    "missing": [
+      {
+        "id": "kq1",
+        "topic": "Inicio y evolución de las molestias",
+        "weight": 4,
+        "critical": true,
+        "error_type": "anamnesis_incompleta",
+        "error_name": "Anamnesis incompleta",
+        "why": "Forma parte de una historia clínica completa.",
+        "helps_discard": []
+      },
+      {
+        "id": "kq2",
+        "topic": "Características y síntomas asociados",
+        "weight": 4,
+        "critical": true,
+        "error_type": "anamnesis_incompleta",
+        "error_name": "Anamnesis incompleta",
+        "why": "Forma parte de una historia clínica completa.",
+        "helps_discard": []
+      },
+      {
+        "id": "kq3",
+        "topic": "Antecedentes y medicación habitual",
+        "weight": 3,
+        "critical": false,
+        "error_type": "anamnesis_incompleta",
+        "error_name": "Anamnesis incompleta",
+        "why": "Forma parte de una historia clínica completa.",
+        "helps_discard": []
+      },
+      {
+        "id": "kq4",
+        "topic": "Alergias antes de proponer tratamiento",
+        "weight": 3,
+        "critical": false,
+        "error_type": "negligencia",
+        "error_name": "Negligencia",
+        "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+        "helps_discard": []
+      },
+      {
+        "id": "kq5",
+        "topic": "Valoración de gravedad con signos vitales y exploración",
+        "weight": 5,
+        "critical": true,
+        "error_type": "negligencia",
+        "error_name": "Negligencia",
+        "why": "Dato de seguridad: se pregunta antes de indicar un tratamiento.",
+        "helps_discard": []
+      },
+      {
+        "id": "kq6",
+        "topic": "Datos que permiten distinguir los diagnósticos de la familia",
+        "weight": 5,
+        "critical": true,
+        "error_type": "razonamiento_clinico",
+        "error_name": "Razonamiento clínico",
+        "why": "Orienta o confirma el diagnóstico del caso.",
+        "helps_discard": [
+          "Hipotiroidismo primario manifiesto",
+          "Diabetes mellitus tipo 2"
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "recommended_requested": [],
+    "recommended_missing": [
+      {
+        "name": "hemograma",
+        "label": "Hemograma"
+      },
+      {
+        "name": "ferritina",
+        "label": "Ferritina y perfil de hierro"
+      },
+      {
+        "name": "funcion_tiroidea",
+        "label": "Función tiroidea"
+      }
+    ],
+    "optional_requested": [],
+    "unnecessary_requested": [],
+    "other_indications": []
+  },
+  "treatment": {
+    "proposed": [],
+    "reference_summary": "Reposición de hierro y estudio de la causa de la pérdida, con evaluación ginecológica de las menstruaciones abundantes.",
+    "key_actions": [
+      "Valorar estabilidad clínica y repercusión de la anemia.",
+      "Investigar y tratar la fuente de pérdida.",
+      "Comprobar respuesta hematológica y recuperación de reservas."
+    ]
+  },
+  "revealed_evidence": [
+    {
+      "evidence_id": "MED-102.motivo.queja_principal",
+      "label": "Motivo de consulta",
+      "text": "Llevo varias semanas con cansancio que limita mi rendimiento habitual."
+    },
+    {
+      "evidence_id": "MED-102.anamnesis.contexto_atencion",
+      "label": "Contexto de atención",
+      "text": "Acude a valoración médica por estas molestias."
+    }
+  ],
+  "recommendations": [
+    "Antes de indicar un tratamiento, verifica alergias, antecedentes y los estudios críticos del caso.",
+    "Completa la anamnesis: inicio y evolución, antecedentes, medicación, alergias y hábitos.",
+    "Pide la exploración y los exámenes que confirmen o descarten cada una de tus hipótesis."
+  ]
+}

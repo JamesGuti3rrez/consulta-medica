@@ -1,0 +1,30 @@
+{
+  "2": {
+    "agente": "paciente",
+    "respuesta": "La tos empezó hace 4 días y en los últimos 2 días se añadió fiebre y mayor dificultad para respirar.",
+    "evidencias": [
+      "MED-104.anamnesis.inicio_evolucion"
+    ]
+  },
+  "3": {
+    "agente": "medico_asistente",
+    "respuesta": "Presión arterial 116/70 mmHg; pulso 106 /min; frecuencia respiratoria 25 /min; temperatura 38,8 °C; saturación 93 % al aire ambiente.",
+    "evidencias": [
+      "MED-104.vital.signos_vitales"
+    ]
+  },
+  "4": {
+    "agente": "laboratorio",
+    "respuesta": "Leucocitos 15700/µL con neutrofilia.",
+    "evidencias": [
+      "MED-104.lab.hemograma"
+    ]
+  },
+  "5": {
+    "agente": "radiologia",
+    "respuesta": "Consolidación en el lóbulo inferior derecho; sin cavidades apicales.",
+    "evidencias": [
+      "MED-104.imagen.radiografia_torax"
+    ]
+  }
+}

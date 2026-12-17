@@ -1,0 +1,49 @@
+[09:38:36] E2E con Selenium · inicio 2026-12-17T09:38:36 · recorridos [1, 2, 3, 4]
+[09:38:39] Servidor local listo en http://127.0.0.1:53581
+[09:38:42] Servidor grupos listo en http://127.0.0.1:53588
+[09:38:47] == R1: Invitado en escritorio: de la portada al cierre del simulador
+[09:38:52] PASA       R1 1 R1.1  Elegir especialidad en la portada (Cirugía general)  (3722 ms)  /simulacion.html?especialidad=cirugia_general
+[09:38:56] PASA       R1 2 R1.2  Iniciar la simulación: el doctor presenta el caso  (3529 ms)  CIR-005 cirugia_general; paciente Martín Rojas
+[09:39:03] PASA       R1 3 R1.3  Preguntar al paciente por voz  (5552 ms)  HTTP 200, agente paciente, 2 mensajes nuevos, 2106 ms
+[09:39:09] PASA       R1 4 R1.4  Pedir un examen de laboratorio  (4349 ms)  HTTP 200, agente laboratorio, 2 mensajes nuevos, 940 ms
+[09:39:11] PASA       R1 5 R1.5  Registrar el diagnóstico final con confirmación  (1434 ms)  HTTP 200, registro {"guardado": false, "motivo": "invitado"}; hoja: «Como invitado, tu diagnóstico no se registra: inicia sesión para registrar tus intentos. E»
+[09:39:13] PASA       R1 6 R1.6  Ver la hoja de evaluación con el puntaje del proceso  (93 ms)  puntaje del proceso 0.0; diagnóstico «Diagnóstico de la prueba end to end»
+[09:39:17] PASA       R1 7 R1.7  «Probar otro caso»: otro paciente de la misma especialidad  (3413 ms)  Martín Rojas → Héctor Espinoza (CIR-106)
+[09:39:20] PASA       R1 8 R1.8  «Cerrar simulador» vuelve a la portada  (1848 ms)  /index.html
+[09:39:21] PASA       R1 9 R1.9  Sin errores de JavaScript en todo el recorrido  (60 ms)  0 errores de JavaScript sin capturar
+[09:39:27] == R2: Invitado en celular (390 × 844)
+[09:39:30] PASA       R2 1 R2.1  Elegir especialidad en la portada (Pediatría)  (3082 ms)  /simulacion.html?especialidad=pediatria
+[09:39:35] PASA       R2 2 R2.2  Iniciar la simulación en el celular  (3068 ms)  PED-101 pediatria; paciente Mateo Sánchez
+[09:39:45] PASA       R2 3 R2.3  Preguntar al paciente  (9631 ms)  HTTP 200, agente paciente, 2 mensajes nuevos
+[09:39:48] PASA       R2 4 R2.4  Registrar el diagnóstico final  (1565 ms)  HTTP 200, registro {"guardado": false, "motivo": "invitado"}
+[09:39:49] PASA       R2 5 R2.5  Ver la hoja de evaluación  (9 ms)  puntaje del proceso 16.67; diagnóstico «Diagnóstico de la prueba end to end»
+[09:39:50] PASA       R2 6 R2.6  La página no se desborda a lo ancho  (40 ms)  ancho del documento 390 px (ventana 390 px)
+[09:39:56] Cuenta temporal creada: rol alumno, selenium-10915b5bd678@example.com
+[09:39:59] == R3: Alumno con cuenta: iniciar sesión, consultar, cerrar y salir
+[09:40:05] PASA       R3 1 R3.1  Iniciar sesión desde la portada  (5953 ms)  sesión iniciada: Alumno E2E Selenium
+[09:40:11] PASA       R3 2 R3.2  Abrir una consulta de Medicina interna con la sesión iniciada  (5313 ms)  MED-103 medicina_interna; paciente Eduardo Soria
+[09:40:19] PASA       R3 3 R3.3  Preguntar al paciente  (5714 ms)  HTTP 200, agente paciente, 2 mensajes nuevos
+[09:40:23] PASA       R3 4 R3.4  Registrar el diagnóstico final  (2967 ms)  HTTP 200, registro {"guardado": true, "id": "11684a39-6a53-4053-b483-3ee3adea5f10", "numero_intento": 1}; attempt {"saved": false, "reason": "error"}; hoja: «Di
+[09:40:24] PASA       R3 5 R3.5  Ver la hoja de evaluación  (91 ms)  puntaje del proceso 16.67; diagnóstico «Diagnóstico del alumno E2E»
+[09:40:29] PASA       R3 6 R3.6  Cerrar sesión desde el menú del perfil  (3877 ms)  la portada vuelve al modo invitado
+[09:40:33] Cuenta temporal creada: rol profesor, selenium-4e2434672df1@example.com
+[09:40:33] Cuenta temporal creada: rol alumno, selenium-e6eb4c5dd2d3@example.com
+[09:40:38] == R4: Doctor y alumno: grupo, actividad asignada, entrega y resultados
+[09:40:44] PASA       R4 1 R4.1  El doctor inicia sesión  (5268 ms)  redirigido al Panel Doctor
+[09:40:50] PASA       R4 2 R4.2  El doctor crea un grupo en el Panel Doctor  (5617 ms)  Grupo E2E ae7544
+[09:40:59] PASA       R4 3 R4.3  El doctor añade al alumno registrado  (7500 ms)  selenium-e6eb4c5dd2d3@example.com
+[09:41:04] PASA       R4 4 R4.4  El doctor asigna el caso MED-008 al grupo  (3681 ms)  HTTP 201, actividad 82357128-a525-41e6-bf9d-c4acfe8a4e2b
+[09:41:13] PASA       R4 5 R4.5  El alumno inicia sesión y ve la actividad en «Mis grupos»  (8306 ms)  Grupo E2E ae7544
+[09:41:35] PASA       R4 6 R4.6  El alumno resuelve el caso asignado  (20616 ms)  caso MED-008; pregunta HTTP 200 (paciente); cierre HTTP 200, registro {"guardado": false, "motivo": "registro_pendiente"}; hoja: «Tu diagnóstico quedó guardado 
+[09:41:38] PASA       R4 7 R4.7  El doctor ve la entrega en los resultados del grupo  (2707 ms)  entregas 1/1; fila del alumno: «Alumno E2E Selenium selenium-e6eb4c5dd2d3@example.com Finalizada Basalioma — 0 min 13 s — 25/100»
+[09:41:45] Cuenta temporal borrada: selenium-10915b5bd678@example.com (rol alumno)
+[09:41:45] Cuenta temporal borrada: selenium-4e2434672df1@example.com (rol profesor)
+[09:41:46] Cuenta temporal borrada: selenium-e6eb4c5dd2d3@example.com (rol alumno)
+[09:41:47] Limpieza de Supabase: 3/3 cuentas temporales borradas, 1 sesiones borradas de 1 registradas (las del servidor local en memoria no existen en Supabase); cuentas que siguen existiendo: 0; errores: ninguno
+[09:41:49] Video R1: R1_invitado_escritorio.mp4 (35.0 s, 1.75 MB)
+[09:41:51] Video R2: R2_invitado_celular.mp4 (24.5 s, 0.55 MB)
+[09:41:53] Video R3: R3_alumno.mp4 (31.4 s, 1.14 MB)
+[09:41:56] Video R4: R4_doctor_y_alumno.mp4 (61.4 s, 1.91 MB)
+[09:41:56] Video completo: E2E_completo_20261217.mp4 (168.3 s, 5.43 MB)
+[09:41:58] Pasos: 28 pasan, 0 fallan, 0 bloqueados de 28. Turnos del modelo: 5.
+[09:41:58] Revisión de secretos en los resultados: 0 reemplazos.

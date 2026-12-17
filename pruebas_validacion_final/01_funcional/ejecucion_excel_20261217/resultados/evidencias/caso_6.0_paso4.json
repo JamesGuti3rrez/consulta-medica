@@ -1,0 +1,64 @@
+{
+  "frases": [
+    "Martín Rojas, de 28 años, sexo masculino, Motivo de consulta: Ingresó por dolor abdominal intenso; se diagnosticó apendicitis y se le realizó una apendicectomía de urgencia.",
+    "Evolución quirúrgica: Durante la intervención presentó un sangrado masivo y persistente que requirió transfusión de sangre.",
+    "No hay alergias documentadas en la ficha.",
+    "Doctor, puede comenzar con el interrogatorio."
+  ],
+  "intentos": [
+    {
+      "falla": true,
+      "frase": 1,
+      "intento": 1,
+      "t": 1797519724749
+    },
+    {
+      "falla": true,
+      "frase": 2,
+      "intento": 1,
+      "t": 1797519724749
+    },
+    {
+      "falla": true,
+      "frase": 1,
+      "intento": 2,
+      "t": 1797519724754
+    },
+    {
+      "falla": true,
+      "frase": 1,
+      "intento": 3,
+      "t": 1797519724758
+    },
+    {
+      "falla": true,
+      "frase": 3,
+      "intento": 1,
+      "t": 1797519736364
+    },
+    {
+      "falla": true,
+      "frase": 4,
+      "intento": 1,
+      "t": 1797519743070
+    }
+  ],
+  "navegador": [
+    {
+      "t": 1797519724761,
+      "texto": "Martín Rojas, de 28 años, sexo masculino, Motivo de consulta: Ingresó por dolor ",
+      "voz": "Microsoft Helena - Spanish (Spain)"
+    },
+    {
+      "t": 1797519736364,
+      "texto": "Evolución quirúrgica: Durante la intervención presentó un sangrado masivo y pers",
+      "voz": "Microsoft Helena - Spanish (Spain)"
+    },
+    {
+      "t": 1797519743071,
+      "texto": "No hay alergias documentadas en la ficha.",
+      "voz": "Microsoft Helena - Spanish (Spain)"
+    }
+  ],
+  "sonaron": []
+}

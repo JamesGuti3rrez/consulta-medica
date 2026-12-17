@@ -4,6 +4,8 @@
 
 Esta carpeta contiene todo lo de la prueba: este README (escenario, datos técnicos y salidas), el **código** en [`codigo/`](codigo/), los **resultados** en [`resultados/`](resultados/) y el **informe** en PDF.
 
+> **Corrida con Selenium, video y el modelo real (17/12/2026):** los mismos 28 pasos de los cuatro recorridos contra el backend local, 28/28 aprobados, con un video por recorrido. Detalle en [`selenium_20261217/`](selenium_20261217/README.md).
+
 ## Escenario
 
 Cuatro recorridos completos de un usuario por la interfaz del sitio publicado, de la portada al cierre: invitado en escritorio, invitado en celular (390 × 844), alumno con cuenta, y doctor y alumno con grupo, actividad asignada y entrega. Las cuentas son temporales y se borran al terminar.

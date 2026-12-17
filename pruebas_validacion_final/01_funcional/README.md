@@ -4,6 +4,8 @@
 
 Esta carpeta contiene todo lo de la prueba: este README (escenario, datos técnicos y salidas), el **código** en [`codigo/`](codigo/), los **resultados** en [`resultados/`](resultados/) y el **informe** en PDF.
 
+> **Casos del Excel ejecutados con Selenium y el modelo real (17/12/2026):** 28 casos y 125 pasos: 20 PASE, 6 OBSERVADO y 2 FALLA (3.2, calificación automática no implementada; 3.4, falta la tabla `intentos` en Supabase). Detalle en [`ejecucion_excel_20261217/`](ejecucion_excel_20261217/README.md) y Excel ejecutado en [`03_Plan_de_Pruebas_ejecutado_20261217.xlsx`](03_Plan_de_Pruebas_ejecutado_20261217.xlsx).
+
 ## Escenario
 
 Un estudiante recorre consultas completas en los 43 casos curados: pregunta al paciente, pide exámenes, registra hipótesis y cierra con el diagnóstico. Se comprueba que cada historia de usuario cumple su criterio de aceptación: el agente correcto responde, solo se revela la evidencia autorizada, las contraindicaciones generan alerta y la evaluación final es determinista.

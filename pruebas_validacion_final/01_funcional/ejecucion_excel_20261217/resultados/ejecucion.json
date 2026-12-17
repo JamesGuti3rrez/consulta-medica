@@ -1,0 +1,390 @@
+{
+  "prueba": "Pruebas funcionales del Excel 03_Plan_de_Pruebas.xlsx con Selenium",
+  "inicio": "2026-12-17T09:54:07",
+  "fin": "2026-12-17T10:05:38",
+  "duracion_min": 11.5,
+  "ejecutado_por": "Rodrigo Nicolás Flores Álvarez",
+  "maquina": {
+    "sistema": "Microsoft Windows 10 Pro 10.0.19045",
+    "python": "3.13.7",
+    "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "ram_gb": 23.8,
+    "equipo": "DESKTOP-B6HPVOD"
+  },
+  "commit": "6114badda17edc2f5daf3facd9b1927e63b1922f",
+  "git": {
+    "commit": "6114badda17edc2f5daf3facd9b1927e63b1922f",
+    "archivos_versionados_modificados": [],
+    "archivos_sin_seguimiento": 4
+  },
+  "comando": "backend\\.venv\\Scripts\\python.exe pruebas_validacion_final\\01_funcional\\ejecucion_excel_20261217\\codigo\\funcional_excel.py --env C:/Users/Sistemas/Desktop/consulta-medica-main/.env",
+  "navegador": {
+    "navegador": "chrome",
+    "version_navegador": "158.0.8127.108",
+    "chromedriver": "158.0.8127.107",
+    "selenium": "4.55.0"
+  },
+  "node": "v22.19.0",
+  "servidores": {
+    "local": {
+      "nombre": "local",
+      "url": "http://127.0.0.1:56430",
+      "comando": "python -m uvicorn server.main:app (cwd backend/)",
+      "perfil": {
+        "CASE_STORE": "local",
+        "SESSION_STORE": "memoria",
+        "RAG_BACKEND": "local",
+        "RAG_EMBEDDED": "false",
+        "RAG_SERVICE_URL": "",
+        "LANGSMITH_TRACING": "false",
+        "LANGSMITH_TRACING_V2": "false",
+        "LANGCHAIN_TRACING": "false",
+        "LANGCHAIN_TRACING_V2": "false",
+        "HISTORIAL_ALUMNOS": "true",
+        "TTS_PROVIDER": "edge",
+        "AI_TRACE_PATH": "pruebas_validacion_final\\01_funcional\\ejecucion_excel_20261217\\resultados\\ai_traces.jsonl"
+      },
+      "del_env": {
+        "GROQ_MODEL": "openai/gpt-oss-20b",
+        "SYNTHETIC_CASE_DATA": "true",
+        "AI_LLM_TEMPERATURE": "0",
+        "AI_LLM_TIMEOUT_SECONDS": "30"
+      },
+      "claves_presentes": {
+        "SUPABASE_URL": true,
+        "SUPABASE_PUBLISHABLE_KEY": true,
+        "SUPABASE_SECRET_KEY": true,
+        "GROQ_API_KEYS": true
+      },
+      "claves_groq": 3
+    },
+    "grupos": {
+      "nombre": "grupos",
+      "url": "http://127.0.0.1:56435",
+      "comando": "python -m uvicorn server.main:app (cwd backend/)",
+      "perfil": {
+        "CASE_STORE": "local",
+        "SESSION_STORE": "supabase",
+        "RAG_BACKEND": "local",
+        "RAG_EMBEDDED": "false",
+        "RAG_SERVICE_URL": "",
+        "LANGSMITH_TRACING": "false",
+        "LANGSMITH_TRACING_V2": "false",
+        "LANGCHAIN_TRACING": "false",
+        "LANGCHAIN_TRACING_V2": "false",
+        "HISTORIAL_ALUMNOS": "true",
+        "TTS_PROVIDER": "edge",
+        "AI_TRACE_PATH": "pruebas_validacion_final\\01_funcional\\ejecucion_excel_20261217\\resultados\\ai_traces.jsonl"
+      },
+      "del_env": {
+        "GROQ_MODEL": "openai/gpt-oss-20b",
+        "SYNTHETIC_CASE_DATA": "true",
+        "AI_LLM_TEMPERATURE": "0",
+        "AI_LLM_TIMEOUT_SECONDS": "30"
+      },
+      "claves_presentes": {
+        "SUPABASE_URL": true,
+        "SUPABASE_PUBLISHABLE_KEY": true,
+        "SUPABASE_SECRET_KEY": true,
+        "GROQ_API_KEYS": true
+      },
+      "claves_groq": 3
+    }
+  },
+  "estado_ia": {
+    "local": {
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "session_store": "memoria",
+      "retrieval_mode": "deterministic-case-fallback",
+      "langsmith_enabled": false,
+      "synthetic_exam_data": true,
+      "synthetic_case_data": false
+    },
+    "grupos": {
+      "llm_mode": "groq-pool",
+      "case_store": "local",
+      "session_store": "supabase",
+      "retrieval_mode": "deterministic-case-fallback",
+      "langsmith_enabled": false,
+      "synthetic_exam_data": true,
+      "synthetic_case_data": false
+    }
+  },
+  "groq": {
+    "turnos": 39,
+    "http_503": 0,
+    "http_429": 0
+  },
+  "modelo_real": true,
+  "motivo_sin_modelo": null,
+  "casos": [
+    {
+      "id": "1.0",
+      "nombre": "Registro de alumno con aviso de privacidad",
+      "area": "Autenticación / Portada",
+      "rol": "Alumno (nuevo)",
+      "login": "Registro interceptado en el navegador (no se crea cuenta real)",
+      "servidor": "local",
+      "duracion_s": 11.8
+    },
+    {
+      "id": "1.1",
+      "nombre": "Inicio de sesión de alumno y de profesor con rol verificado en el servidor",
+      "area": "Autenticación / Portada",
+      "rol": "Alumno y profesor",
+      "login": "Cuentas temporales de Supabase Auth (eliminadas al terminar)",
+      "servidor": "local",
+      "duracion_s": 33.0
+    },
+    {
+      "id": "1.2",
+      "nombre": "Práctica como invitado sin guardar datos personales",
+      "area": "Autenticación / Simulación",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 16.0
+    },
+    {
+      "id": "2.0",
+      "nombre": "Selección de especialidad y carga de un caso solo con datos públicos",
+      "area": "Simulación",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 36.3
+    },
+    {
+      "id": "2.1",
+      "nombre": "Interrogatorio al paciente y enrutamiento al agente del rol",
+      "area": "Simulación / SMA",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 23.3
+    },
+    {
+      "id": "2.2",
+      "nombre": "Solicitud de exámenes específicos, genéricos e inexistentes",
+      "area": "Simulación / Laboratorio y radiología",
+      "rol": "Alumno",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 20.0
+    },
+    {
+      "id": "2.3",
+      "nombre": "Interconsulta con especialista y tablilla sin repeticiones (HU-005)",
+      "area": "Simulación / SMA",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 18.2
+    },
+    {
+      "id": "2.4",
+      "nombre": "Preguntas sobre datos no registrados en el caso",
+      "area": "Simulación / SMA",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 15.8
+    },
+    {
+      "id": "2.5",
+      "nombre": "Generación de exámenes sintéticos faltantes (EN-005)",
+      "area": "Motor clínico",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 15.8
+    },
+    {
+      "id": "3.0",
+      "nombre": "Registro del diagnóstico final (HU-006)",
+      "area": "Cierre de consulta",
+      "rol": "Alumno con sesión / Invitado",
+      "login": "Alumno temporal de prueba (eliminado al terminar)",
+      "servidor": "local",
+      "duracion_s": 29.9
+    },
+    {
+      "id": "3.1",
+      "nombre": "Reporte final poscierre (HU-007)",
+      "area": "Evaluación",
+      "rol": "Alumno con sesión",
+      "login": "Alumno temporal de prueba (eliminado al terminar)",
+      "servidor": "local",
+      "duracion_s": 22.4
+    },
+    {
+      "id": "3.2",
+      "nombre": "Calificación automática del diagnóstico por referencia y sinónimos (RF17)",
+      "area": "Evaluación",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 0.3
+    },
+    {
+      "id": "3.3",
+      "nombre": "Probar otro caso de la misma especialidad o cerrar el simulador",
+      "area": "Evaluación / Simulación",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 15.5
+    },
+    {
+      "id": "3.4",
+      "nombre": "Historial «Mis simulaciones» del alumno",
+      "area": "Cuenta del alumno",
+      "rol": "Invitado y alumno",
+      "login": "Alumno temporal de prueba (eliminado al terminar)",
+      "servidor": "local",
+      "duracion_s": 33.2
+    },
+    {
+      "id": "4.0",
+      "nombre": "Autorización de sesiones y eventos (TA-011)",
+      "area": "Seguridad",
+      "rol": "Alumno A, alumno B e invitado",
+      "login": "Dos alumnos temporales de prueba (eliminados al terminar)",
+      "servidor": "local",
+      "duracion_s": 6.8
+    },
+    {
+      "id": "4.1",
+      "nombre": "Validación adversarial y guardrails (TA-012)",
+      "area": "Seguridad",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 7.2
+    },
+    {
+      "id": "4.2",
+      "nombre": "Validador de consistencia de casos (TA-014)",
+      "area": "Preparación de casos",
+      "rol": "Profesor",
+      "login": "Cuenta temporal con rol profesor (eliminada al terminar)",
+      "servidor": "local",
+      "duracion_s": 3.6
+    },
+    {
+      "id": "4.3",
+      "nombre": "Alertas de contraindicaciones y alergias al proponer un tratamiento",
+      "area": "Motor clínico",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 16.3
+    },
+    {
+      "id": "4.4",
+      "nombre": "Determinismo del motor clínico (misma entrada, mismo resultado)",
+      "area": "Motor clínico",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 7.9
+    },
+    {
+      "id": "5.0",
+      "nombre": "Importación de casos JSON/Excel con prevalidación",
+      "area": "Panel Doctor",
+      "rol": "Profesor",
+      "login": "Cuenta temporal con rol profesor (eliminada al terminar)",
+      "servidor": "local",
+      "duracion_s": 26.2
+    },
+    {
+      "id": "5.1",
+      "nombre": "Grupos, alumnos y actividades (HU-014)",
+      "area": "Panel Doctor",
+      "rol": "Profesor",
+      "login": "Cuenta temporal con rol profesor (eliminada al terminar)",
+      "servidor": "grupos",
+      "duracion_s": 76.3
+    },
+    {
+      "id": "5.2",
+      "nombre": "Consultar entregas, puntajes y tiempos por alumno",
+      "area": "Panel Doctor",
+      "rol": "Profesor",
+      "login": "Cuenta temporal con rol profesor (eliminada al terminar)",
+      "servidor": "grupos",
+      "duracion_s": 3.7
+    },
+    {
+      "id": "6.0",
+      "nombre": "Voz constante por personaje",
+      "area": "Voz y avatar",
+      "rol": "Alumno",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 53.9
+    },
+    {
+      "id": "6.1",
+      "nombre": "Avatares con video sincronizado y opción reducir movimiento",
+      "area": "Voz y avatar",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 35.4
+    },
+    {
+      "id": "6.2",
+      "nombre": "Accesibilidad WCAG 2.1 AA (axe-core)",
+      "area": "Frontend",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 21.7
+    },
+    {
+      "id": "6.3",
+      "nombre": "Rendimiento del frontend (Lighthouse)",
+      "area": "Frontend",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 36.2
+    },
+    {
+      "id": "6.4",
+      "nombre": "Latencia por turno y concurrencia (TA-024)",
+      "area": "Rendimiento",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 14.7
+    },
+    {
+      "id": "6.6",
+      "nombre": "Vistas responsive en 5 anchos de pantalla",
+      "area": "Frontend",
+      "rol": "Invitado",
+      "login": "Invitado (sin cuenta)",
+      "servidor": "local",
+      "duracion_s": 53.8
+    }
+  ],
+  "resumen_pasos": {
+    "PASA": 111,
+    "FALLA": 7,
+    "BLOQUEADO": 3,
+    "OBSERVADO": 4,
+    "total": 125
+  },
+  "limpieza_supabase": {
+    "cuentas_borradas": 4,
+    "cuentas_creadas": 4,
+    "sesiones_borradas": 2,
+    "sesiones_registradas": 61,
+    "errores": [],
+    "cuentas_que_siguen_existiendo": 0
+  }
+}

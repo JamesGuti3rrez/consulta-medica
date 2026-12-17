@@ -1,0 +1,67 @@
+{
+  "frases": [
+    "Martín Rojas, de 28 años, sexo masculino, Motivo de consulta: Ingresó por dolor abdominal intenso; se diagnosticó apendicitis y se le realizó una apendicectomía de urgencia.",
+    "Evolución quirúrgica: Durante la intervención presentó un sangrado masivo y persistente que requirió transfusión de sangre.",
+    "No hay alergias documentadas en la ficha.",
+    "Doctor, puede comenzar con el interrogatorio."
+  ],
+  "intentos": [
+    {
+      "falla": false,
+      "frase": 1,
+      "intento": 1,
+      "t": 1797519696156
+    },
+    {
+      "falla": true,
+      "frase": 2,
+      "intento": 1,
+      "t": 1797519696156
+    },
+    {
+      "falla": true,
+      "frase": 3,
+      "intento": 1,
+      "t": 1797519710326
+    },
+    {
+      "falla": false,
+      "frase": 2,
+      "intento": 2,
+      "t": 1797519710327
+    },
+    {
+      "falla": false,
+      "frase": 4,
+      "intento": 1,
+      "t": 1797519720654
+    },
+    {
+      "falla": true,
+      "frase": 3,
+      "intento": 2,
+      "t": 1797519720654
+    },
+    {
+      "falla": true,
+      "frase": 3,
+      "intento": 3,
+      "t": 1797519720658
+    }
+  ],
+  "navegador": [],
+  "sonaron": [
+    {
+      "frase": 1,
+      "t": 1797519697459
+    },
+    {
+      "frase": 2,
+      "t": 1797519712658
+    },
+    {
+      "frase": 4,
+      "t": 1797519722892
+    }
+  ]
+}

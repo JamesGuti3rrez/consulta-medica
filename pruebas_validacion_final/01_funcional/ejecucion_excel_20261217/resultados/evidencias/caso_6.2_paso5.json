@@ -1,0 +1,31 @@
+{
+  "axe": "4.14.1",
+  "infracciones": {
+    "portada": [
+      {
+        "ejemplos": [
+          ".text-white\\/85",
+          "p:nth-child(2) > .underline-offset-4.hover\\:underline[href$=\"privacidad.html\"]"
+        ],
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodos": 2
+      }
+    ],
+    "simulación": [],
+    "Panel Doctor": [
+      {
+        "ejemplos": [
+          "#toggle-panel-theme"
+        ],
+        "help": "Elements must have their visible text as part of their accessible name",
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodos": 1
+      }
+    ],
+    "Mis grupos": [],
+    "aviso de privacidad": []
+  }
+}

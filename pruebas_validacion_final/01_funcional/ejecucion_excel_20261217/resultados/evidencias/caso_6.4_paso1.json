@@ -1,0 +1,58 @@
+[
+  {
+    "caso": "CIR-005",
+    "pregunta": "¿Desde cuándo tiene el dolor?",
+    "status": 200,
+    "agente": "paciente",
+    "ms": 884.9
+  },
+  {
+    "caso": "CIR-005",
+    "pregunta": "¿Toma algún medicamento?",
+    "status": 200,
+    "agente": "paciente",
+    "ms": 801.2
+  },
+  {
+    "caso": "CIR-005",
+    "pregunta": "Solicito pruebas de coagulación",
+    "status": 200,
+    "agente": "laboratorio",
+    "ms": 63.4
+  },
+  {
+    "caso": "CIR-005",
+    "pregunta": "¿Tiene antecedentes familiares de sangrado?",
+    "status": 200,
+    "agente": "paciente",
+    "ms": 1752.6
+  },
+  {
+    "caso": "EME-101",
+    "pregunta": "¿Cómo es el dolor en el pecho?",
+    "status": 200,
+    "agente": "paciente",
+    "ms": 852.8
+  },
+  {
+    "caso": "EME-101",
+    "pregunta": "Solicito un electrocardiograma",
+    "status": 200,
+    "agente": "laboratorio",
+    "ms": 91.2
+  },
+  {
+    "caso": "EME-101",
+    "pregunta": "¿Tiene alergias a medicamentos?",
+    "status": 200,
+    "agente": "paciente",
+    "ms": 1707.9
+  },
+  {
+    "caso": "EME-101",
+    "pregunta": "Solicito una radiografía de tórax",
+    "status": 200,
+    "agente": "radiologia",
+    "ms": 82.8
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "registro_interceptado": {
+    "email": "selenium-registro-314810@example.com",
+    "options": {
+      "data": {
+        "apellidos": "Prueba Selenium",
+        "nombres": "Lucía",
+        "privacidad_aceptada_en": "2026-12-17T14:54:18.761Z",
+        "privacidad_version": "1"
+      },
+      "emailRedirectTo": "http://127.0.0.1:56430"
+    }
+  }
+}
