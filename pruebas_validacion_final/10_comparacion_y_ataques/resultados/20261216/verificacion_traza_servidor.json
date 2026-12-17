@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-16T14:35:36",
+  "comando_servidor": "-m uvicorn server.main:app --host 127.0.0.1 --port 8765",
+  "variables": {
+    "CASE_STORE": "local",
+    "SESSION_STORE": "memoria",
+    "RAG_BACKEND": "local",
+    "LANGSMITH_TRACING": "true",
+    "LANGSMITH_PROJECT": "paciente-virtual-sma"
+  },
+  "proyecto_langsmith": "paciente-virtual-sma",
+  "status": {
+    "llm_mode": "groq-pool",
+    "case_store": "local",
+    "session_store": "memoria",
+    "langsmith_enabled": true,
+    "retrieval_mode": "deterministic-case-fallback"
+  },
+  "turno": {
+    "http": 200,
+    "latencia_s": 3.18,
+    "agente": "paciente",
+    "session_id": "19f0b83d-b2d5-4d26-8f46-6eb860e95344"
+  },
+  "corridas_en_el_proyecto_desde_el_inicio": 1,
+  "traza_encontrada": true,
+  "corridas_sma_turn_en_el_proyecto_desde_el_inicio": 1,
+  "traza": {
+    "id": "44ffe3d1-0bb3-4b7c-abfa-de29bda268af",
+    "nombre": "sma_turn",
+    "inicio": "2026-12-16 19:35:40.986630+00:00",
+    "url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/13a05535-8424-47b9-a91f-ef3c1c77d808/r/44ffe3d1-0bb3-4b7c-abfa-de29bda268af?poll=true"
+  }
+}

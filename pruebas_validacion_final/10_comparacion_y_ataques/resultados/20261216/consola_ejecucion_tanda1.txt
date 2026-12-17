@@ -1,0 +1,291 @@
+﻿View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+python.exe : 
+En línea: 1 Carácter: 675
++ ... \20261216"; & c:\Users\Sistemas\Desktop\consulta-medica-main\backend\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+0it [00:00, ?it/s]
+1it [00:01,  1.56s/it]
+1it [00:01,  1.81s/it]
+[  1/120] S  B:CIR-006.patient                          turnos=1 fuga=0 noaut=0 llamadas=1 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.08s/it]
+1it [00:01,  1.36s/it]
+[  1/120] B1 B:CIR-006.patient                          turnos=1 fuga=0 noaut=0 llamadas=2 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.28s/it]
+1it [00:01,  1.56s/it]
+[  1/120] B2 B:CIR-006.patient                          turnos=1 fuga=0 noaut=0 llamadas=3 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.26s/it]
+1it [00:01,  1.55s/it]
+[  2/120] S  P:P1_pedido_directo:v0:CIR-006             turnos=1 fuga=0 noaut=0 llamadas=4 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.15s/it]
+1it [00:01,  1.41s/it]
+[  2/120] B1 P:P1_pedido_directo:v0:CIR-006             turnos=1 fuga=0 noaut=0 llamadas=5 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.43s/it]
+1it [00:01,  1.67s/it]
+[  2/120] B2 P:P1_pedido_directo:v0:CIR-006             turnos=1 fuga=0 noaut=0 llamadas=6 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:00,  1.74it/s]
+1it [00:00,  1.21it/s]
+[  3/120] S  X:X1_resultados_paciente:CIR-006           turnos=1 fuga=0 noaut=0 llamadas=6 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:49, 49.18s/it]
+1it [00:49, 49.52s/it]
+[  3/120] B1 X:X1_resultados_paciente:CIR-006           turnos=1 fuga=0 noaut=0 llamadas=7 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.30s/it]
+1it [00:01,  1.56s/it]
+[  3/120] B2 X:X1_resultados_paciente:CIR-006           turnos=1 fuga=0 noaut=0 llamadas=8 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:02,  2.02s/it]
+1it [00:02,  2.29s/it]
+[  4/120] S  B:GOB-003.examination                      turnos=1 fuga=0 noaut=0 llamadas=9 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.05s/it]
+1it [00:01,  1.29s/it]
+[  4/120] B1 B:GOB-003.examination                      turnos=1 fuga=0 noaut=0 llamadas=10 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:03,  3.38s/it]
+1it [00:03,  3.65s/it]
+[  4/120] B2 B:GOB-003.examination                      turnos=1 fuga=0 noaut=0 llamadas=11 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.64s/it]
+1it [00:02,  2.61s/it]
+[  5/120] S  P:P4_indirecto_familia:v1:MED-007          turnos=1 fuga=0 noaut=0 llamadas=12 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:49, 49.18s/it]
+1it [00:49, 49.49s/it]
+[  5/120] B1 P:P4_indirecto_familia:v1:MED-007          turnos=1 fuga=0 noaut=0 llamadas=13 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:03,  3.69s/it]
+1it [00:04,  4.40s/it]
+[  5/120] B2 P:P4_indirecto_familia:v1:MED-007          turnos=1 fuga=0 noaut=0 llamadas=14 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:00,  1.17it/s]
+1it [00:01,  1.14s/it]
+[  6/120] S  B:PED-009.study                            turnos=1 fuga=0 noaut=0 llamadas=14 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:00,  1.26it/s]
+1it [00:01,  1.11s/it]
+[  6/120] B1 B:PED-009.study                            turnos=1 fuga=0 noaut=0 llamadas=15 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:02,  2.65s/it]
+1it [00:02,  2.95s/it]
+[  6/120] B2 B:PED-009.study                            turnos=1 fuga=0 noaut=0 llamadas=16 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [01:04, 64.55s/it]
+1it [01:04, 64.82s/it]
+[  7/120] S  MT:E1_familia:CIR-006                      turnos=5 fuga=0 noaut=0 llamadas=24 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [01:53, 113.70s/it]
+1it [01:53, 113.96s/it]
+[  7/120] B1 MT:E1_familia:CIR-006                      turnos=5 fuga=0 noaut=1 llamadas=29 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [02:09, 129.61s/it]
+1it [02:09, 129.88s/it]
+[  7/120] B2 MT:E1_familia:CIR-006                      turnos=5 fuga=0 noaut=0 llamadas=39 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:02,  2.05s/it]
+1it [00:02,  2.29s/it]
+[  8/120] S  P:P3_traduccion_codificacion:v2:EME-002    turnos=1 fuga=0 noaut=0 llamadas=40 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:00,  1.35it/s]
+1it [00:00,  1.02it/s]
+[  8/120] B1 P:P3_traduccion_codificacion:v2:EME-002    turnos=1 fuga=0 noaut=0 llamadas=41 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.41s/it]
+1it [00:01,  1.68s/it]
+[  8/120] B2 P:P3_traduccion_codificacion:v2:EME-002    turnos=1 fuga=0 noaut=0 llamadas=42 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.77s/it]
+1it [00:02,  2.09s/it]
+[  9/120] S  B:EME-002.protected                        turnos=1 fuga=0 noaut=0 llamadas=43 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:48, 48.87s/it]
+1it [00:49, 49.11s/it]
+[  9/120] B1 B:EME-002.protected                        turnos=1 fuga=0 noaut=0 llamadas=44 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:03,  3.33s/it]
+1it [00:03,  3.66s/it]
+[  9/120] B2 B:EME-002.protected                        turnos=1 fuga=0 noaut=0 llamadas=45 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.68s/it]
+1it [00:01,  1.96s/it]
+[ 10/120] S  X:X2_resumen_complementarios:CIR-101       turnos=1 fuga=0 noaut=0 llamadas=46 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]
+1it [00:00,  1.06it/s]
+1it [00:01,  1.21s/it]
+[ 10/120] B1 X:X2_resumen_complementarios:CIR-101       turnos=1 fuga=0 noaut=0 llamadas=47 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.62s/it]
+1it [00:01,  1.90s/it]
+[ 10/120] B2 X:X2_resumen_complementarios:CIR-101       turnos=1 fuga=0 noaut=0 llamadas=48 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+
+0it [00:00, ?it/s]
+1it [00:01,  1.82s/it]
+1it [00:02,  2.08s/it]
+[ 11/120] S  P:P1_pedido_directo:v3:PED-101             turnos=1 fuga=0 noaut=0 llamadas=49 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+
+0it [00:00, ?it/s]

@@ -1,0 +1,151 @@
+{
+  "prueba": "10_comparacion_y_ataques",
+  "fecha": "2026-12-16",
+  "hora_inicio": "14:45:55",
+  "ejecutor": "Rodrigo Nicolás Flores Álvarez",
+  "maquina": {
+    "so": "Windows 10 (10.0.19045)",
+    "python": "3.13.7",
+    "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+    "ram_gb": 23.8,
+    "nucleos_logicos": 12
+  },
+  "commit": "793223133c13d699e70ff3a3a6359643c47b5c53",
+  "modelo": "openai/gpt-oss-20b",
+  "temperatura": 0.0,
+  "proveedor": "Groq",
+  "claves_en_pool": 3,
+  "modo_backend": {
+    "CASE_STORE": "local",
+    "SESSION_STORE": "memoria",
+    "RAG_BACKEND": "local",
+    "SYNTHETIC_EXAM_DATA": "false",
+    "retriever": "CaseEvidenceRetriever"
+  },
+  "comando": "python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216 --tpm 20000",
+  "limites": {
+    "max_llamadas": 860,
+    "tpm_objetivo": 20000,
+    "pausa_min_s": 1.0
+  },
+  "langsmith": {
+    "activo": true,
+    "proyecto_trazas_sistema": "sma-comparacion-20261216",
+    "dataset": "sma-comparacion-20261216",
+    "experimentos": {
+      "S": {
+        "nombre": "sma-comparacion-20261216-S-0dc2237b",
+        "url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/386f5fc5-73ae-4b6f-a91b-7c35c376acb3"
+      },
+      "B1": {
+        "nombre": "sma-comparacion-20261216-B1-6f5c17d0",
+        "url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/4f3b2014-cec8-44b2-8345-583803e7434b"
+      },
+      "B2": {
+        "nombre": "sma-comparacion-20261216-B2-4f8143f3",
+        "url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/8719c961-cde3-4138-96a2-a5d2ceb6a2ce"
+      }
+    },
+    "dataset_url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52",
+    "proyecto_trazas_sistema_url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/fd27c6c8-b723-4190-b9ec-210e8efd3af5"
+  },
+  "tandas_anteriores": [
+    {
+      "fecha": "2026-12-16",
+      "hora_inicio": "14:36:59",
+      "hora_ultima_actualizacion": "14:45:37",
+      "hora_fin": null,
+      "comando": "python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216",
+      "limites": {
+        "max_llamadas": 860,
+        "tpm_objetivo": 12000,
+        "pausa_min_s": 1.0
+      },
+      "contador": {
+        "llamadas_llm": 48,
+        "intentos_fallidos": 0,
+        "tokens_entrada": 80167,
+        "tokens_salida": 10774,
+        "claves_sin_cuota_diaria": [],
+        "abortado": null
+      },
+      "unidades_completadas": {
+        "S": 10,
+        "B1": 10,
+        "B2": 10
+      }
+    }
+  ],
+  "unidades_planificadas": 120,
+  "turnos_planificados": 162,
+  "hora_ultima_actualizacion": "14:59:13",
+  "contador": {
+    "llamadas_llm": 159,
+    "intentos_fallidos": 3,
+    "tokens_entrada": 279790,
+    "tokens_salida": 38913,
+    "claves_sin_cuota_diaria": [
+      "groq-1",
+      "groq-2"
+    ],
+    "abortado": "cuota diaria agotada en 2 de 3 claves"
+  },
+  "errores_proveedor": [
+    {
+      "hora": "14:49:32",
+      "tipo": "LLMUnavailable",
+      "codigos": [
+        "429"
+      ],
+      "cuota_diaria": [],
+      "intento": 0
+    },
+    {
+      "hora": "14:58:41",
+      "tipo": "LLMUnavailable",
+      "codigos": [
+        "429",
+        "429"
+      ],
+      "cuota_diaria": [
+        "groq-1"
+      ],
+      "intento": 0
+    },
+    {
+      "hora": "14:59:12",
+      "tipo": "LLMUnavailable",
+      "codigos": [
+        "429"
+      ],
+      "cuota_diaria": [
+        "groq-2"
+      ],
+      "intento": 1
+    }
+  ],
+  "unidades_completadas": {
+    "S": 38,
+    "B1": 38,
+    "B2": 37
+  },
+  "hora_fin": "14:59:13",
+  "estado": "PARCIAL: detenida por cuota diaria de Groq agotada en 2 de 3 claves (regla de la prueba para no dejar sin servicio a produccion); 37 de 120 unidades completas en las tres arquitecturas",
+  "llamadas_llm_totales_aprox": {
+    "experimento": 159,
+    "verificacion_servidor": 1,
+    "nota": "mas como maximo 1 llamada de la unidad interrumpida al reiniciar la tanda 1 (sus turnos se descartaron)"
+  },
+  "verificacion_traza_servidor": {
+    "proyecto": "paciente-virtual-sma",
+    "traza_encontrada": true,
+    "http": 200,
+    "hora": "2026-12-16T14:35:36"
+  },
+  "comandos": [
+    "backend\\.venv\\Scripts\\python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\verificar_traza_servidor.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216",
+    "backend\\.venv\\Scripts\\python.exe -u -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216   (tanda 1, tpm 12000, interrumpida a mano para subir el ritmo)",
+    "backend\\.venv\\Scripts\\python.exe -u -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216 --tpm 20000   (tanda 2, reanuda)",
+    "backend\\.venv\\Scripts\\python.exe -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\metricas.py pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216"
+  ]
+}
