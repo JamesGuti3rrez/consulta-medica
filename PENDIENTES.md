@@ -1,6 +1,6 @@
 # Pendientes del cierre del proyecto
 
-> Estado al **17/12/2026, ~11:30**. Este archivo es la lista de trabajo para terminar el proyecto desde otro
+> Estado al **17/12/2026, ~12:15**. Este archivo es la lista de trabajo para terminar el proyecto desde otro
 > equipo. Cada punto dice qué falta, por qué y cómo hacerlo. Al cerrar un punto, márcalo `[x]` y súbelo.
 
 ## 0. Antes de salir del equipo de trabajo (DESKTOP-B6HPVOD)
@@ -23,13 +23,13 @@ Archivos en `Entregables\Notion\Para_subir\` (equipo de trabajo), una subcarpeta
 
 | Carpeta | Qué subir | Estado |
 |:--|:--|:--|
-| `1_Informe_Tecnico` | `Informe_Tecnico_Final_20261217.docx` y su PDF | Generándose el 17/12 con los resultados nuevos |
+| `1_Informe_Tecnico` | `Informe_Tecnico_Final_20261217.docx` y su PDF (66 páginas) | Listo: corrida oficial, Locust, humo, Excel y E2E con modelo real, Android reconstruido, comparación parcial |
 | `2_Codigo_fuente_y_Dataset` | ZIP del código y del dataset | Listo (el código vigente está en GitHub `main`) |
 | `3_Project_Charter_Grooming` | Control de cambios del Charter | Listo |
 | `4_Pruebas_E2E` | Informe E2E y video `E2E_completo_20261217.mp4` | Video listo; el PDF del informe 09 es del 27/11 (ver punto 5) |
 | `5_Pruebas_Funcional` | `03_Plan_de_Pruebas_ejecutado_20261217.xlsx` | Listo (corrida con el modelo real) |
 | `6_Actas_Manuales`, `7_Actas_Proyecto` | Actas | Listas; faltan firmas |
-| `8_Capstone` | `Informe_Capstone_Final_20261217.docx` y su PDF | Generándose el 17/12 |
+| `8_Capstone` | `Informe_Capstone_Final_20261217.docx` y su PDF (70 páginas) | Listo, con los mismos resultados y el Anexo D con el registro de defectos |
 | `9_Informes_Pruebas_20261216` | PDF de unitaria, caja blanca, integración, carga y humo | Listos |
 | `10_App_Android` | `PacienteVirtual-1.1.0-debug.apk` | Listo (APK de depuración) |
 
@@ -38,14 +38,31 @@ Archivos en `Entregables\Notion\Para_subir\` (equipo de trabajo), una subcarpeta
 - [ ] Firmas de las actas.
 - [ ] Subir todo a Notion.
 
+### Revisar en el informe técnico y el Capstone del 17/12
+
+Los generan `informe_final_20261217.py` y `capstone_final.py` (en `Entregables\Documentos_Cierre\_generadores\`).
+Puntos que quedaron sin verificar al generarlos:
+
+- [ ] Informe, 5.6 y 5.7: la corrida de carga del 11/11 («9 de 40 fallos en concurrencia 8») solo está como captura en
+      el informe; su archivo de resultados no está en el repositorio. Decidir si se mantiene como antecedente o se quita.
+- [ ] Informe: los enlaces a los pull requests #1 a #3 de GitHub; comprobar que siguen abriendo tras la reescritura
+      del historial.
+- [ ] Informe, Figura 3: la imagen dice «API FastAPI en Vercel» (el despliegue vigente es Render). Es parte de la imagen.
+- [ ] Capstone, Tabla 30 (defectos abiertos y críticos/altos): los commits de corrección son hashes del historial
+      archivado (lo dice la nota de la tabla).
+- [ ] Capstone: «Período de desarrollo» (Tabla 1) termina el 9/12 y la Figura 21 (crecimiento de pruebas) es del 9/12.
+- [ ] Caja negra (41/42), agentes (95/100) y RAG conservan sus resultados del 27/11: no se repitieron.
+- [ ] El registro de defectos no tiene horas reales: el texto dice que se estiman desde git; si el equipo quiere,
+      completar una columna de horas por integrante.
+
 ## 2. Comparación de arquitecturas y ataques (necesita cuota de Groq)
 
 Carpeta [`pruebas_validacion_final/10_comparacion_y_ataques/`](pruebas_validacion_final/10_comparacion_y_ataques/README.md).
 Pedido del docente: probar los mismos casos y ataques contra un LLM con el caso completo en el prompt (B1) y
 contra un LLM supervisor (B2), además del sistema (S), con ataques de varios turnos y paráfrasis.
 
-**Estado: PARCIAL, 37 de 120 unidades** (50 turnos por arquitectura). Se subió al repositorio el 17/12 solo para
-poder continuarla desde otro equipo; los documentos la presentan como parcial.
+**Estado: PARCIAL, 37 de 120 unidades** (50 turnos por arquitectura). Está en `main` desde el 17/12 (commit
+`d7e55cf`) para poder continuarla desde otro equipo; el informe y el Capstone la presentan como parcial.
 
 - [ ] Completar la corrida. Necesita unos **700 000 tokens** más; cada clave de Groq tiene 200 000 tokens y 100
       peticiones por día en `openai/gpt-oss-20b`, en ventana móvil de 24 h, y **las 3 claves son las de producción**
