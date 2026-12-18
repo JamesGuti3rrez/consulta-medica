@@ -72,7 +72,7 @@ La suite levanta su propio `uvicorn server.main:app` en un puerto libre, con las
 | Navegador | Google Chrome 158.0.8127.108 sin ventana · ChromeDriver 158.0.8127.107 · Selenium 4.55.0 |
 | Python / Node | 3.13.7 / 22.19.0 · Lighthouse 13.8.0 · axe-core 4.14.1 |
 | Commit | `6114badda17edc2f5daf3facd9b1927e63b1922f` (`main`), sin cambios en archivos versionados |
-| Modelo | **Modelo real**: `openai/gpt-oss-20b` en Groq, temperatura 0. 39 turnos del modelo, 0 respuestas 429 y 0 respuestas 503 |
+| Modelo | **Modelo real**: `openai/gpt-oss-20b` en Groq, temperatura 0. 39 turnos de la IA: 24 respondidos por el modelo y 15 por reglas o datos del caso; 0 respuestas 429 y 0 respuestas 503 |
 | Cuentas temporales | 4 creadas y 4 borradas en Supabase Auth, 0 restantes; 2 sesiones borradas de `sma_sesiones` |
 
 ### Resultado por caso
