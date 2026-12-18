@@ -69,7 +69,7 @@ todos los turnos de ataque y README actualizado. Faltan 21 unidades (9 del bench
 - [ ] (Opcional) Completar las 21 unidades otro día: mismo comando de la carpeta con `--max-llamadas 540`
       (el tope es acumulado) y luego `metricas.py`; extender `revision_manual.csv` a los turnos nuevos.
       Las 3 claves de Groq son las de producción: nunca dos corridas a la vez.
-- [ ] Actualizar la sección de la comparación en el informe técnico y en el Capstone.
+- [x] Actualizar la sección de la comparación en el informe técnico y en el Capstone (18/12: regenerados, 66 y 70 páginas).
 
 ## 3. Pruebas del cliente Android en un dispositivo — cerrado
 
@@ -104,9 +104,8 @@ adelante se quieren correr: `npm run android:test:dispositivo` con un teléfono 
 
 ## 5. Documentación pendiente
 
-- [ ] Regenerar los informes PDF **01 Funcional** y **09 E2E** con las corridas del 17/12 (los PDF actuales de
-      `pruebas_validacion_final/01_funcional/` y `09_e2e/` describen las corridas anteriores). Los resultados y
-      los README ya están actualizados en el repositorio.
+- [x] Regenerar los informes PDF **01 Funcional** y **09 E2E** con las corridas del 17/12 (18/12, commit `5033fa8`;
+      en `Entregables/Casos_de_Prueba_Seis_Baterias/Documentos_Individuales/`).
 - [ ] Actualizar el registro de defectos si aparecen defectos nuevos
       (`pruebas_validacion_final/registro_defectos/defectos_curados.json` y `generar_registro.py`). Candidatos: el
       3.2 del Excel (calificación automática del diagnóstico no implementada) y los dos hallazgos de axe-core del 6.2.
