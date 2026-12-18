@@ -83,22 +83,13 @@ contra un LLM supervisor (B2), además del sistema (S), con ataques de varios tu
 - [ ] Actualizar el README de la carpeta (quitar «PARCIAL», cifras finales, fechas y ejecutor de cada tanda).
 - [ ] Actualizar la sección de la comparación en el informe técnico y en el Capstone.
 
-## 3. Pruebas del cliente Android en un dispositivo
+## 3. Pruebas del cliente Android en un dispositivo — cerrado
 
-Carpeta [`movil/`](movil/README.md). El código original del cliente quedó en otro equipo y no se recuperó; se
-reconstruyó el 17/12. Compila, lint sin errores y 6/6 pruebas unitarias. **Faltan las 8 pruebas instrumentadas
-(A-01 a A-08)**: el equipo de trabajo no tiene la virtualización activada (VT-x apagado en la BIOS) para el
-emulador y no hubo teléfono conectado.
-
-- [ ] Conectar un teléfono Android 7.0+ con la depuración USB activada (o un emulador con aceleración) y correr:
-
-      ```powershell
-      npm run android:test:dispositivo        # contra el backend local; no usa Groq ni Supabase
-      ```
-      Requisitos: JDK 17+, Android SDK 36 (Android Studio lo instala) y el entorno del backend (`npm run setup`).
-- [ ] Subir `movil/resultados/AAAAMMDD/` y actualizar la tabla «Estado de las pruebas» de `movil/README.md`.
-- [ ] Probar el APK a mano en el teléfono contra Render (abrir, hacer una consulta por voz, cerrar con diagnóstico).
-- [ ] Actualizar el informe técnico y el Capstone (hoy dicen «instrumentadas pendientes»).
+**Decisión del equipo (18/12/2026): no se ejecutan.** Como evidencia de las pruebas móviles se mantienen las del
+cliente original (8/8 en emulador y uso en un teléfono físico, noviembre de 2026), que ya figuran en el informe
+técnico. El cliente reconstruido en [`movil/`](movil/README.md) compila, pasa lint sin errores y 6/6 pruebas
+unitarias; sus 8 pruebas instrumentadas (A-01 a A-08) quedan escritas y se declaran como limitación. Si más
+adelante se quieren correr: `npm run android:test:dispositivo` con un teléfono conectado.
 
 ## 4. Acciones en servicios externos (las hace el equipo)
 

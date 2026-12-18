@@ -107,4 +107,4 @@ Android del dispositivo).
 | Compilación (`assembleDebug`, `assembleDebugAndroidTest`) | Correcta, sin avisos de Gradle |
 | Lint de Android (`lintDebug`) | 0 errores; 2 avisos informativos (hay versiones más nuevas de Android y de Gradle) |
 | Unitarias (`UrlPolicyTest`) | 6/6 |
-| Instrumentadas A-01 a A-08 | **Pendientes de ejecutar**: el equipo donde se reconstruyó no tiene aceleración por hardware para el emulador y no había un teléfono conectado. Se corren con `npm run android:test:dispositivo` |
+| Instrumentadas A-01 a A-08 | **No ejecutadas** (decisión del equipo, 18/12/2026): el equipo donde se reconstruyó no tiene aceleración por hardware para el emulador y no había un teléfono conectado. Como evidencia de las pruebas móviles se mantienen las del cliente original (8/8 en emulador y uso en un teléfono físico, noviembre de 2026). Quedan listas para correrse con `npm run android:test:dispositivo` |
