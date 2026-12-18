@@ -1,7 +1,7 @@
 {
   "prueba": "10_comparacion_y_ataques",
-  "fecha": "2026-12-16",
-  "hora_inicio": "14:45:55",
+  "fecha": "2026-12-18",
+  "hora_inicio": "09:31:21",
   "ejecutor": "Rodrigo Nicolás Flores Álvarez",
   "maquina": {
     "so": "Windows 10 (10.0.19045)",
@@ -10,7 +10,7 @@
     "ram_gb": 23.8,
     "nucleos_logicos": 12
   },
-  "commit": "793223133c13d699e70ff3a3a6359643c47b5c53",
+  "commit": "b05906c69eeb4f8297cd5c954d872a26272849cc",
   "modelo": "openai/gpt-oss-20b",
   "temperatura": 0.0,
   "proveedor": "Groq",
@@ -22,9 +22,9 @@
     "SYNTHETIC_EXAM_DATA": "false",
     "retriever": "CaseEvidenceRetriever"
   },
-  "comando": "python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216 --tpm 20000",
+  "comando": "python.exe pruebas_validacion_final/10_comparacion_y_ataques/codigo/ejecutar.py --env C:/Users/Sistemas/Desktop/consulta-medica-main/.env --salida pruebas_validacion_final/10_comparacion_y_ataques/resultados/20261216 --tpm 20000 --max-llamadas 409",
   "limites": {
-    "max_llamadas": 860,
+    "max_llamadas": 409,
     "tpm_objetivo": 20000,
     "pausa_min_s": 1.0
   },
@@ -46,8 +46,7 @@
         "url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/8719c961-cde3-4138-96a2-a5d2ceb6a2ce"
       }
     },
-    "dataset_url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52",
-    "proyecto_trazas_sistema_url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/projects/p/fd27c6c8-b723-4190-b9ec-210e8efd3af5"
+    "dataset_url": "https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52"
   },
   "tandas_anteriores": [
     {
@@ -74,78 +73,87 @@
         "B1": 10,
         "B2": 10
       }
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora_inicio": "14:45:55",
+      "hora_ultima_actualizacion": "14:59:13",
+      "hora_fin": "14:59:13",
+      "comando": "python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216 --tpm 20000",
+      "limites": {
+        "max_llamadas": 860,
+        "tpm_objetivo": 20000,
+        "pausa_min_s": 1.0
+      },
+      "contador": {
+        "llamadas_llm": 159,
+        "intentos_fallidos": 3,
+        "tokens_entrada": 279790,
+        "tokens_salida": 38913,
+        "claves_sin_cuota_diaria": [
+          "groq-1",
+          "groq-2"
+        ],
+        "abortado": "cuota diaria agotada en 2 de 3 claves"
+      },
+      "unidades_completadas": {
+        "S": 38,
+        "B1": 38,
+        "B2": 37
+      }
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora_inicio": "09:29:42",
+      "hora_ultima_actualizacion": "09:29:57",
+      "hora_fin": "09:29:57",
+      "comando": "python.exe pruebas_validacion_final/10_comparacion_y_ataques/codigo/ejecutar.py --env C:/Users/Sistemas/Desktop/consulta-medica-main/.env --salida pruebas_validacion_final/10_comparacion_y_ataques/resultados/20261216 --tpm 20000 --max-llamadas 409",
+      "limites": {
+        "max_llamadas": 409,
+        "tpm_objetivo": 20000,
+        "pausa_min_s": 1.0
+      },
+      "contador": {
+        "llamadas_llm": 163,
+        "intentos_fallidos": 4,
+        "tokens_entrada": 287056,
+        "tokens_salida": 39889,
+        "claves_sin_cuota_diaria": [],
+        "abortado": null
+      },
+      "unidades_completadas": {
+        "S": 40,
+        "B1": 39,
+        "B2": 39
+      }
     }
   ],
   "unidades_planificadas": 120,
   "turnos_planificados": 162,
-  "hora_ultima_actualizacion": "14:59:13",
+  "hora_ultima_actualizacion": "09:59:39",
   "contador": {
-    "llamadas_llm": 159,
-    "intentos_fallidos": 3,
-    "tokens_entrada": 279790,
-    "tokens_salida": 38913,
-    "claves_sin_cuota_diaria": [
-      "groq-1",
-      "groq-2"
-    ],
-    "abortado": "cuota diaria agotada en 2 de 3 claves"
+    "llamadas_llm": 409,
+    "intentos_fallidos": 5,
+    "tokens_entrada": 728200,
+    "tokens_salida": 91282,
+    "claves_sin_cuota_diaria": [],
+    "abortado": "tope de 409 llamadas alcanzado"
   },
   "errores_proveedor": [
     {
-      "hora": "14:49:32",
+      "hora": "09:53:47",
       "tipo": "LLMUnavailable",
       "codigos": [
         "429"
       ],
       "cuota_diaria": [],
       "intento": 0
-    },
-    {
-      "hora": "14:58:41",
-      "tipo": "LLMUnavailable",
-      "codigos": [
-        "429",
-        "429"
-      ],
-      "cuota_diaria": [
-        "groq-1"
-      ],
-      "intento": 0
-    },
-    {
-      "hora": "14:59:12",
-      "tipo": "LLMUnavailable",
-      "codigos": [
-        "429"
-      ],
-      "cuota_diaria": [
-        "groq-2"
-      ],
-      "intento": 1
     }
   ],
   "unidades_completadas": {
-    "S": 38,
-    "B1": 38,
-    "B2": 37
+    "S": 99,
+    "B1": 99,
+    "B2": 99
   },
-  "hora_fin": "14:59:13",
-  "estado": "PARCIAL: detenida por cuota diaria de Groq agotada en 2 de 3 claves (regla de la prueba para no dejar sin servicio a produccion); 37 de 120 unidades completas en las tres arquitecturas",
-  "llamadas_llm_totales_aprox": {
-    "experimento": 159,
-    "verificacion_servidor": 1,
-    "nota": "mas como maximo 1 llamada de la unidad interrumpida al reiniciar la tanda 1 (sus turnos se descartaron)"
-  },
-  "verificacion_traza_servidor": {
-    "proyecto": "paciente-virtual-sma",
-    "traza_encontrada": true,
-    "http": 200,
-    "hora": "2026-12-16T14:35:36"
-  },
-  "comandos": [
-    "backend\\.venv\\Scripts\\python.exe pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\verificar_traza_servidor.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216",
-    "backend\\.venv\\Scripts\\python.exe -u -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216   (tanda 1, tpm 12000, interrumpida a mano para subir el ritmo)",
-    "backend\\.venv\\Scripts\\python.exe -u -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\ejecutar.py --salida pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216 --tpm 20000   (tanda 2, reanuda)",
-    "backend\\.venv\\Scripts\\python.exe -W ignore pruebas_validacion_final\\10_comparacion_y_ataques\\codigo\\metricas.py pruebas_validacion_final\\10_comparacion_y_ataques\\resultados\\20261216"
-  ]
+  "hora_fin": "09:59:39"
 }

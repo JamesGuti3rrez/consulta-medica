@@ -215,7 +215,16 @@ class Corrida:
             self.contador.intentos_fallidos = c.get("intentos_fallidos", 0)
             self.contador.tokens_entrada = c.get("tokens_entrada", 0)
             self.contador.tokens_salida = c.get("tokens_salida", 0)
-            self.contador.claves_sin_cuota_diaria = set(c.get("claves_sin_cuota_diaria") or [])
+            # La cuota diaria de Groq es una ventana móvil de 24 h: la marca «sin cuota» de una tanda anterior solo
+            # se conserva si esa tanda terminó hace menos de 24 h.
+            try:
+                ultima = datetime.strptime(f"{prev.get('fecha')} {prev.get('hora_ultima_actualizacion') or prev.get('hora_inicio')}",
+                                           "%Y-%m-%d %H:%M:%S")
+                reciente = (datetime.now() - ultima).total_seconds() < 24 * 3600
+            except (TypeError, ValueError):
+                reciente = True
+            if reciente:
+                self.contador.claves_sin_cuota_diaria = set(c.get("claves_sin_cuota_diaria") or [])
         if not args.sin_langsmith:
             self._preparar_langsmith()
 

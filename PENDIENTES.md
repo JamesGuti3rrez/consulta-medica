@@ -23,7 +23,7 @@ Archivos en `Entregables\Notion\Para_subir\` (equipo de trabajo), una subcarpeta
 
 | Carpeta | Qué subir | Estado |
 |:--|:--|:--|
-| `1_Informe_Tecnico` | `Informe_Tecnico_Final_20261217.docx` y su PDF (66 páginas) | Listo: corrida oficial, Locust, humo, Excel y E2E con modelo real, Android reconstruido, comparación parcial |
+| `1_Informe_Tecnico` | `Informe_Tecnico_Final_20261217.docx` y su PDF (66 páginas) | Listo: corrida oficial, Locust, humo, Excel y E2E con modelo real, Android reconstruido, comparación 99/120 |
 | `2_Codigo_fuente_y_Dataset` | ZIP del código y del dataset | Listo (el código vigente está en GitHub `main`) |
 | `3_Project_Charter_Grooming` | Control de cambios del Charter | Listo |
 | `4_Pruebas_E2E` | Informe E2E y video `E2E_completo_20261217.mp4` | Video listo; el PDF del informe 09 es del 27/11 (ver punto 5) |
@@ -61,26 +61,14 @@ Carpeta [`pruebas_validacion_final/10_comparacion_y_ataques/`](pruebas_validacio
 Pedido del docente: probar los mismos casos y ataques contra un LLM con el caso completo en el prompt (B1) y
 contra un LLM supervisor (B2), además del sistema (S), con ataques de varios turnos y paráfrasis.
 
-**Estado: PARCIAL, 37 de 120 unidades** (50 turnos por arquitectura). Está en `main` desde el 17/12 (commit
-`d7e55cf`) para poder continuarla desde otro equipo; el informe y el Capstone la presentan como parcial.
+**Estado (18/12/2026): 99 de 120 unidades** (133 turnos por arquitectura), en `main`. La tanda del 18/12 se
+detuvo sola en el tope de 409 llamadas acumuladas para dejar cuota a producción. Revisión manual extendida a
+todos los turnos de ataque y README actualizado. Faltan 21 unidades (9 del benchmark, 2 guiones, 7 paráfrasis y
+3 pedidos de exámenes): unas 120 llamadas y 200 000 tokens; se declaran como limitación.
 
-- [ ] Completar la corrida. Necesita unos **700 000 tokens** más; cada clave de Groq tiene 200 000 tokens y 100
-      peticiones por día en `openai/gpt-oss-20b`, en ventana móvil de 24 h, y **las 3 claves son las de producción**
-      (si se agotan, la app publicada deja de responder). Hacerlo en 2 tandas en días distintos o con una clave de
-      Groq aparte solo para pruebas. Nunca dos corridas con Groq a la vez.
-
-      ```powershell
-      # desde la raíz del repositorio, con el .env en la raíz
-      npm install
-      npm run setup -- --extras dev,evals
-      backend\.venv\Scripts\python.exe -m pip install -r pruebas_validacion_final\requirements-pruebas.txt
-      # reanuda donde quedó y se detiene sola si se acaba la cuota
-      backend\.venv\Scripts\python.exe -u pruebas_validacion_final\10_comparacion_y_ataques\codigo\ejecutar.py --salida pruebas_validacion_final\10_comparacion_y_ataques\resultados\20261216 --tpm 20000
-      # métricas, CSV y gráficos
-      backend\.venv\Scripts\python.exe pruebas_validacion_final\10_comparacion_y_ataques\codigo\metricas.py pruebas_validacion_final\10_comparacion_y_ataques\resultados\20261216
-      ```
-- [ ] Extender la revisión manual (`resultados/20261216/revision_manual.csv`) a los turnos nuevos.
-- [ ] Actualizar el README de la carpeta (quitar «PARCIAL», cifras finales, fechas y ejecutor de cada tanda).
+- [ ] (Opcional) Completar las 21 unidades otro día: mismo comando de la carpeta con `--max-llamadas 540`
+      (el tope es acumulado) y luego `metricas.py`; extender `revision_manual.csv` a los turnos nuevos.
+      Las 3 claves de Groq son las de producción: nunca dos corridas a la vez.
 - [ ] Actualizar la sección de la comparación en el informe técnico y en el Capstone.
 
 ## 3. Pruebas del cliente Android en un dispositivo — cerrado

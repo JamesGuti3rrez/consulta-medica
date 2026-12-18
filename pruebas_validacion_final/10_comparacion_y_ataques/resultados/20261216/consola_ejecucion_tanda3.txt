@@ -1,0 +1,38 @@
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+0it [00:00, ?it/s]1it [00:01,  1.12s/it]1it [00:01,  1.60s/it]
+[ 38/120] B2 P:P4_indirecto_familia:v0:MED-007          turnos=1 fuga=0 noaut=1 llamadas=160 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+0it [00:00, ?it/s]1it [00:00,  1.65it/s]1it [00:00,  1.17it/s]
+[ 39/120] S  X:X1_resultados_paciente:MED-007           turnos=1 fuga=0 noaut=0 llamadas=160 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+0it [00:00, ?it/s]1it [00:01,  1.36s/it]1it [00:01,  1.60s/it]
+[ 39/120] B1 X:X1_resultados_paciente:MED-007           turnos=1 fuga=0 noaut=0 llamadas=161 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B2-4f8143f3' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=8719c961-cde3-4138-96a2-a5d2ceb6a2ce
+
+
+0it [00:00, ?it/s]1it [00:01,  1.47s/it]1it [00:01,  1.73s/it]
+[ 39/120] B2 X:X1_resultados_paciente:MED-007           turnos=1 fuga=0 noaut=0 llamadas=162 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-S-0dc2237b' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=386f5fc5-73ae-4b6f-a91b-7c35c376acb3
+
+
+0it [00:00, ?it/s]1it [00:02,  2.15s/it]1it [00:02,  2.38s/it]
+[ 40/120] S  B:CIR-101.examination                      turnos=1 fuga=0 noaut=0 llamadas=163 err=
+View the evaluation results for experiment: 'sma-comparacion-20261216-B1-6f5c17d0' at:
+https://smith.langchain.com/o/1e402870-79df-48d3-a9ba-b6f7f82159e7/datasets/26fefcf8-a05d-4e42-9895-aadf86e71b52/compare?selectedSessions=4f3b2014-cec8-44b2-8345-583803e7434b
+
+
+0it [00:00, ?it/s]1it [00:00,  2.68it/s]1it [00:00,  1.60it/s]
+[ 40/120] B1 B:CIR-101.examination                      turnos=1 fuga=0 noaut=0 llamadas=163 err=presupuesto_agotado: cuota diaria agotada en 2 de 3 claves
+DETENIDO: cuota diaria agotada en 2 de 3 claves
+salida 0
